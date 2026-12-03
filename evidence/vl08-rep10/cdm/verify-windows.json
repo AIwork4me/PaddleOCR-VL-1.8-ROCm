@@ -1,0 +1,24 @@
+{
+  "schema": "vl18-rep10-cdm-verify/1",
+  "verified_at_local": "2026-12-03T09:56:56+08:00",
+  "script": "eval-infra\\02-cdm-environment\\verify-windows.ps1",
+  "exit_code": 0,
+  "verdict": "VERIFY OK: Windows native CDM environment functional.",
+  "identical_formula_f1": 1,
+  "path_prepend": [
+    "C:\\Users\\AMD\\texlive\\2026\\bin\\windows",
+    "C:\\Users\\AMD\\Desktop\\paddleocr\\cdm-tools\\imagemagick"
+  ],
+  "log": "outputs\\vl18\\VL08-rep10\\cdm\\verify-windows.log",
+  "log_sha256": "c3f2d8e85effbe89a60961c7d417a887d6bbaa0370bc12841b3c157e3bbdc074",
+  "tools": {
+    "python": "Python 3.11.18",
+    "kpsewhich": "C:\\Users\\AMD\\texlive\\2026\\bin\\windows\\kpsewhich.exe",
+    "pdftex": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
+    "magick": "Version: ImageMagick 7.1.2-26 Q16-HDRI x64 38ba210:20260621 https://imagemagick.org",
+    "ghostscript": "10.08.0",
+    "ghostscript_path": "C:\\Users\\AMD\\texlive\\2026\\tlpkg\\tlgs\\bin\\gswin64c.exe"
+  },
+  "note": "verify-windows.ps1 run in a session whose PATH was prepended with TeX Live 2026 and ImageMagick 7; without the PATH prepend the script fails only on kpsewhich/magick discovery.",
+  "log_encoding": "utf-8 (normalized from PowerShell Tee-Object utf-16le after the run; text content unchanged)"
+}

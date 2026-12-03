@@ -1,0 +1,52 @@
+{
+  "schema": "vl18-rep10-verification-summary/1",
+  "verified_at_local": "2026-12-03T10:15:29+08:00",
+  "all_pass": true,
+  "checks": {
+    "cdm_verify_windows": {
+      "command": "powershell -ExecutionPolicy Bypass -File eval-infra\\02-cdm-environment\\verify-windows.ps1",
+      "path_prepend": [
+        "C:\\Users\\AMD\\texlive\\2026\\bin\\windows",
+        "C:\\Users\\AMD\\Desktop\\paddleocr\\cdm-tools\\imagemagick"
+      ],
+      "exit_code": 0,
+      "verdict": "VERIFY OK: Windows native CDM environment functional.",
+      "identical_formula_f1": 1,
+      "log": "outputs/vl18/VL08-rep10/cdm/verify-windows.log"
+    },
+    "score": {
+      "command": "powershell -ExecutionPolicy Bypass -File eval-infra\\03-scoring\\score.ps1 -Config v16-cdm-vl18-smoke-10.yaml",
+      "exit_code": 0,
+      "duration_seconds": 222.8,
+      "save_name": "vl18_rocm_smoke_rep10_quick_match",
+      "log": "outputs/vl18/VL08-rep10/scoring/score.log"
+    },
+    "verify_require_cdm": {
+      "command": "powershell -ExecutionPolicy Bypass -File eval-infra\\03-scoring\\verify.ps1 -WindowsOnly -RequireCdm -SaveName vl18_rocm_smoke_rep10_quick_match",
+      "exit_code": 0,
+      "verdict": "VERIFY OK: metric_result.json valid; mandatory metrics present and non-negative; CDM positive when present or required.",
+      "log": "outputs/vl18/VL08-rep10/verification/verify-require-cdm.log"
+    },
+    "validate_predictions": {
+      "command": ".venv\\Scripts\\python.exe scripts\\validate_predictions.py --manifest eval-infra\\01-omnidocbench\\data\\OmniDocBench_vl18_smoke_rep10.json --pred-dir predictions\\vl18_rocm_smoke_rep10 --min-coverage 1.0",
+      "exit_code": 0,
+      "verdict": "PREDICTION VERIFY OK",
+      "log": "outputs/vl18/VL08-rep10/predictions/validate_predictions.log"
+    },
+    "verify_prediction_set": {
+      "command": ".venv\\Scripts\\python.exe scripts\\verify_prediction_set.py --manifest eval-infra\\01-omnidocbench\\data\\OmniDocBench_vl18_smoke_rep10.json --pred-dir predictions\\vl18_rocm_smoke_rep10 --expected-pages 10 --min-coverage 1.0 --max-failed-pages 0 --require-selected --prediction-tree-json outputs\\vl18\\VL08-rep10\\predictions\\prediction-tree.json --summary-out outputs\\vl18\\VL08-rep10\\predictions\\prediction-summary.json",
+      "exit_code": 0,
+      "verdict": "PREDICTION SET VERIFY OK",
+      "log": "outputs/vl18/VL08-rep10/predictions/verify_prediction_set.log"
+    },
+    "gt_subset_crosscheck": {
+      "command": ".venv\\Scripts\\python.exe -X utf8 tmp\\audit-rep10\\compare_subsets.py",
+      "exit_code": 0,
+      "verdict": "PASS (same_stem_set=true)",
+      "log": "outputs/vl18/VL08-rep10/predictions/gt-subset-crosscheck.json"
+    }
+  },
+  "notes": [
+    "Inference background pwsh wrapper reported exit code 1 because PowerShell promoted native stderr to error records; the adapter itself printed its success JSON {selected_pages:10, ok:10, fail:0} and _run_stats.json records ok=10 with no _errors.log, so the inference process exit semantics are success."
+  ]
+}

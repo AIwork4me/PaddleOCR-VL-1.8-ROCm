@@ -1,0 +1,20 @@
+﻿# AMD Windows PaddleOCR-VL-1.8 GPU_HYBRID representative 10-page smoke (VL08, including Formula CDM).
+# Page set is fixed BEFORE inference by outputs/vl18/VL08-rep10/selection/selection.json
+# (deterministic sha256 ranking; equation_hard 2 + table_hard 2 + layout_hard 2 + v1.5 4).
+# The GT subset (data/OmniDocBench_vl18_smoke_rep10.json) was written from that
+# pre-registered selection, NOT reverse-engineered from predictions.
+# Predictions: predictions/vl18_rocm_smoke_rep10 (single inference run, GPU_HYBRID).
+#   powershell -ExecutionPolicy Bypass -File eval-infra/03-scoring/score.ps1 -Config v16-cdm-vl18-smoke-10.yaml
+end2end_eval:
+  metrics:
+    text_block:      { metric: [Edit_dist] }
+    display_formula: { metric: [Edit_dist, CDM], cdm_workers: 4 }
+    table:           { metric: [TEDS, Edit_dist], teds_workers: 1 }
+    reading_order:   { metric: [Edit_dist] }
+  dataset:
+    dataset_name: end2end_dataset
+    ground_truth: { data_path: C:/Users/AMD/AppData/Local/OmniDocBenchAMD/f56bc14ec4e4/repo/eval-infra/01-omnidocbench/data/OmniDocBench_vl18_smoke_rep10.json }
+    prediction:   { data_path: C:/Users/AMD/AppData/Local/OmniDocBenchAMD/f56bc14ec4e4/repo/predictions/vl18_rocm_smoke_rep10 }
+    match_method: quick_match
+    match_workers: 1
+

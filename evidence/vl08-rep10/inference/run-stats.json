@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "engine": "paddleocr-vl-1.8-official",
+  "selected_pages": 10,
+  "count": 10,
+  "ok": 10,
+  "fail": 0,
+  "newly_processed": 10,
+  "skipped_existing": 0,
+  "pages": {
+    "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 99.222,
+      "source": "fresh"
+    },
+    "page-8524b54d-6372-4f9e-a662-5254349cfda3.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 47.59,
+      "source": "fresh"
+    },
+    "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 113.631,
+      "source": "fresh"
+    },
+    "page-1955f827-fb35-4806-b3a4-463d9e0d6cc8.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 110.832,
+      "source": "fresh"
+    },
+    "page-014f6999-c15c-41e8-8d06-47d7523fe352.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 19.973,
+      "source": "fresh"
+    },
+    "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 188.111,
+      "source": "fresh"
+    },
+    "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 26.367,
+      "source": "fresh"
+    },
+    "jiaocaineedrop_55196913.pdf_0.jpg": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 100.444,
+      "source": "fresh"
+    },
+    "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 44.594,
+      "source": "fresh"
+    },
+    "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 143.379,
+      "source": "fresh"
+    }
+  },
+  "failed_pages": [],
+  "invocations": [
+    {
+      "started_at": "2026-12-03T09:56:27",
+      "init_s": 6.9671507000457495,
+      "observed_mode": "GPU_HYBRID",
+      "newly_processed": 10,
+      "skipped_existing": 0,
+      "failed": 0,
+      "ended_at": "2026-12-03T10:11:22"
+    }
+  ],
+  "fingerprint": "c0b1120cace149df86134b643265f4dff66ede89020cc949e28756771b0e4550"
+}

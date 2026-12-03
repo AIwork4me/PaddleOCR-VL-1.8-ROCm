@@ -1,0 +1,55 @@
+﻿python.exe : Creating model: ('PP-DocLayoutV4', 'C:/Users/AMD/Desktop/paddleocr/vl18-models/PP-DocLayoutV4_infer', None
+)
+所在位置 行:1 字符: 129
++ ... ew($false); & .\.venv-vl18-rocm\Scripts\python.exe adapters\paddleocr ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Creating model:...4_infer', None):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO: Could not find files for the given pattern(s).
+C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\.venv-vl18-rocm\Lib\site-packages\paddle\utils\cpp_extension\ex
+tension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. 
+You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Creating model: ('PaddleOCR-VL-1.8-0.9B', 'C:/Users/AMD/Desktop/paddleocr/vl18-models/PaddleOCR-VL-1.8_infer', 'transfo
+rmers')
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Regi
+ster the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]
+Loading weights:   3%|��         | 18/608 [00:00<00:04, 130.55it/s]
+Loading weights:   5%|��         | 32/608 [00:00<00:08, 69.05it/s] 
+Loading weights: 100%|��������������������| 608/608 [00:00<00:00, 1378.21it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.we
+ight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You sho
+uld update the config with `tie_word_embeddings=False` to silence this warning.
+[vl18] mode=GPU_HYBRID pages=10 init=7.0s fingerprint=c0b1120cace1
+C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\.venv-vl18-rocm\Lib\site-packages\transformers\integrations\sdp
+a_attention.py:174: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TOR
+CH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at C:\b\pytorch\aten\src\ATen\native\transformers\hip\sdp
+_utils.cpp:310.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\.venv-vl18-rocm\Lib\site-packages\transformers\integrations\sdp
+a_attention.py:174: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH
+_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at C:\b\pytorch\aten\src\ATen\native\transformers\hip\sdp_u
+tils.cpp:361.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+[vl18] 1/10 page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png PASS 99.2s
+[vl18] 2/10 page-8524b54d-6372-4f9e-a662-5254349cfda3.png PASS 47.6s
+[vl18] 3/10 page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png PASS 113.6s
+[vl18] 4/10 page-1955f827-fb35-4806-b3a4-463d9e0d6cc8.png PASS 110.8s
+[vl18] 5/10 page-014f6999-c15c-41e8-8d06-47d7523fe352.png PASS 20.0s
+[vl18] 6/10 page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png PASS 188.1s
+[vl18] 7/10 yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg PASS 26.4s
+[vl18] 8/10 jiaocaineedrop_55196913.pdf_0.jpg PASS 100.4s
+[vl18] 9/10 docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg PASS 44.6s
+[vl18] 10/10 newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg PASS 143.4s
+{
+  "selected_pages": 10,
+  "ok": 10,
+  "fail": 0,
+  "newly_processed": 10,
+  "skipped_existing": 0
+}

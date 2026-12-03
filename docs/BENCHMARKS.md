@@ -25,8 +25,17 @@ not leaderboard claims.
 | Run | Pages | text Edit-dist | reading-order Edit-dist | TEDS | CDM |
 |---|---|---|---|---|---|
 | smoke-10 (PPT-only, existing) | 10 | **0.000554** | **0.0** | n/a (0 samples) | n/a (0 samples) |
-| representative 10-page smoke (four metrics) | 10 | in progress | in progress | in progress | in progress |
+| **representative-10 (four metrics, PASS)** | 10 | **0.007012** | **0.149708** | **96.98** (0.9698 raw) | **99.77** (0.9977 raw) |
 | full 1,651 | 1,651 | not run | not run | not run | not run |
+
+Representative-10 details: official default config (`max_new_tokens=0`), GPU_HYBRID
+strictly proven, 10/10 PASS with zero timeouts/errors, wall clock 895 s
+(per-page 20.0-188.1 s), overall notebook aggregation 98.6826. Metric page
+denominators: text 9, reading-order 10, formula/CDM 3, table/TEDS 3 pages;
+CDM samples 31 (0 timeout/0 error), TEDS samples 4 (0 error). This is a
+`smoke` evidence level (hard-subset pages mixed with v1.5 pages), not a
+full-benchmark or official score. Evidence package: `evidence/vl08-rep10/`,
+report: `docs/vl08-representative-smoke-2026-12-03.md`.
 
 The PPT-only smoke is reproducible byte-for-byte (fingerprint
 `522d0f75cd19...`), but its page set is the first 10 filenames sorted

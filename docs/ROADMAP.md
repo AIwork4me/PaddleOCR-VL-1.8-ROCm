@@ -14,7 +14,7 @@ VL00-VL12 plan.
 | VL05 official pipeline integration | PARTIAL | GPU_FULL_CORE unavailable; CLI/PDF/Word/entry points |
 | VL06 feature completeness | NOT_RUN | feature qualification matrix |
 | VL07 adapter & profile engineering | PARTIAL | adapter manifest/scripts done here; reproduce.ps1 native-CDM dispatch + profile integration |
-| VL08 smoke & stratified qualification | IN PROGRESS | representative 10-page four-metric smoke; then 130-page stratified quality/CPU-vs-GPU |
+| VL08 smoke & stratified qualification | **PASS (rep-10 four-metric)** | next: 130-page stratified sample + CPU-vs-GPU quality comparison |
 | VL09 full 1,651-page evaluation | NOT_RUN | optimize throughput + hard timeouts, then full inference/scoring/evidence |
 | VL10 official score alignment / root cause | NOT_RUN | official VL-1.8 score not published; local baseline + gap analysis |
 | VL11 performance & stability | PARTIAL | baseline documented in docs/PERFORMANCE.md; batching is currently inert; long-run stability pending |

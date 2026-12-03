@@ -1,0 +1,66 @@
+{
+  "pages": 10,
+  "tree_sha256": "4ad8402f07ae82940ce5bddd35580be0400ddcff017a9d33e7e7088fbe749efb",
+  "entries": [
+    {
+      "image": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+      "stem": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543",
+      "bytes": 290649,
+      "sha256": "3de4a75cdc3473f9c243f929244b6f364d76362a015297d58cb214b62a1563f4"
+    },
+    {
+      "image": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+      "stem": "page-8524b54d-6372-4f9e-a662-5254349cfda3",
+      "bytes": 290273,
+      "sha256": "20b2b787eb6dc80f98ac7f25c98ae336307e8c3eb99223957fee2755c77f6530"
+    },
+    {
+      "image": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+      "stem": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077",
+      "bytes": 528326,
+      "sha256": "e468aa51c9f797f7bdf3bf07a111d9b064bc3095985cedb338d90c6e1a5945af"
+    },
+    {
+      "image": "page-1955f827-fb35-4806-b3a4-463d9e0d6cc8.png",
+      "stem": "page-1955f827-fb35-4806-b3a4-463d9e0d6cc8",
+      "bytes": 830883,
+      "sha256": "bb11e457faa614d72627d242094389eee85c2fb7a0685539d1a0a513528659dc"
+    },
+    {
+      "image": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+      "stem": "page-014f6999-c15c-41e8-8d06-47d7523fe352",
+      "bytes": 1137063,
+      "sha256": "2c69b1ae7a700f42d2c2ca240f44ee8e798353a52774f07a788552c6d67fc7b6"
+    },
+    {
+      "image": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+      "stem": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce",
+      "bytes": 1915735,
+      "sha256": "5f97ef5fefb8a43e65e7bcf5f3226669d976368d573e631613998f9a96a0cdd7"
+    },
+    {
+      "image": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+      "stem": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3",
+      "bytes": 322569,
+      "sha256": "679499fe2834673ac54bc8767fe67cddf1f8ee54863f4cbe54aea6f3e52737ee"
+    },
+    {
+      "image": "jiaocaineedrop_55196913.pdf_0.jpg",
+      "stem": "jiaocaineedrop_55196913.pdf_0",
+      "bytes": 612737,
+      "sha256": "3b6067bb474e8d05d11d5404e4c8baf07f80d11c7fc327f8facf4b326c0a3c5d"
+    },
+    {
+      "image": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+      "stem": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3",
+      "bytes": 676957,
+      "sha256": "4911795c0102bdd5cbdb11e35ce4cb244a6e655ca66e2f1ffeccaa79217aa1b1"
+    },
+    {
+      "image": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+      "stem": "newspaper_401c73055b88a62c479edd3d490cea8a_1",
+      "bytes": 2119010,
+      "sha256": "2dad64664cb9c5ac383490544cf9fd883f15a48a515534b93fce3f60ae96a1d4"
+    }
+  ]
+}

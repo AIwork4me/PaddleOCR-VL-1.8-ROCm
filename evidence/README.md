@@ -19,6 +19,7 @@ small JSON/log extracts; large predictions and model weights are not committed.
 | `cdm/verify-windows-2026-12-03.log` | Windows native CDM gate PASS + identical-formula F1=1.0 |
 | `setup/eval-setup.log` | OmniDocBench clone/patches/dataset/venv provisioning log |
 | `environment/hardware-evidence-2026-12-03.json` | host, GPU, driver, UMA, DXGI LUID, runtime snapshot |
+| `vl08-rep10/` | representative 10-page four-metric smoke evidence package (selection, inference, scoring, verification, report) |
 
 Evidence levels follow the evaluation repo convention:
 `smoke` < `validated resumed` < `clean-room` < `independent`. Everything here is

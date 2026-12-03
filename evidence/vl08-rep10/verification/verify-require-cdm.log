@@ -1,0 +1,8 @@
+﻿Using: C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\eval-infra\01-omnidocbench\OmniDocBench\result\vl18_rocm_smoke_rep10_quick_match_metric_result.json
+OK:   text_block.Edit_dist         = 0.00701165591140118
+OK:   display_formula.Edit_dist    = 0.0686986559155676
+OK:   table.TEDS                   = 0.964032440114473
+OK:   reading_order.Edit_dist      = 0.149707602339181
+OK:   display_formula.CDM       = 0.996
+
+VERIFY OK: metric_result.json valid; mandatory metrics present and non-negative; CDM positive when present or required.

@@ -1,0 +1,1045 @@
+[
+    {
+        "gt_idx": [
+            2
+        ],
+        "gt": "$$\\frac{\\partial \\rho_t^Z}{\\partial t} = \\frac{\\partial}{\\partial t} \\int_{\\mathbb{R}^{2dN}} \\rho_0^Z(z_0) \\rho_{t|0}^Z(\\cdot \\mid z_0) \\, dz_0$$",
+        "pred_idx": [
+            1
+        ],
+        "pred": "\\[\\frac{\\partial\\rho_{t}^{\\mathbf{Z}}}{\\partial t}&=\\frac{\\partial}{\\partial t}\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\,d\\mathbf{z}_{0}\\]",
+        "edit": 0.00909090909090909,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            2
+        ],
+        "pred_position": 41,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "\\frac\\partial\\rho_t^z{\\partialt}=\\frac{\\partial}{\\partialt}\\int_r^2dn\\rho_0^z(z_0)\\rho_{t|0}^z(\\cdot|z_0)dz_0",
+        "norm_pred": "\\frac{\\partial\\rho_t^z{\\partialt}=\\frac{\\partial}{\\partialt}\\int_r^2dn\\rho_0^z(z_0)\\rho_{t|0}^z(\\cdot|z_0)dz_0",
+        "gt_cdm": "\\frac{\\partial \\rho_t^Z}{\\partial t} = \\frac{\\partial}{\\partial t} \\int_{\\mathbb{R}^{2dN}} \\rho_0^Z(z_0) \\rho_{t|0}^Z(\\cdot \\mid z_0) \\, dz_0",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 110,
+        "metric": {
+            "Edit_dist": 0.00909090909090909,
+            "CDM": 1.0
+        },
+        "Edit_num": 1,
+        "img_id_cdm": "0",
+        "pred_cdm": "\\frac{\\partial\\rho_{t}^{\\mathbf{Z}}}{\\partial t}&=\\frac{\\partial}{\\partial t}\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\,d\\mathbf{z}_{0}"
+    },
+    {
+        "gt_idx": [
+            3
+        ],
+        "gt": "$$= \\int_{\\mathbb{R}^{2dN}} \\rho_0^Z(z_0) \\frac{\\partial \\rho_{t|0}^Z(\\cdot \\mid z_0)}{\\partial t} dz_0$$",
+        "pred_idx": [
+            2
+        ],
+        "pred": "\\[&=\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,\\frac{\\partial\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})}{\\partial t}\\,d\\mathbf{z}_{0}\\]",
+        "edit": 0.0,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            3
+        ],
+        "pred_position": 247,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "=\\int_r^2dn\\rho_0^z(z_0)\\frac{\\partial\\rho_{t|0}^z(\\cdot|z_0)}{\\partialt}dz_0",
+        "norm_pred": "=\\int_r^2dn\\rho_0^z(z_0)\\frac{\\partial\\rho_{t|0}^z(\\cdot|z_0)}{\\partialt}dz_0",
+        "gt_cdm": "= \\int_{\\mathbb{R}^{2dN}} \\rho_0^Z(z_0) \\frac{\\partial \\rho_{t|0}^Z(\\cdot \\mid z_0)}{\\partial t} dz_0",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 77,
+        "metric": {
+            "Edit_dist": 0.0,
+            "CDM": 1.0
+        },
+        "Edit_num": 0,
+        "img_id_cdm": "1",
+        "pred_cdm": "&=\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,\\frac{\\partial\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})}{\\partial t}\\,d\\mathbf{z}_{0}"
+    },
+    {
+        "gt_idx": [
+            4
+        ],
+        "gt": "$$= \\int_{\\mathbb{R}^{2dN}} \\rho_0^Z(z_0) \\left( -\\nabla \\cdot \\left( \\rho_{t|0}^Z(\\cdot \\mid z_0) b^Z(z_0) \\right) + \\tau \\Delta \\rho_{t|0}^Z(\\cdot \\mid z_0) \\right) dz_0$$",
+        "pred_idx": [
+            3
+        ],
+        "pred": "\\[&=\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,\\left(-\\nabla\\cdot\\left(\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\,b^{\\mathbf{Z}}(\\mathbf{z}_{0})\\right)+\\tau\\Delta\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\right)\\,d\\mathbf{z}_{0}\\]",
+        "edit": 0.0,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            4
+        ],
+        "pred_position": 405,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "=\\int_r^2dn\\rho_0^z(z_0)(-\\nabla\\cdot(\\rho_{t|0}^z(\\cdot|z_0)b^z(z_0))+\\tau\\delta\\rho_{t|0}^z(\\cdot|z_0))dz_0",
+        "norm_pred": "=\\int_r^2dn\\rho_0^z(z_0)(-\\nabla\\cdot(\\rho_{t|0}^z(\\cdot|z_0)b^z(z_0))+\\tau\\delta\\rho_{t|0}^z(\\cdot|z_0))dz_0",
+        "gt_cdm": "= \\int_{\\mathbb{R}^{2dN}} \\rho_0^Z(z_0) ( -\\nabla \\cdot ( \\rho_{t|0}^Z(\\cdot \\mid z_0) b^Z(z_0) ) + \\tau \\Delta \\rho_{t|0}^Z(\\cdot \\mid z_0) ) dz_0",
+        "pred_cdm_alt": "&=\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,(-\\nabla\\cdot(\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\,b^{\\mathbf{Z}}(\\mathbf{z}_{0}))+\\tau\\Delta\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0}))\\,d\\mathbf{z}_{0}",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 109,
+        "metric": {
+            "Edit_dist": 0.0,
+            "CDM": 1.0
+        },
+        "Edit_num": 0,
+        "img_id_cdm": "2",
+        "pred_cdm": "&=\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,\\left(-\\nabla\\cdot\\left(\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\,b^{\\mathbf{Z}}(\\mathbf{z}_{0})\\right)+\\tau\\Delta\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\right)\\,d\\mathbf{z}_{0}"
+    },
+    {
+        "gt_idx": [
+            5
+        ],
+        "gt": "$$=  - \\nabla  \\cdot  \\left( {{\\int }_{{\\mathbb{R}}^{2dN}}{\\rho }_{0}^{\\mathbf{Z}}\\left( {\\mathbf{z}}_{0}\\right) {\\rho }_{t \\mid  0}^{\\mathbf{Z}}\\left( {\\cdot  \\mid  {\\mathbf{z}}_{0}}\\right) {b}^{\\mathbf{Z}}\\left( {\\mathbf{z}}_{0}\\right) d{\\mathbf{z}}_{0}}\\right)  + {\\tau \\Delta }\\left( {{\\int }_{{\\mathbb{R}}^{2dN}}{\\rho }_{0}^{\\mathbf{Z}}\\left( {\\mathbf{z}}_{0}\\right) {\\rho }_{t \\mid  0}^{\\mathbf{Z}}\\left( {\\cdot  \\mid  {\\mathbf{z}}_{0}}\\right) d{\\mathbf{z}}_{0}}\\right)$$",
+        "pred_idx": [
+            4
+        ],
+        "pred": "\\[&=-\\nabla\\cdot\\left(\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\,b^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,d\\mathbf{z}_{0}\\right)+\\tau\\Delta\\left(\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\,d\\mathbf{z}_{0}\\right)\\]",
+        "edit": 0.11688311688311688,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            5
+        ],
+        "pred_position": 665,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "=-\\nabla\\cdot({\\int}_r^2dn}{\\rho}_0^z(z_0){\\rho}_{t|0}^z(\\cdot|z_0)b^z(z_0)dz_0})+{\\tau\\delta}({\\int}_r^2dn}{\\rho}_0^z(z_0){\\rho}_{t|0}^z(\\cdot|z_0)dz_0})",
+        "norm_pred": "=-\\nabla\\cdot(\\int_r^2dn\\rho_0^z(z_0)\\rho_{t|0}^z(\\cdot|z_0)b^z(z_0)dz_0)+\\tau\\delta(\\int_r^2dn\\rho_0^z(z_0)\\rho_{t|0}^z(\\cdot|z_0)dz_0)",
+        "gt_cdm": "=  - \\nabla  \\cdot  ( {{\\int }_{{\\mathbb{R}}^{2dN}}{\\rho }_{0}^{\\mathbf{Z}}( {\\mathbf{z}}_{0}) {\\rho }_{t \\mid  0}^{\\mathbf{Z}}( {\\cdot  \\mid  {\\mathbf{z}}_{0}}) {b}^{\\mathbf{Z}}( {\\mathbf{z}}_{0}) d{\\mathbf{z}}_{0}})  + {\\tau \\Delta }( {{\\int }_{{\\mathbb{R}}^{2dN}}{\\rho }_{0}^{\\mathbf{Z}}( {\\mathbf{z}}_{0}) {\\rho }_{t \\mid  0}^{\\mathbf{Z}}( {\\cdot  \\mid  {\\mathbf{z}}_{0}}) d{\\mathbf{z}}_{0}})",
+        "pred_cdm_alt": "&=-\\nabla\\cdot(\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\,b^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,d\\mathbf{z}_{0})+\\tau\\Delta(\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\,d\\mathbf{z}_{0})",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 154,
+        "metric": {
+            "Edit_dist": 0.11688311688311688,
+            "CDM": 1.0
+        },
+        "Edit_num": 18,
+        "img_id_cdm": "3",
+        "pred_cdm": "&=-\\nabla\\cdot\\left(\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\,b^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,d\\mathbf{z}_{0}\\right)+\\tau\\Delta\\left(\\int_{\\mathbb{R}^{2dN}}\\rho_{0}^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,\\rho_{t|0}^{\\mathbf{Z}}(\\cdot\\mid\\mathbf{z}_{0})\\,d\\mathbf{z}_{0}\\right)"
+    },
+    {
+        "gt_idx": [
+            6
+        ],
+        "gt": "$$= - \\nabla \\cdot \\left( \\rho_t^Z \\int_{\\mathbb{R}^{2dN}} \\rho_{0|t}^Z(z_0 \\mid \\cdot) b^Z(z_0) dz_0 \\right) + \\tau \\Delta \\rho_t^Z$$",
+        "pred_idx": [
+            5
+        ],
+        "pred": "\\[&=-\\nabla\\cdot\\left(\\rho_{t}^{\\mathbf{Z}}\\,\\int_{\\mathbb{R}^{2dN}}\\rho_{0|t}^{\\mathbf{Z}}(\\mathbf{z}_{0}\\mid\\cdot)\\,b^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,d\\mathbf{z}_{0}\\right)+\\tau\\Delta\\rho_{t}^{\\mathbf{Z}}\\]",
+        "edit": 0.0,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            6
+        ],
+        "pred_position": 1004,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "=-\\nabla\\cdot(\\rho_t^z\\int_r^2dn\\rho_{0|t}^z(z_0|\\cdot)b^z(z_0)dz_0)+\\tau\\delta\\rho_t^z",
+        "norm_pred": "=-\\nabla\\cdot(\\rho_t^z\\int_r^2dn\\rho_{0|t}^z(z_0|\\cdot)b^z(z_0)dz_0)+\\tau\\delta\\rho_t^z",
+        "gt_cdm": "= - \\nabla \\cdot ( \\rho_t^Z \\int_{\\mathbb{R}^{2dN}} \\rho_{0|t}^Z(z_0 \\mid \\cdot) b^Z(z_0) dz_0 ) + \\tau \\Delta \\rho_t^Z",
+        "pred_cdm_alt": "&=-\\nabla\\cdot(\\rho_{t}^{\\mathbf{Z}}\\,\\int_{\\mathbb{R}^{2dN}}\\rho_{0|t}^{\\mathbf{Z}}(\\mathbf{z}_{0}\\mid\\cdot)\\,b^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,d\\mathbf{z}_{0})+\\tau\\Delta\\rho_{t}^{\\mathbf{Z}}",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 87,
+        "metric": {
+            "Edit_dist": 0.0,
+            "CDM": 1.0
+        },
+        "Edit_num": 0,
+        "img_id_cdm": "4",
+        "pred_cdm": "&=-\\nabla\\cdot\\left(\\rho_{t}^{\\mathbf{Z}}\\,\\int_{\\mathbb{R}^{2dN}}\\rho_{0|t}^{\\mathbf{Z}}(\\mathbf{z}_{0}\\mid\\cdot)\\,b^{\\mathbf{Z}}(\\mathbf{z}_{0})\\,d\\mathbf{z}_{0}\\right)+\\tau\\Delta\\rho_{t}^{\\mathbf{Z}}"
+    },
+    {
+        "gt_idx": [
+            7
+        ],
+        "gt": "$$= - \\nabla \\cdot \\left( \\rho_t^Z \\mathbb{E}_{\\rho_{0|t}^Z} \\left[ b^Z(Z_0) \\mid Z_t = \\cdot \\right] \\right) + \\tau \\Delta \\rho_t^Z$$",
+        "pred_idx": [
+            6
+        ],
+        "pred": "\\[&=-\\nabla\\cdot\\left(\\rho_{t}^{\\mathbf{Z}}\\,\\mathbb{E}_{\\rho_{0|t}^{\\mathbf{Z}}}\\,\\left[b^{\\mathbf{Z}}(\\mathbf{Z}_{0})\\,\\mid\\,\\mathbf{Z}_{t}=\\cdot\\right]\\right)+\\tau\\Delta\\rho_{t}^{\\mathbf{Z}}\\]",
+        "edit": 0.01282051282051282,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            7
+        ],
+        "pred_position": 1208,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "=-\\nabla\\cdot(\\rho_t^ze_{\\rho_{0|t}^z}[b^z(z_0)|z_t=\\cdot])+\\tau\\delta\\rho_t^z",
+        "norm_pred": "=-\\nabla\\cdot(\\rho_t^ze_{\\rho_{0|t}^z[b^z(z_0)|z_t=\\cdot])+\\tau\\delta\\rho_t^z",
+        "gt_cdm": "= - \\nabla \\cdot ( \\rho_t^Z \\mathbb{E}_{\\rho_{0|t}^Z} [ b^Z(Z_0) \\mid Z_t = \\cdot ] ) + \\tau \\Delta \\rho_t^Z",
+        "pred_cdm_alt": "&=-\\nabla\\cdot(\\rho_{t}^{\\mathbf{Z}}\\,\\mathbb{E}_{\\rho_{0|t}^{\\mathbf{Z}}}\\,[b^{\\mathbf{Z}}(\\mathbf{Z}_{0})\\,\\mid\\,\\mathbf{Z}_{t}=\\cdot])+\\tau\\Delta\\rho_{t}^{\\mathbf{Z}}",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 78,
+        "metric": {
+            "Edit_dist": 0.01282051282051282,
+            "CDM": 1.0
+        },
+        "Edit_num": 1,
+        "img_id_cdm": "5",
+        "pred_cdm": "&=-\\nabla\\cdot\\left(\\rho_{t}^{\\mathbf{Z}}\\,\\mathbb{E}_{\\rho_{0|t}^{\\mathbf{Z}}}\\,\\left[b^{\\mathbf{Z}}(\\mathbf{Z}_{0})\\,\\mid\\,\\mathbf{Z}_{t}=\\cdot\\right]\\right)+\\tau\\Delta\\rho_{t}^{\\mathbf{Z}}"
+    },
+    {
+        "gt_idx": [
+            8
+        ],
+        "gt": "$$= - \\nabla \\cdot \\left( \\rho_t^Z b_t^Z \\right) + \\tau \\Delta \\rho_t^Z,$$",
+        "pred_idx": [
+            7
+        ],
+        "pred": "\\[&=-\\nabla\\cdot\\left(\\rho_{t}^{\\mathbf{Z}}\\,b_{t}^{\\mathbf{Z}}\\right)+\\tau\\Delta\\rho_{t}^{\\mathbf{Z}},\\]",
+        "edit": 0.0,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            8
+        ],
+        "pred_position": 1401,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "=-\\nabla\\cdot(\\rho_t^zb_t^z)+\\tau\\delta\\rho_t^z,",
+        "norm_pred": "=-\\nabla\\cdot(\\rho_t^zb_t^z)+\\tau\\delta\\rho_t^z,",
+        "gt_cdm": "= - \\nabla \\cdot ( \\rho_t^Z b_t^Z ) + \\tau \\Delta \\rho_t^Z,",
+        "pred_cdm_alt": "&=-\\nabla\\cdot(\\rho_{t}^{\\mathbf{Z}}\\,b_{t}^{\\mathbf{Z}})+\\tau\\Delta\\rho_{t}^{\\mathbf{Z}},",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 48,
+        "metric": {
+            "Edit_dist": 0.0,
+            "CDM": 1.0
+        },
+        "Edit_num": 0,
+        "img_id_cdm": "6",
+        "pred_cdm": "&=-\\nabla\\cdot\\left(\\rho_{t}^{\\mathbf{Z}}\\,b_{t}^{\\mathbf{Z}}\\right)+\\tau\\Delta\\rho_{t}^{\\mathbf{Z}},"
+    },
+    {
+        "gt_idx": [
+            13
+        ],
+        "gt": "$${W}_{2}{\\left( {\\rho }_{k + 1}^{\\mathbf{z},\\eta },{\\bar{\\nu }}^{\\mathbf{Z}}\\right) }^{2} \\leq  {e}^{-\\frac{3}{2}{\\alpha \\eta }}{W}_{2}{\\left( {\\rho }_{k}^{\\mathbf{z},\\eta },{\\bar{\\nu }}^{\\mathbf{Z}}\\right) }^{2} + \\frac{{8\\eta }{L}^{2}}{\\alpha }\\left( {{\\operatorname{Var}}_{{\\bar{\\nu }}^{Z}}\\left( \\bar{Z}\\right)  + {64\\tau \\eta dN}}\\right) .$$",
+        "pred_idx": [
+            12
+        ],
+        "pred": "\\[ W_{2}(\\rho_{k+1}^{\\mathbf{z},\\eta},\\bar{\\nu}^{\\mathbf{Z}})^{2}\\leq e^{-\\frac{3}{2}\\alpha\\eta}W_{2}(\\rho_{k}^{\\mathbf{z},\\eta},\\bar{\\nu}^{\\mathbf{Z}})^{2}+\\frac{8\\eta L^{2}}{\\alpha}\\left(\\mathsf{Var}_{\\bar{\\nu}^{Z}}(\\bar{Z})+64\\tau\\eta dN\\right). \\]",
+        "edit": 0.10404624277456648,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            14
+        ],
+        "pred_position": 2009,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "w_2{({\\rho}_k+1^{z,\\eta},{\\bar{\\nu}^z)}^2\\leqe^{-\\frac32{\\alpha\\eta}w_2{({\\rho}_k^{z,\\eta},{\\bar{\\nu}^z)}^2+\\frac{8\\eta}l^2}{\\alpha}(var_{\\bar{\\nu}^z}(\\barz)+{64\\tau\\etadn})",
+        "norm_pred": "w_2(\\rho_k+1^{z,\\eta},\\bar{\\nu}^z)^2\\leqe^-\\frac32\\alpha\\etaw_2(\\rho_k^{z,\\eta},\\bar{\\nu}^z)^2+\\frac8\\etal^2{\\alpha}(var_{\\bar{\\nu}^z}(\\barz)+64\\tau\\etadn)",
+        "gt_cdm": "{W}_{2}{( {\\rho }_{k + 1}^{\\mathbf{z},\\eta },{\\bar{\\nu }}^{\\mathbf{Z}}) }^{2} \\leq  {e}^{-\\frac{3}{2}{\\alpha \\eta }}{W}_{2}{( {\\rho }_{k}^{\\mathbf{z},\\eta },{\\bar{\\nu }}^{\\mathbf{Z}}) }^{2} + \\frac{{8\\eta }{L}^{2}}{\\alpha }( {{\\operatorname{Var}}_{{\\bar{\\nu }}^{Z}}( \\bar{Z})  + {64\\tau \\eta dN}}) .",
+        "pred_cdm_alt": "W_{2}(\\rho_{k+1}^{\\mathbf{z},\\eta},\\bar{\\nu}^{\\mathbf{Z}})^{2}\\leq e^{-\\frac{3}{2}\\alpha\\eta}W_{2}(\\rho_{k}^{\\mathbf{z},\\eta},\\bar{\\nu}^{\\mathbf{Z}})^{2}+\\frac{8\\eta L^{2}}{\\alpha}(\\mathsf{Var}_{\\bar{\\nu}^{Z}}(\\bar{Z})+64\\tau\\eta dN).",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 173,
+        "metric": {
+            "Edit_dist": 0.10404624277456648,
+            "CDM": 1.0
+        },
+        "Edit_num": 18,
+        "img_id_cdm": "7",
+        "pred_cdm": "W_{2}(\\rho_{k+1}^{\\mathbf{z},\\eta},\\bar{\\nu}^{\\mathbf{Z}})^{2}\\leq e^{-\\frac{3}{2}\\alpha\\eta}W_{2}(\\rho_{k}^{\\mathbf{z},\\eta},\\bar{\\nu}^{\\mathbf{Z}})^{2}+\\frac{8\\eta L^{2}}{\\alpha}\\left(\\mathsf{Var}_{\\bar{\\nu}^{Z}}(\\bar{Z})+64\\tau\\eta dN\\right)."
+    },
+    {
+        "gt_idx": [
+            15
+        ],
+        "gt": "$$d{\\mathbf{Z}}_{t} = {b}^{\\mathbf{Z}}\\left( {\\mathbf{Z}}_{0}\\right) {dt} + \\sqrt{2\\tau }d{W}_{t}^{\\mathbf{Z}} \\tag{49}$$",
+        "pred_idx": [
+            14
+        ],
+        "pred": "\\[ d\\mathbf{Z}_{t}=b^{\\mathbf{Z}}(\\mathbf{Z}_{0})\\,dt+\\sqrt{2\\tau}\\,dW_{t}^{\\mathbf{Z}} \\]",
+        "edit": 0.0,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            16
+        ],
+        "pred_position": 2597,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "dz_t=b^z(z_0)dt+\\sqrt{2\\tau}dw_t^z",
+        "norm_pred": "dz_t=b^z(z_0)dt+\\sqrt{2\\tau}dw_t^z",
+        "gt_cdm": "d{\\mathbf{Z}}_{t} = {b}^{\\mathbf{Z}}( {\\mathbf{Z}}_{0}) {dt} + \\sqrt{2\\tau }d{W}_{t}^{\\mathbf{Z}}",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 34,
+        "metric": {
+            "Edit_dist": 0.0,
+            "CDM": 1.0
+        },
+        "Edit_num": 0,
+        "img_id_cdm": "8",
+        "pred_cdm": "d\\mathbf{Z}_{t}=b^{\\mathbf{Z}}(\\mathbf{Z}_{0})\\,dt+\\sqrt{2\\tau}\\,dW_{t}^{\\mathbf{Z}}"
+    },
+    {
+        "gt_idx": [
+            17
+        ],
+        "gt": "$${\\mathbf{Z}}_{t} = {\\mathbf{Z}}_{0} + t{b}^{\\mathbf{Z}}\\left( {\\mathbf{Z}}_{0}\\right)  + \\sqrt{2\\tau }{W}_{t}^{\\mathbf{Z}}\\stackrel{d}{ = }{\\mathbf{Z}}_{0} + t{b}^{\\mathbf{Z}}\\left( {\\mathbf{Z}}_{0}\\right)  + \\sqrt{2\\tau t}\\zeta$$",
+        "pred_idx": [
+            16
+        ],
+        "pred": "\\[ \\mathbf{Z}_{t}=\\mathbf{Z}_{0}+tb^{\\mathbf{Z}}(\\mathbf{Z}_{0})+\\sqrt{2\\tau}W_{t}^{\\mathbf{Z}}\\stackrel{d}{=}\\mathbf{Z}_{0}+tb^{\\mathbf{Z}}(\\mathbf{Z}_{0})+\\sqrt{2\\tau t}\\zeta \\]",
+        "edit": 0.0,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            18
+        ],
+        "pred_position": 3216,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "z_t=z_0+tb^z(z_0)+\\sqrt{2\\tau}w_t^z\\stackreld=z_0+tb^z(z_0)+\\sqrt{2\\taut}\\zeta",
+        "norm_pred": "z_t=z_0+tb^z(z_0)+\\sqrt{2\\tau}w_t^z\\stackreld=z_0+tb^z(z_0)+\\sqrt{2\\taut}\\zeta",
+        "gt_cdm": "{\\mathbf{Z}}_{t} = {\\mathbf{Z}}_{0} + t{b}^{\\mathbf{Z}}( {\\mathbf{Z}}_{0})  + \\sqrt{2\\tau }{W}_{t}^{\\mathbf{Z}}\\stackrel{d}{ = }{\\mathbf{Z}}_{0} + t{b}^{\\mathbf{Z}}( {\\mathbf{Z}}_{0})  + \\sqrt{2\\tau t}\\zeta",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 78,
+        "metric": {
+            "Edit_dist": 0.0,
+            "CDM": 1.0
+        },
+        "Edit_num": 0,
+        "img_id_cdm": "9",
+        "pred_cdm": "\\mathbf{Z}_{t}=\\mathbf{Z}_{0}+tb^{\\mathbf{Z}}(\\mathbf{Z}_{0})+\\sqrt{2\\tau}W_{t}^{\\mathbf{Z}}\\stackrel{d}{=}\\mathbf{Z}_{0}+tb^{\\mathbf{Z}}(\\mathbf{Z}_{0})+\\sqrt{2\\tau t}\\zeta"
+    },
+    {
+        "gt_idx": [
+            20
+        ],
+        "gt": "$$d{\\bar{\\mathbf{Z}}}_{t} = {\\bar{b}}^{\\mathbf{Z}}\\left( {\\bar{\\mathbf{Z}}}_{t}\\right) {dt} + \\sqrt{2\\tau }d{W}_{t}^{\\mathbf{Z}} \\tag{50}$$",
+        "pred_idx": [
+            19
+        ],
+        "pred": "\\[ d\\bar{\\mathbf{Z}}_{t}=\\bar{b}^{\\mathbf{Z}}(\\bar{\\mathbf{Z}}_{t})dt+\\sqrt{2\\tau}dW_{t}^{\\mathbf{Z}} \\]",
+        "edit": 0.08,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            21
+        ],
+        "pred_position": 3968,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "d{\\barz_t={\\barb}^z({\\barz_t)dt+\\sqrt{2\\tau}dw_t^z",
+        "norm_pred": "d\\barz_t=\\barb^z(\\barz_t)dt+\\sqrt{2\\tau}dw_t^z",
+        "gt_cdm": "d{\\bar{\\mathbf{Z}}}_{t} = {\\bar{b}}^{\\mathbf{Z}}( {\\bar{\\mathbf{Z}}}_{t}) {dt} + \\sqrt{2\\tau }d{W}_{t}^{\\mathbf{Z}}",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 50,
+        "metric": {
+            "Edit_dist": 0.08,
+            "CDM": 1.0
+        },
+        "Edit_num": 4,
+        "img_id_cdm": "10",
+        "pred_cdm": "d\\bar{\\mathbf{Z}}_{t}=\\bar{b}^{\\mathbf{Z}}(\\bar{\\mathbf{Z}}_{t})dt+\\sqrt{2\\tau}dW_{t}^{\\mathbf{Z}}"
+    },
+    {
+        "gt_idx": [
+            0
+        ],
+        "gt": "$$+\\mathcal{L}[\\mu](rf_n,r\\underline{f}_n,r\\overset{\\circ}{{\\lambda}}_n)+O(r^{-1}),$$",
+        "pred_idx": [
+            0
+        ],
+        "pred": "\\[ +\\mathcal{L}[\\mu](rf_{n},r\\underline{f}_{n},r{\\mathring{\\lambda}}_{n})+O(r^{-1}), \\]",
+        "edit": 0.2,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            ""
+        ],
+        "pred_position": 1,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "+l[\\mu](rf_n,r\\underlinef_n,r\\overset{\\circ}{\\lambda}_n)+o(r^-1),",
+        "norm_pred": "+l[\\mu](rf_n,r\\underlinef_n,r{\\mathring{\\lambda}_n)+o(r^-1),",
+        "gt_cdm": "+\\mathcal{L}[\\mu](rf_n,r\\underline{f}_n,r\\overset{\\circ}{{\\lambda}}_n)+O(r^{-1}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 65,
+        "metric": {
+            "Edit_dist": 0.2,
+            "CDM": 0.964
+        },
+        "Edit_num": 13,
+        "img_id_cdm": "11",
+        "pred_cdm": "+\\mathcal{L}[\\mu](rf_{n},r\\underline{f}_{n},r{\\mathring{\\lambda}}_{n})+O(r^{-1}),"
+    },
+    {
+        "gt_idx": [
+            1
+        ],
+        "gt": "$$r^2\\left(\\operatorname{tr}\\chi^\\mathbf{S}-\\frac{2}{r^\\mathbf{S}}\\right)=r^2\\left(\\operatorname{tr}\\chi-\\frac{2}{r}\\right)+r\\operatorname{div}^\\mathbf{S}(rf_n)-2R_n^\\#+rf_n\\cdot r\\eta+O(r^{-1}),$$",
+        "pred_idx": [
+            1
+        ],
+        "pred": "\\[ r^{2}\\left(\\mathrm{tr}\\chi^{\\mathbf{S}}-\\frac{2}{r^{\\mathbf{S}}}\\right)=r^{2}\\left(\\mathrm{tr}\\chi-\\frac{2}{r}\\right)+r\\mathrm{div}^{\\mathbf{S}}(rf_{n})-2R_{n}^{\\#}+rf_{n}\\cdot r\\eta+O(r^{-1}), \\]",
+        "edit": 0.03333333333333333,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            1
+        ],
+        "pred_position": 92,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "r^2(tr\\chi^s-\\frac2r^s)=r^2(tr\\chi-\\frac2)+rdiv^s(rf_n)-2r_n^\\#+rf_n\\cdotr\\eta+o(r^-1),",
+        "norm_pred": "r^2(tr\\chi^s-\\frac2{r^s)=r^2(tr\\chi-\\frac2)+rdiv^s(rf_n)-2r_n^{\\#}+rf_n\\cdotr\\eta+o(r^-1),",
+        "gt_cdm": "r^2(\\operatorname{tr}\\chi^\\mathbf{S}-\\frac{2}{r^\\mathbf{S}})=r^2(\\operatorname{tr}\\chi-\\frac{2}{r})+r\\operatorname{div}^\\mathbf{S}(rf_n)-2R_n^\\#+rf_n\\cdot r\\eta+O(r^{-1}),",
+        "pred_cdm_alt": "r^{2}(\\mathrm{tr}\\chi^{\\mathbf{S}}-\\frac{2}{r^{\\mathbf{S}}})=r^{2}(\\mathrm{tr}\\chi-\\frac{2}{r})+r\\mathrm{div}^{\\mathbf{S}}(rf_{n})-2R_{n}^{\\#}+rf_{n}\\cdot r\\eta+O(r^{-1}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 90,
+        "metric": {
+            "Edit_dist": 0.03333333333333333,
+            "CDM": 1.0
+        },
+        "Edit_num": 3,
+        "img_id_cdm": "12",
+        "pred_cdm": "r^{2}\\left(\\mathrm{tr}\\chi^{\\mathbf{S}}-\\frac{2}{r^{\\mathbf{S}}}\\right)=r^{2}\\left(\\mathrm{tr}\\chi-\\frac{2}{r}\\right)+r\\mathrm{div}^{\\mathbf{S}}(rf_{n})-2R_{n}^{\\#}+rf_{n}\\cdot r\\eta+O(r^{-1}),"
+    },
+    {
+        "gt_idx": [
+            2
+        ],
+        "gt": "$${r}^{2}\\left( {\\operatorname{tr}{\\underline{\\chi }}^{\\mathbf{S}} + \\frac{2}{{r}^{\\mathbf{S}}}}\\right)  = {r}^{2}\\left( {\\operatorname{tr}\\underline{\\chi } + \\frac{2}{r}}\\right)  + r~{\\operatorname{div}}^{\\mathbf{S}}\\left( {r{\\underline{f}}_{n}}\\right)  + 2{R}_{n}^{\\# } + r{f}_{n} \\cdot  r\\underline{\\xi } + O\\left( {r}^{-1}\\right) ,$$",
+        "pred_idx": [
+            2
+        ],
+        "pred": "\\[ r^{2}\\left(\\mathrm{tr}\\underline{{\\chi}}^{\\mathbf{S}}+\\frac{2}{r^{\\mathbf{S}}}\\right)=r^{2}\\left(\\mathrm{tr}\\underline{{\\chi}}+\\frac{2}{r}\\right)+r\\mathrm{div}^{\\mathbf{S}}(r\\underline{{f}}_{n})+2R_{n}^{\\#}+rf_{n}\\cdot r\\underline{{\\xi}}+O(r^{-1}), \\]",
+        "edit": 0.08633093525179857,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            2
+        ],
+        "pred_position": 295,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "^2({tr{\\underline{\\chi}^s+\\frac2{^s)=^2({tr\\underline{\\chi}+\\frac2})+rdiv^s({r{\\underlinef}_n})+2r_n^{\\#}+rf_n\\cdotr\\underline{\\xi}+o(^-1),",
+        "norm_pred": "r^2(tr\\underline{\\chi}^s+\\frac2{r^s)=r^2(tr\\underline{\\chi}+\\frac2)+rdiv^s(r\\underlinef_n)+2r_n^{\\#}+rf_n\\cdotr\\underline{\\xi}+o(r^-1),",
+        "gt_cdm": "{r}^{2}( {\\operatorname{tr}{\\underline{\\chi }}^{\\mathbf{S}} + \\frac{2}{{r}^{\\mathbf{S}}}})  = {r}^{2}( {\\operatorname{tr}\\underline{\\chi } + \\frac{2}{r}})  + r~{\\operatorname{div}}^{\\mathbf{S}}( {r{\\underline{f}}_{n}})  + 2{R}_{n}^{\\# } + r{f}_{n} \\cdot  r\\underline{\\xi } + O( {r}^{-1}) ,",
+        "pred_cdm_alt": "r^{2}(\\mathrm{tr}\\underline{{\\chi}}^{\\mathbf{S}}+\\frac{2}{r^{\\mathbf{S}}})=r^{2}(\\mathrm{tr}\\underline{{\\chi}}+\\frac{2}{r})+r\\mathrm{div}^{\\mathbf{S}}(r\\underline{{f}}_{n})+2R_{n}^{\\#}+rf_{n}\\cdot r\\underline{{\\xi}}+O(r^{-1}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 139,
+        "metric": {
+            "Edit_dist": 0.08633093525179857,
+            "CDM": 1.0
+        },
+        "Edit_num": 12,
+        "img_id_cdm": "13",
+        "pred_cdm": "r^{2}\\left(\\mathrm{tr}\\underline{{\\chi}}^{\\mathbf{S}}+\\frac{2}{r^{\\mathbf{S}}}\\right)=r^{2}\\left(\\mathrm{tr}\\underline{{\\chi}}+\\frac{2}{r}\\right)+r\\mathrm{div}^{\\mathbf{S}}(r\\underline{{f}}_{n})+2R_{n}^{\\#}+rf_{n}\\cdot r\\underline{{\\xi}}+O(r^{-1}),"
+    },
+    {
+        "gt_idx": [
+            3
+        ],
+        "gt": "$${R}_{n}^{\\# } \\mathrel:= {R}_{n} \\circ  {\\Psi }_{n}^{-1}.$$",
+        "pred_idx": [
+            3
+        ],
+        "pred": "\\[ R_{n}^{\\#}:=R_{n}\\circ\\Psi_{n}^{-1}. \\]",
+        "edit": 0.2702702702702703,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            4
+        ],
+        "pred_position": 571,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "r_n^{\\#}\\mathrel:=r_n\\circ{\\psi}_n^-1",
+        "norm_pred": "r_n^{\\#}:=r_n\\circ\\psi_n^-1",
+        "gt_cdm": "{R}_{n}^{\\# } \\mathrel:= {R}_{n} \\circ  {\\Psi }_{n}^{-1}.",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 37,
+        "metric": {
+            "Edit_dist": 0.2702702702702703,
+            "CDM": 1.0
+        },
+        "Edit_num": 10,
+        "img_id_cdm": "14",
+        "pred_cdm": "R_{n}^{\\#}:=R_{n}\\circ\\Psi_{n}^{-1}."
+    },
+    {
+        "gt_idx": [
+            4
+        ],
+        "gt": "$$(r^{5}\\operatorname{div}\\beta)_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\frac{3}{2}(r^{4}\\rho\\operatorname{div}^{\\mathbf{S}}(rf_{n}))_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\operatorname{div}\\beta](rf_{n},r\\underline{f}_{n},r\\overset{\\circ}{{\\lambda}}_{n})=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),$$",
+        "pred_idx": [
+            4
+        ],
+        "pred": "\\[ (r^{5}\\operatorname{div}\\beta)_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\frac{3}{2}(r^{4}\\rho\\operatorname{div}^{\\mathbf{S}}(rf_{n}))_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\operatorname{div}\\beta](rf_{n},r\\underline{f}_{n},r\\mathring{\\lambda}_{n})=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right), \\]",
+        "edit": 0.06896551724137931,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            6
+        ],
+        "pred_position": 664,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "(r^5div\\beta)_{\\ell=1,s,j^(p,s)+\\frac32(r^4\\rhodiv^s(rf_n))_{\\ell=1,s,j^(p,s)+l[div\\beta](rf_n,r\\underlinef_n,r\\overset{\\circ}{\\lambda}_n)=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "norm_pred": "(r^5div\\beta)_{\\ell=1,s,j^(p,s)+\\frac32(r^4\\rhodiv^s(rf_n))_{\\ell=1,s,j^(p,s)+l[div\\beta](rf_n,r\\underlinef_n,r\\mathring{\\lambda}_n)=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "gt_cdm": "(r^{5}\\operatorname{div}\\beta)_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\frac{3}{2}(r^{4}\\rho\\operatorname{div}^{\\mathbf{S}}(rf_{n}))_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\operatorname{div}\\beta](rf_{n},r\\underline{f}_{n},r\\overset{\\circ}{{\\lambda}}_{n})=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "pred_cdm_alt": "(r^{5}\\operatorname{div}\\beta)_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\frac{3}{2}(r^{4}\\rho\\operatorname{div}^{\\mathbf{S}}(rf_{n}))_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\operatorname{div}\\beta](rf_{n},r\\underline{f}_{n},r\\mathring{\\lambda}_{n})=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 174,
+        "metric": {
+            "Edit_dist": 0.06896551724137931,
+            "CDM": 0.988
+        },
+        "Edit_num": 12,
+        "img_id_cdm": "15",
+        "pred_cdm": "(r^{5}\\operatorname{div}\\beta)_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\frac{3}{2}(r^{4}\\rho\\operatorname{div}^{\\mathbf{S}}(rf_{n}))_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\operatorname{div}\\beta](rf_{n},r\\underline{f}_{n},r\\mathring{\\lambda}_{n})=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),"
+    },
+    {
+        "gt_idx": [
+            5
+        ],
+        "gt": "$$(r^{5}\\operatorname{curl}\\beta)_{\\ell=1,\\mathbf{S},J^{(p,S)}}-(2am,0,0)$$",
+        "pred_idx": [
+            5
+        ],
+        "pred": "\\[ (r^{5}\\operatorname{curl}\\beta)_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}-(2am,0,0) \\]",
+        "edit": 0.0,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            7
+        ],
+        "pred_position": 988,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "(r^5curl\\beta)_{\\ell=1,s,j^(p,s)-(2am,0,0)",
+        "norm_pred": "(r^5curl\\beta)_{\\ell=1,s,j^(p,s)-(2am,0,0)",
+        "gt_cdm": "(r^{5}\\operatorname{curl}\\beta)_{\\ell=1,\\mathbf{S},J^{(p,S)}}-(2am,0,0)",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 42,
+        "metric": {
+            "Edit_dist": 0.0,
+            "CDM": 1.0
+        },
+        "Edit_num": 0,
+        "img_id_cdm": "16",
+        "pred_cdm": "(r^{5}\\operatorname{curl}\\beta)_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}-(2am,0,0)"
+    },
+    {
+        "gt_idx": [
+            6
+        ],
+        "gt": "$$+\\frac{3}{2}(r^{4}\\rho\\operatorname{curl}^{\\mathbf{S}}(rf_{n}))_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\operatorname{curl}\\beta](rf_{n},r\\underline{f}_{n},r\\mathring{\\lambda}_{n})=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),$$",
+        "pred_idx": [
+            6
+        ],
+        "pred": "\\[ +\\frac{3}{2}(r^{4}\\rho\\operatorname{curl}^{\\mathbf{S}}(rf_{n}))_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\operatorname{curl}\\beta](rf_{n},r\\underline{f}_{n},r\\mathring{\\lambda}_{n})=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right), \\]",
+        "edit": 0.0,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            8
+        ],
+        "pred_position": 1078,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "+\\frac32(r^4\\rhocurl^s(rf_n))_{\\ell=1,s,j^(p,s)+l[curl\\beta](rf_n,r\\underlinef_n,r\\mathring{\\lambda}_n)=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "norm_pred": "+\\frac32(r^4\\rhocurl^s(rf_n))_{\\ell=1,s,j^(p,s)+l[curl\\beta](rf_n,r\\underlinef_n,r\\mathring{\\lambda}_n)=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "gt_cdm": "+\\frac{3}{2}(r^{4}\\rho\\operatorname{curl}^{\\mathbf{S}}(rf_{n}))_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\operatorname{curl}\\beta](rf_{n},r\\underline{f}_{n},r\\mathring{\\lambda}_{n})=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "pred_cdm_alt": "+\\frac{3}{2}(r^{4}\\rho\\operatorname{curl}^{\\mathbf{S}}(rf_{n}))_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\operatorname{curl}\\beta](rf_{n},r\\underline{f}_{n},r\\mathring{\\lambda}_{n})=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 139,
+        "metric": {
+            "Edit_dist": 0.0,
+            "CDM": 1.0
+        },
+        "Edit_num": 0,
+        "img_id_cdm": "17",
+        "pred_cdm": "+\\frac{3}{2}(r^{4}\\rho\\operatorname{curl}^{\\mathbf{S}}(rf_{n}))_{\\ell=1,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\operatorname{curl}\\beta](rf_{n},r\\underline{f}_{n},r\\mathring{\\lambda}_{n})=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),"
+    },
+    {
+        "gt_idx": [
+            7
+        ],
+        "gt": "$${\\left( {r}^{3}\\mu \\right) }_{\\ell  \\geq  2,\\mathbf{S},{J}^{\\left( p,\\mathbf{S}\\right) }} + {\\left( \\left( {r}^{2}{\\Delta }^{\\mathbf{S}} + 2\\right) ( r{\\overset{ \\circ  }{\\lambda }}_{n}) \\right) }_{\\ell  \\geq  2,\\mathbf{S},{J}^{\\left( p,\\mathbf{S}\\right) }} + \\mathcal{L}\\lbrack  \\mu\\rbrack  ( {r{f}_{n},r{\\underline{f}}_{n},r{\\overset{ \\circ  }{\\lambda }}_{n}})  = O\\left( \\frac{{\\varepsilon }_{0}}{{u}^{{\\delta }_{dec}}}\\right) ,$$",
+        "pred_idx": [
+            7
+        ],
+        "pred": "\\[ (r^{3}\\mu)_{\\ell\\geq2,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\left((r^{2}\\Delta^{\\mathbf{S}}+2)(r\\overset{\\circ}{{\\lambda}}_{n})\\right)_{\\ell>2,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\mu](rf_{n},r\\underline{f}_{n},r\\overset{\\circ}{{\\lambda}}_{n})=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right), \\]",
+        "edit": 0.16744186046511628,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            9
+        ],
+        "pred_position": 1335,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "(^3\\mu)_{\\ell\\geq2,s,j^(p,s)+{((^2{\\delta}^s+2)(r{\\overset{\\circ}{\\lambda}_n))}_{\\ell\\geq2,s,j^(p,s)+l\\lbrack\\mu\\rbrack({rf_n,r{\\underlinef}_n,r{\\overset{\\circ}{\\lambda}_n})=o(\\frac{\\varepsilon}_0}{u^{\\delta}_dec}),",
+        "norm_pred": "(r^3\\mu)_{\\ell\\geq2,s,j^(p,s)+((r^2\\delta^s+2)(r\\overset{\\circ}{\\lambda}_n))_{\\ell>2,s,j^(p,s)+l[\\mu](rf_n,r\\underlinef_n,r\\overset{\\circ}{\\lambda}_n)=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "gt_cdm": "{( {r}^{3}\\mu ) }_{\\ell  \\geq  2,\\mathbf{S},{J}^{( p,\\mathbf{S}) }} + {( ( {r}^{2}{\\Delta }^{\\mathbf{S}} + 2) ( r{\\overset{ \\circ  }{\\lambda }}_{n}) ) }_{\\ell  \\geq  2,\\mathbf{S},{J}^{( p,\\mathbf{S}) }} + \\mathcal{L}\\lbrack  \\mu\\rbrack  ( {r{f}_{n},r{\\underline{f}}_{n},r{\\overset{ \\circ  }{\\lambda }}_{n}})  = O( \\frac{{\\varepsilon }_{0}}{{u}^{{\\delta }_{dec}}}) ,",
+        "pred_cdm_alt": "(r^{3}\\mu)_{\\ell\\geq2,\\mathbf{S},J^{(p,\\mathbf{S})}}+((r^{2}\\Delta^{\\mathbf{S}}+2)(r\\overset{\\circ}{{\\lambda}}_{n}))_{\\ell>2,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\mu](rf_{n},r\\underline{f}_{n},r\\overset{\\circ}{{\\lambda}}_{n})=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 215,
+        "metric": {
+            "Edit_dist": 0.16744186046511628,
+            "CDM": 0.987
+        },
+        "Edit_num": 36,
+        "img_id_cdm": "18",
+        "pred_cdm": "(r^{3}\\mu)_{\\ell\\geq2,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\left((r^{2}\\Delta^{\\mathbf{S}}+2)(r\\overset{\\circ}{{\\lambda}}_{n})\\right)_{\\ell>2,\\mathbf{S},J^{(p,\\mathbf{S})}}+\\mathcal{L}[\\mu](rf_{n},r\\underline{f}_{n},r\\overset{\\circ}{{\\lambda}}_{n})=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),"
+    },
+    {
+        "gt_idx": [
+            8
+        ],
+        "gt": "$$r^{2}\\left(\\operatorname{tr}\\chi-\\frac{2}{r}\\right)+r\\operatorname{div}^{\\mathbf{S}}(rf_{n})-2R_{n}^{\\#}+rf_{n}\\cdot r\\eta=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),$$",
+        "pred_idx": [
+            8
+        ],
+        "pred": "\\[ r^{2}\\left(\\mathrm{tr}\\chi-\\frac{2}{r}\\right)+r\\mathrm{div}^{\\mathbf{S}}(rf_{n})-2R_{n}^{\\#}+rf_{n}\\cdot r\\eta=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right), \\]",
+        "edit": 0.0,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            10
+        ],
+        "pred_position": 1643,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "r^2(tr\\chi-\\frac2)+rdiv^s(rf_n)-2r_n^{\\#}+rf_n\\cdotr\\eta=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "norm_pred": "r^2(tr\\chi-\\frac2)+rdiv^s(rf_n)-2r_n^{\\#}+rf_n\\cdotr\\eta=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "gt_cdm": "r^{2}(\\operatorname{tr}\\chi-\\frac{2}{r})+r\\operatorname{div}^{\\mathbf{S}}(rf_{n})-2R_{n}^{\\#}+rf_{n}\\cdot r\\eta=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "pred_cdm_alt": "r^{2}(\\mathrm{tr}\\chi-\\frac{2}{r})+r\\mathrm{div}^{\\mathbf{S}}(rf_{n})-2R_{n}^{\\#}+rf_{n}\\cdot r\\eta=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 92,
+        "metric": {
+            "Edit_dist": 0.0,
+            "CDM": 1.0
+        },
+        "Edit_num": 0,
+        "img_id_cdm": "19",
+        "pred_cdm": "r^{2}\\left(\\mathrm{tr}\\chi-\\frac{2}{r}\\right)+r\\mathrm{div}^{\\mathbf{S}}(rf_{n})-2R_{n}^{\\#}+rf_{n}\\cdot r\\eta=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),"
+    },
+    {
+        "gt_idx": [
+            9
+        ],
+        "gt": "$$r^{2}\\left(\\operatorname{tr}\\underline{\\chi}+\\frac{2}{r}\\right)-4m+r\\operatorname{div}^{\\mathbf{S}}(r\\underline{f}_{n})+2R_{n}^{\\#}+rf_{n}\\cdot r\\underline{\\xi}=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right).$$",
+        "pred_idx": [
+            9
+        ],
+        "pred": "\\[ r^{2}\\left(\\mathrm{tr}\\underline{{\\chi}}+\\frac{2}{r}\\right)-4m+r\\mathrm{div}^{\\mathbf{S}}(r\\underline{{f}}_{n})+2R_{n}^{\\#}+rf_{n}\\cdot r\\underline{{\\xi}}=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right). \\]",
+        "edit": 0.0,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            11
+        ],
+        "pred_position": 1819,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "r^2(tr\\underline{\\chi}+\\frac2)-4m+rdiv^s(r\\underlinef_n)+2r_n^{\\#}+rf_n\\cdotr\\underline{\\xi}=o(\\frac\\varepsilon_0{u^\\delta_dec)",
+        "norm_pred": "r^2(tr\\underline{\\chi}+\\frac2)-4m+rdiv^s(r\\underlinef_n)+2r_n^{\\#}+rf_n\\cdotr\\underline{\\xi}=o(\\frac\\varepsilon_0{u^\\delta_dec)",
+        "gt_cdm": "r^{2}(\\operatorname{tr}\\underline{\\chi}+\\frac{2}{r})-4m+r\\operatorname{div}^{\\mathbf{S}}(r\\underline{f}_{n})+2R_{n}^{\\#}+rf_{n}\\cdot r\\underline{\\xi}=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}).",
+        "pred_cdm_alt": "r^{2}(\\mathrm{tr}\\underline{{\\chi}}+\\frac{2}{r})-4m+r\\mathrm{div}^{\\mathbf{S}}(r\\underline{{f}}_{n})+2R_{n}^{\\#}+rf_{n}\\cdot r\\underline{{\\xi}}=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}).",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 127,
+        "metric": {
+            "Edit_dist": 0.0,
+            "CDM": 1.0
+        },
+        "Edit_num": 0,
+        "img_id_cdm": "20",
+        "pred_cdm": "r^{2}\\left(\\mathrm{tr}\\underline{{\\chi}}+\\frac{2}{r}\\right)-4m+r\\mathrm{div}^{\\mathbf{S}}(r\\underline{{f}}_{n})+2R_{n}^{\\#}+rf_{n}\\cdot r\\underline{{\\xi}}=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right)."
+    },
+    {
+        "gt_idx": [
+            10
+        ],
+        "gt": "$$\\mathop{\\lim }\\limits_{{{C}_{u},r \\rightarrow  \\infty }}{\\left( {r}^{5}\\operatorname{div}\\beta \\right) }_{\\ell  = 1,{S}^{\\prime },{J}^{\\prime \\left( p\\right) }} + \\frac{3}{2}{( \\mathscr{P}{\\mathop{\\operatorname{div}}\\limits^{ \\circ  }}{~}^{\\prime }F) }_{\\ell  = 1,{S}^{\\prime },{J}^{\\prime( p) } } + \\mathcal{L}\\left\\lbrack  {\\operatorname{div}\\beta }\\right\\rbrack  \\left( {F,\\underline{F},\\Lambda }\\right)  = O\\left( \\frac{{\\varepsilon }_{0}}{{u}^{{\\delta }_{dec}}}\\right) ,$$",
+        "pred_idx": [
+            10
+        ],
+        "pred": "\\[ \\operatorname*{lim}_{C_{u},r\\rightarrow\\infty}(r^{5}\\operatorname{div}\\beta)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}+\\frac{3}{2}(\\mathscr{P}\\overset{\\circ}{\\mathrm{div}}{~}^{\\prime}F)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}+\\mathcal{L}[\\operatorname{div}\\beta](F,\\underline{F},\\Lambda)=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right), \\]",
+        "edit": 0.2450592885375494,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            13
+        ],
+        "pred_position": 2146,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "\\mathop{\\lim}\\limits_c_u,rarrow\\infty(^5div\\beta)_{\\ell=1,s^{\\prime},j^\\prime(p)+\\frac32{(p{\\mathopdiv\\limits^{\\circ}^{\\prime}f)}_{\\ell=1,s^{\\prime},j^\\prime(p)+l\\lbrack{div\\beta}\\rbrack({f,\\underlinef,\\lambda})=o(\\frac{\\varepsilon}_0}{u^{\\delta}_dec}),",
+        "norm_pred": "*lim_c_u,rarrow\\infty(r^5div\\beta)_{\\ell=1,s^{\\prime},j^\\prime(p)+\\frac32(p\\overset{\\circ}div^{\\prime}f)_{\\ell=1,s^{\\prime},j^\\prime(p)+l[div\\beta](f,\\underlinef,\\lambda)=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "gt_cdm": "\\lim_{{{C}_{u},r \\rightarrow  \\infty }}{( {r}^{5}\\operatorname{div}\\beta ) }_{\\ell  = 1,{S}^{\\prime },{J}^{\\prime ( p) }} + \\frac{3}{2}{( \\mathscr{P}{\\operatorname{div}^{ \\circ  }}{~}^{\\prime }F) }_{\\ell  = 1,{S}^{\\prime },{J}^{\\prime( p) } } + \\mathcal{L}\\lbrack  {\\operatorname{div}\\beta }\\rbrack  ( {F,\\underline{F},\\Lambda })  = O( \\frac{{\\varepsilon }_{0}}{{u}^{{\\delta }_{dec}}}) ,",
+        "pred_cdm_alt": "\\operatorname*{lim}_{C_{u},r\\rightarrow\\infty}(r^{5}\\operatorname{div}\\beta)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}+\\frac{3}{2}(\\mathscr{P}\\overset{\\circ}{\\mathrm{div}}{~}^{\\prime}F)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}+\\mathcal{L}[\\operatorname{div}\\beta](F,\\underline{F},\\Lambda)=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 253,
+        "metric": {
+            "Edit_dist": 0.2450592885375494,
+            "CDM": 1.0
+        },
+        "Edit_num": 62,
+        "img_id_cdm": "21",
+        "pred_cdm": "\\operatorname*{lim}_{C_{u},r\\rightarrow\\infty}(r^{5}\\operatorname{div}\\beta)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}+\\frac{3}{2}(\\mathscr{P}\\overset{\\circ}{\\mathrm{div}}{~}^{\\prime}F)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}+\\mathcal{L}[\\operatorname{div}\\beta](F,\\underline{F},\\Lambda)=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),"
+    },
+    {
+        "gt_idx": [
+            11
+        ],
+        "gt": "$$\\lim_{C_{u},r\\rightarrow\\infty}(r^{5}\\operatorname{curl}\\beta)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}-(2am,0,0)$$",
+        "pred_idx": [
+            11
+        ],
+        "pred": "\\[ \\operatorname*{lim}_{C_{u},r\\to\\infty}\\bigl(r^{5}\\operatorname{curl}\\beta\\bigr)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}-(2am,0,0) \\]",
+        "edit": 0.17857142857142858,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            14
+        ],
+        "pred_position": 2485,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "\\lim_c_u,rarrow\\infty(r^5curl\\beta)_{\\ell=1,s^{\\prime},j^\\prime(p)-(2am,0,0)",
+        "norm_pred": "*lim_c_u,r\\to\\infty\\bigl(r^5curl\\beta\\bigr)_{\\ell=1,s^{\\prime},j^\\prime(p)-(2am,0,0)",
+        "gt_cdm": "\\lim_{C_{u},r\\rightarrow\\infty}(r^{5}\\operatorname{curl}\\beta)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}-(2am,0,0)",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 84,
+        "metric": {
+            "Edit_dist": 0.17857142857142858,
+            "CDM": 1.0
+        },
+        "Edit_num": 15,
+        "img_id_cdm": "22",
+        "pred_cdm": "\\operatorname*{lim}_{C_{u},r\\to\\infty}\\bigl(r^{5}\\operatorname{curl}\\beta\\bigr)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}-(2am,0,0)"
+    },
+    {
+        "gt_idx": [
+            12
+        ],
+        "gt": "$$+\\frac{3}{2}({\\operatorname*{\\mathscr{P}\\overset{\\circ}{\\mathrm{curl}}}}{~}^{\\prime}F)_{\\ell=1,S^{\\prime},J^{\\prime{(p)}}}+\\mathcal{L}[\\operatorname{curl}\\beta](F,\\underline{F},\\Lambda)=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),\\tag{5.45}$$",
+        "pred_idx": [
+            12
+        ],
+        "pred": "\\[ +\\frac{3}{2}(\\mathscr{P}\\overset{\\circ}{\\mathrm{curl}}{~}^{\\prime}F)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}+\\mathcal{L}[\\operatorname{curl}\\beta](F,\\underline{F},\\Lambda)=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right), \\]",
+        "edit": 0.027210884353741496,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            15
+        ],
+        "pred_position": 2618,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "+\\frac32({*{p\\overset{\\circ}curl^{\\prime}f)_{\\ell=1,s^{\\prime},j^{\\prime(p)+l[curl\\beta](f,\\underlinef,\\lambda)=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "norm_pred": "+\\frac32(p\\overset{\\circ}curl^{\\prime}f)_{\\ell=1,s^{\\prime},j^\\prime(p)+l[curl\\beta](f,\\underlinef,\\lambda)=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "gt_cdm": "+\\frac{3}{2}({\\operatorname*{\\mathscr{P}\\overset{\\circ}{\\mathrm{curl}}}}{~}^{\\prime}F)_{\\ell=1,S^{\\prime},J^{\\prime{(p)}}}+\\mathcal{L}[\\operatorname{curl}\\beta](F,\\underline{F},\\Lambda)=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "pred_cdm_alt": "+\\frac{3}{2}(\\mathscr{P}\\overset{\\circ}{\\mathrm{curl}}{~}^{\\prime}F)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}+\\mathcal{L}[\\operatorname{curl}\\beta](F,\\underline{F},\\Lambda)=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 147,
+        "metric": {
+            "Edit_dist": 0.027210884353741496,
+            "CDM": 1.0
+        },
+        "Edit_num": 4,
+        "img_id_cdm": "23",
+        "pred_cdm": "+\\frac{3}{2}(\\mathscr{P}\\overset{\\circ}{\\mathrm{curl}}{~}^{\\prime}F)_{\\ell=1,S^{\\prime},J^{\\prime(p)}}+\\mathcal{L}[\\operatorname{curl}\\beta](F,\\underline{F},\\Lambda)=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),"
+    },
+    {
+        "gt_idx": [
+            13
+        ],
+        "gt": "$$(\\mathscr{M})_{\\ell\\geq2,S^{\\prime},J^{\\prime(p)}}+((\\mathring{\\Delta}^{^{\\prime}}+2)\\Lambda)_{\\ell\\geq2,S^{\\prime},J^{{\\prime}(p)}}+\\mathcal{L}[\\mu](F,F,\\Lambda)=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),$$",
+        "pred_idx": [
+            13
+        ],
+        "pred": "\\[ (\\mathscr{M})_{\\ell\\geq2,S^{\\prime},J^{\\prime(p)}}+((\\mathring{\\Delta}^{^{\\prime}}+2)\\Lambda)_{\\ell\\geq2,S^{\\prime},J^{\\prime(p)}}+\\mathcal{L}[\\mu](F,F,\\Lambda)=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right), \\]",
+        "edit": 0.01744186046511628,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            16
+        ],
+        "pred_position": 2849,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "(m)_{\\ell\\geq2,s^{\\prime},j^\\prime(p)+((\\mathring{\\delta}^{^{\\prime}+2)\\lambda)_{\\ell\\geq2,s^{\\prime},j^{\\prime}(p)}+l[\\mu](f,f,\\lambda)=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "norm_pred": "(m)_{\\ell\\geq2,s^{\\prime},j^\\prime(p)+((\\mathring{\\delta}^{^{\\prime}+2)\\lambda)_{\\ell\\geq2,s^{\\prime},j^\\prime(p)+l[\\mu](f,f,\\lambda)=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "gt_cdm": "(\\mathscr{M})_{\\ell\\geq2,S^{\\prime},J^{\\prime(p)}}+((\\mathring{\\Delta}^{^{\\prime}}+2)\\Lambda)_{\\ell\\geq2,S^{\\prime},J^{{\\prime}(p)}}+\\mathcal{L}[\\mu](F,F,\\Lambda)=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "pred_cdm_alt": "(\\mathscr{M})_{\\ell\\geq2,S^{\\prime},J^{\\prime(p)}}+((\\mathring{\\Delta}^{^{\\prime}}+2)\\Lambda)_{\\ell\\geq2,S^{\\prime},J^{\\prime(p)}}+\\mathcal{L}[\\mu](F,F,\\Lambda)=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 172,
+        "metric": {
+            "Edit_dist": 0.01744186046511628,
+            "CDM": 1.0
+        },
+        "Edit_num": 3,
+        "img_id_cdm": "24",
+        "pred_cdm": "(\\mathscr{M})_{\\ell\\geq2,S^{\\prime},J^{\\prime(p)}}+((\\mathring{\\Delta}^{^{\\prime}}+2)\\Lambda)_{\\ell\\geq2,S^{\\prime},J^{\\prime(p)}}+\\mathcal{L}[\\mu](F,F,\\Lambda)=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),"
+    },
+    {
+        "gt_idx": [
+            14
+        ],
+        "gt": "$$\\mathscr{X}+\\overset{\\circ}{\\operatorname*{\\operatorname*{div}}}^{\\prime}F-2R^{\\#}+F\\cdot\\mathscr{H}=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),$$",
+        "pred_idx": [
+            14
+        ],
+        "pred": "\\[ \\mathscr{X}+\\mathring{\\operatorname{div}}{}^{\\prime}F-2R^{\\#}+F\\cdot\\mathscr{H}=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right), \\]",
+        "edit": 0.19540229885057472,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            17
+        ],
+        "pred_position": 3075,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "x+\\overset{\\circ}{*{*div}^{\\prime}f-2r^{\\#}+f\\cdoth=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "norm_pred": "x+\\mathringdiv^{\\prime}f-2r^{\\#}+f\\cdoth=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "gt_cdm": "\\mathscr{X}+\\overset{\\circ}{\\operatorname*{\\operatorname*{div}}}^{\\prime}F-2R^{\\#}+F\\cdot\\mathscr{H}=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "pred_cdm_alt": "\\mathscr{X}+\\mathring{\\operatorname{div}}{}^{\\prime}F-2R^{\\#}+F\\cdot\\mathscr{H}=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 87,
+        "metric": {
+            "Edit_dist": 0.19540229885057472,
+            "CDM": 0.966
+        },
+        "Edit_num": 17,
+        "img_id_cdm": "25",
+        "pred_cdm": "\\mathscr{X}+\\mathring{\\operatorname{div}}{}^{\\prime}F-2R^{\\#}+F\\cdot\\mathscr{H}=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),"
+    },
+    {
+        "gt_idx": [
+            15
+        ],
+        "gt": "$$\\underline{\\mathscr{X}}-4m+\\operatorname*{div}^{\\circ}{^{\\prime}}\\underline{F}+2R^{\\#}+F\\cdot\\underline{\\mathscr{Y}}=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),$$",
+        "pred_idx": [
+            15
+        ],
+        "pred": "\\[ \\underline{\\mathscr{X}}-4m+\\mathring{\\operatorname{div}}{}^{\\prime}\\underline{F}+2R^{\\#}+F\\cdot\\underline{\\mathscr{Y}}=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right), \\]",
+        "edit": 0.11818181818181818,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            18
+        ],
+        "pred_position": 3220,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "\\underlinex-4m+*div^{\\circ}{^{\\prime}\\underlinef+2r^{\\#}+f\\cdot\\underliney=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "norm_pred": "\\underlinex-4m+\\mathringdiv^{\\prime}\\underlinef+2r^{\\#}+f\\cdot\\underliney=o(\\frac\\varepsilon_0{u^\\delta_dec),",
+        "gt_cdm": "\\underline{\\mathscr{X}}-4m+\\operatorname*{div}^{\\circ}{^{\\prime}}\\underline{F}+2R^{\\#}+F\\cdot\\underline{\\mathscr{Y}}=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "pred_cdm_alt": "\\underline{\\mathscr{X}}-4m+\\mathring{\\operatorname{div}}{}^{\\prime}\\underline{F}+2R^{\\#}+F\\cdot\\underline{\\mathscr{Y}}=O(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 110,
+        "metric": {
+            "Edit_dist": 0.11818181818181818,
+            "CDM": 0.971
+        },
+        "Edit_num": 13,
+        "img_id_cdm": "26",
+        "pred_cdm": "\\underline{\\mathscr{X}}-4m+\\mathring{\\operatorname{div}}{}^{\\prime}\\underline{F}+2R^{\\#}+F\\cdot\\underline{\\mathscr{Y}}=O\\left(\\frac{\\varepsilon_{0}}{u^{\\delta_{dec}}}\\right),"
+    },
+    {
+        "gt_idx": [
+            16
+        ],
+        "gt": "$${r}^{2}\\left( {\\operatorname{tr}{\\chi }^{\\prime } - \\frac{2}{{r}^{\\prime }}}\\right)  = {r}^{2}\\left( {\\operatorname{tr}\\chi  - \\frac{2}{r}}\\right)  + r~{\\operatorname{div}}^{\\prime }F - 2{R}^{\\# } + F \\cdot  {r\\eta } + O\\left( {r}^{-1}\\right) ,$$",
+        "pred_idx": [
+            16
+        ],
+        "pred": "\\[ r^{2}\\left(\\mathrm{tr}\\chi^{\\prime}-\\frac{2}{r^{\\prime}}\\right)=r^{2}\\left(\\mathrm{tr}\\chi-\\frac{2}{r}\\right)+r\\mathrm{div}^{\\prime}F-2R^{\\#}+F\\cdot r\\eta+O(r^{-1}), \\]",
+        "edit": 0.08823529411764706,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            22
+        ],
+        "pred_position": 3736,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "^2({tr{\\chi}^{\\prime}-\\frac2{^{\\prime})=^2(tr\\chi-\\frac2)+rdiv^{\\prime}f-2r^{\\#}+f\\cdot{r\\eta}+o(^-1),",
+        "norm_pred": "r^2(tr\\chi^{\\prime}-\\frac2{r^{\\prime})=r^2(tr\\chi-\\frac2)+rdiv^{\\prime}f-2r^{\\#}+f\\cdotr\\eta+o(r^-1),",
+        "gt_cdm": "{r}^{2}( {\\operatorname{tr}{\\chi }^{\\prime } - \\frac{2}{{r}^{\\prime }}})  = {r}^{2}( {\\operatorname{tr}\\chi  - \\frac{2}{r}})  + r~{\\operatorname{div}}^{\\prime }F - 2{R}^{\\# } + F \\cdot  {r\\eta } + O( {r}^{-1}) ,",
+        "pred_cdm_alt": "r^{2}(\\mathrm{tr}\\chi^{\\prime}-\\frac{2}{r^{\\prime}})=r^{2}(\\mathrm{tr}\\chi-\\frac{2}{r})+r\\mathrm{div}^{\\prime}F-2R^{\\#}+F\\cdot r\\eta+O(r^{-1}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 102,
+        "metric": {
+            "Edit_dist": 0.08823529411764706,
+            "CDM": 1.0
+        },
+        "Edit_num": 9,
+        "img_id_cdm": "27",
+        "pred_cdm": "r^{2}\\left(\\mathrm{tr}\\chi^{\\prime}-\\frac{2}{r^{\\prime}}\\right)=r^{2}\\left(\\mathrm{tr}\\chi-\\frac{2}{r}\\right)+r\\mathrm{div}^{\\prime}F-2R^{\\#}+F\\cdot r\\eta+O(r^{-1}),"
+    },
+    {
+        "gt_idx": [
+            17
+        ],
+        "gt": "$$r^{2(a)}\\operatorname{tr}\\chi^{\\prime}=r^{2(a)}\\operatorname{tr}\\chi+r\\operatorname{curl}^{\\prime}F+F\\wedge r\\eta+O(r^{-1}),$$",
+        "pred_idx": [
+            17
+        ],
+        "pred": "\\[ r^{2}\\left(a\\right)\\mathrm{tr}\\chi^{\\prime}=r^{2}\\left(a\\right)\\mathrm{tr}\\chi+r\\mathrm{curl}^{\\prime}F+F\\wedge r\\eta+O(r^{-1}), \\]",
+        "edit": 0.0,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            23
+        ],
+        "pred_position": 3911,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "r^2(a)tr\\chi^{\\prime}=r^2(a)tr\\chi+rcurl^{\\prime}f+f\\wedger\\eta+o(r^-1),",
+        "norm_pred": "r^2(a)tr\\chi^{\\prime}=r^2(a)tr\\chi+rcurl^{\\prime}f+f\\wedger\\eta+o(r^-1),",
+        "gt_cdm": "r^{2(a)}\\operatorname{tr}\\chi^{\\prime}=r^{2(a)}\\operatorname{tr}\\chi+r\\operatorname{curl}^{\\prime}F+F\\wedge r\\eta+O(r^{-1}),",
+        "pred_cdm_alt": "r^{2}(a)\\mathrm{tr}\\chi^{\\prime}=r^{2}(a)\\mathrm{tr}\\chi+r\\mathrm{curl}^{\\prime}F+F\\wedge r\\eta+O(r^{-1}),",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 72,
+        "metric": {
+            "Edit_dist": 0.0,
+            "CDM": 1.0
+        },
+        "Edit_num": 0,
+        "img_id_cdm": "28",
+        "pred_cdm": "r^{2}\\left(a\\right)\\mathrm{tr}\\chi^{\\prime}=r^{2}\\left(a\\right)\\mathrm{tr}\\chi+r\\mathrm{curl}^{\\prime}F+F\\wedge r\\eta+O(r^{-1}),"
+    },
+    {
+        "gt_idx": [
+            0
+        ],
+        "gt": "$$B = \\frac{{\\mu }_{0}}{2\\pi }\\frac{m}{{x}^{3}} = \\frac{{\\mu }_{0}}{2\\pi }\\frac{m}{{x}^{3}}{e}_{\\mathrm{n}}$$",
+        "pred_idx": [
+            0
+        ],
+        "pred": "\\[ B=\\frac{\\mu_{0}}{2\\pi}\\frac{m}{x^{3}}=\\frac{\\mu_{0}}{2\\pi}\\frac{m}{x^{3}}e_{n} \\]",
+        "edit": 0.0967741935483871,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            2
+        ],
+        "pred_position": 1,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+        "norm_gt": "b=\\frac{\\mu}_0}{2\\pi}\\fracmx^3=\\frac{\\mu}_0}{2\\pi}\\fracmx^3e_n",
+        "norm_pred": "b=\\frac\\mu_0{2\\pi}\\fracmx^3=\\frac\\mu_0{2\\pi}\\fracmx^3e_n",
+        "gt_cdm": "B = \\frac{{\\mu }_{0}}{2\\pi }\\frac{m}{{x}^{3}} = \\frac{{\\mu }_{0}}{2\\pi }\\frac{m}{{x}^{3}}{e}_{\\mathrm{n}}",
+        "image_name": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+        "upper_len": 62,
+        "metric": {
+            "Edit_dist": 0.0967741935483871,
+            "CDM": 1.0
+        },
+        "Edit_num": 6,
+        "img_id_cdm": "29",
+        "pred_cdm": "B=\\frac{\\mu_{0}}{2\\pi}\\frac{m}{x^{3}}=\\frac{\\mu_{0}}{2\\pi}\\frac{m}{x^{3}}e_{n}"
+    },
+    {
+        "gt_idx": [
+            1
+        ],
+        "gt": "$$\\mathrm{d}B={\\frac{\\mu_{0}}{2}}{\\frac{R^{2}In\\mathrm{d}x}{\\left(R^{2}+x^{2}\\right)^{3/2}}}\\tag{1}$$",
+        "pred_idx": [
+            1
+        ],
+        "pred": "\\[ \\mathrm{d}B=\\frac{\\mu_{0}}{2}\\frac{R^{2}\\mathrm{Ind}x}{(R^{2}+x^{2})^{3/2}} \\]",
+        "edit": 0.023255813953488372,
+        "gt_category_type": "equation_isolated",
+        "gt_position": [
+            12
+        ],
+        "pred_position": 492,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+        "norm_gt": "db=\\frac\\mu_02{\\fracr^2indx{(r^2+x^2)^{3/2}",
+        "norm_pred": "db=\\frac\\mu_02\\fracr^2indx{(r^2+x^2)^{3/2}",
+        "gt_cdm": "\\mathrm{d}B={\\frac{\\mu_{0}}{2}}{\\frac{R^{2}In\\mathrm{d}x}{(R^{2}+x^{2})^{3/2}}}",
+        "image_name": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+        "upper_len": 43,
+        "metric": {
+            "Edit_dist": 0.023255813953488372,
+            "CDM": 1.0
+        },
+        "Edit_num": 1,
+        "img_id_cdm": "30",
+        "pred_cdm": "\\mathrm{d}B=\\frac{\\mu_{0}}{2}\\frac{R^{2}\\mathrm{Ind}x}{(R^{2}+x^{2})^{3/2}}"
+    }
+]

@@ -1,0 +1,647 @@
+﻿Predictions: C:/Users/AMD/AppData/Local/OmniDocBenchAMD/f56bc14ec4e4/repo/predictions/vl18_rocm_smoke_rep10 (10 Markdown files)
+Rendered run config: C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\eval-infra\01-omnidocbench\OmniDocBench\run_v16-cdm-vl18-smoke-10.yaml
+PYTHONUTF8=1 set for this run. If you call pdf_validation.py directly,
+set PYTHONUTF8=1 yourself, or see docs/pitfalls.md#pythonutf8.
+Scoring with config v16-cdm-vl18-smoke-10.yaml ...
+powershell : 
+所在位置 行:5 字符: 1
++ powershell -ExecutionPolicy Bypass -File eval-infra\03-scoring\score. ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  0%|                                                                                                                | 
+0/10 [00:00<?, ?it/s]
+Processing page-9cca07f9-2e06-4da7-b4f4-496c6e305543.md:   0%|                                                       | 
+0/10 [00:53<?, ?it/s]
+Processing page-9cca07f9-2e06-4da7-b4f4-496c6e305543.md:  10%|####7                                          | 1/10 [00
+:53<08:04, 53.86s/it]2026-12-03 10:12:55.716 | INFO     | src.dataset.end2end_dataset:_match_display_formula_candidates
+:1576 - [formula-match-candidate] page-8524b54d-6372-4f9e-a662-5254349cfda3.png: choose=quick_unsplit page_cost=6.6964
+
+Processing page-8524b54d-6372-4f9e-a662-5254349cfda3.md:  10%|####7                                          | 1/10 [01
+:06<08:04, 53.86s/it]
+Processing page-8524b54d-6372-4f9e-a662-5254349cfda3.md:  20%|#########4                                     | 2/10 [01
+:06<03:55, 29.44s/it]
+Processing page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.md:  20%|#########4                                     | 2/10 [01
+:06<03:55, 29.44s/it]
+Processing page-1955f827-fb35-4806-b3a4-463d9e0d6cc8.md:  20%|#########4                                     | 2/10 [01
+:06<03:55, 29.44s/it]
+Processing page-014f6999-c15c-41e8-8d06-47d7523fe352.md:  20%|#########4                                     | 2/10 [01
+:06<03:55, 29.44s/it]2026-12-03 10:13:04.929 | INFO     | src.dataset.end2end_dataset:_match_display_formula_candidates
+:1576 - [formula-match-candidate] page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png: choose=quick_unsplit page_cost=2.1200
+
+Processing page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.md:  20%|#########4                                     | 2/10 [01
+:15<03:55, 29.44s/it]
+Processing page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.md:  60%|############################2                  | 6/10 [01
+:15<00:34,  8.52s/it]
+Processing yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.md:  60%|#####3   | 6/10 [01
+:15<00:34,  8.52s/it]2026-12-03 10:14:33.168 | WARNING  | src.dataset.end2end_dataset:_log_slow_stage:115 - [match-stag
+e-slow] jiaocaineedrop_55196913.pdf_0.jpg: stage=page_total elapsed=88.16s
+
+Processing jiaocaineedrop_55196913.pdf_0.md:  60%|###################################4                       | 6/10 [02
+:43<00:34,  8.52s/it]
+Processing jiaocaineedrop_55196913.pdf_0.md:  80%|###############################################2           | 8/10 [02
+:43<00:42, 21.16s/it]
+Processing docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.md:  80%|###################2    | 8/10 [02
+:46<00:42, 21.16s/it]
+Processing docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.md:  90%|#####################6  | 9/10 [02
+:46<00:17, 17.47s/it]
+Processing newspaper_401c73055b88a62c479edd3d490cea8a_1.md:  90%|#######################################6    | 9/10 [02
+:46<00:17, 17.47s/it]
+Processing newspaper_401c73055b88a62c479edd3d490cea8a_1.md: 100%|###########################################| 10/10 [02
+:46<00:00, 16.66s/it]
+###### Process:  vl18_rocm_smoke_rep10_quick_match
+【text_block】
+Edit_dist:
+---------------  ----------
+ALL_page_avg     0.00701166
+edit_whole       0.0101886
+edit_sample_avg  0.00909625
+---------------  ----------
+====================================================================================================
+----Anno Attribute---------------
+sample_count:
+
+====================================================================================================
+Edit_dist:
+--------------------------------  -----------
+ALL                               0.00701166
+None                              0.000320513
+data_source: academic_literature  0.000320513
+data_source: book                 0
+data_source: colorful_textbook    0
+data_source: exam_paper           0.0388601
+data_source: newspaper            0.0154405
+data_source: research_report      0.00816327
+geometric_deformation             0
+language: en_ch_mixed             0
+language: english                 0.000213675
+language: simplified_chinese      0.0124928
+layout: 1andmore_column           0
+layout: double_column             0.0197506
+layout: other_layout              0.00772025
+layout: single_column             0.00204082
+subset: equation_hard             0
+subset: layout_hard               0
+subset: table_hard                0.00816327
+subset: v1.5                      0.0137354
+with_watermark                    0
+--------------------------------  -----------
+====================================================================================================
+[CDM] texlive_root=C:\Users\AMD\texlive\2026
+[CDM] texlive_bin=C:\Users\AMD\texlive\2026\bin\windows
+[CDM] pdflatex=C:\Users\AMD\texlive\2026\bin\windows\pdflatex.EXE
+[CDM] pdflatex_version=pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)
+[CDM] kpsewhich=C:\Users\AMD\texlive\2026\bin\windows\kpsewhich.EXE
+
+[CDM] kpsewhich_texmfroot=C:/Users/AMD/texlive/2026
+[CDM] texmfcnf=C:\Users\AMD\texlive\2026;C:\Users\AMD\texlive\2026\texmf-dist\web2c
+[CDM] cjk_font=gkai
+[CDM] cjk_sty=c:/Users/AMD/texlive/2026/texmf-dist/tex/latex/cjk/texinput/CJK.sty
+[CDM] cjk_font_fd=c:/Users/AMD/texlive/2026/texmf-dist/tex/latex/cjk/texinput/UTF8/c70gkai.fd
+[CDM] workers=4 samples=31
+CDM:   0%|                                                                                                           | 
+0/31 [00:00<?, ?it/s]
+CDM:   3%|###1                                                                                               | 1/31 [00
+:05<02:33,  5.13s/it]
+CDM:  10%|#########5                                                                                         | 3/31 [00
+:07<00:57,  2.04s/it]
+CDM:  13%|############7                                                                                      | 4/31 [00
+:07<00:37,  1.38s/it]C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\.venv\Lib\site-packages\PIL\Image.py:1136:
+ UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+
+CDM:  16%|###############9                                                                                   | 5/31 [00
+:08<00:38,  1.49s/it]
+CDM:  23%|######################3                                                                            | 7/31 [00
+:10<00:27,  1.13s/it]
+CDM:  26%|#########################5                                                                         | 8/31 [00
+:10<00:21,  1.07it/s]
+CDM:  32%|###############################6                                                                  | 10/31 [00
+:11<00:12,  1.65it/s]
+CDM:  35%|##################################7                                                               | 11/31 [00
+:12<00:15,  1.33it/s]
+CDM:  39%|#####################################9                                                            | 12/31 [00
+:12<00:12,  1.53it/s]
+CDM:  42%|#########################################                                                         | 13/31 [00
+:13<00:14,  1.27it/s]
+CDM:  45%|############################################2                                                     | 14/31 [00
+:14<00:12,  1.38it/s]
+CDM:  48%|###############################################4                                                  | 15/31 [00
+:14<00:09,  1.70it/s]
+CDM:  52%|##################################################5                                               | 16/31 [00
+:15<00:09,  1.53it/s]
+CDM:  55%|#####################################################7                                            | 17/31 [00
+:16<00:09,  1.53it/s]
+CDM:  58%|########################################################9                                         | 18/31 [00
+:17<00:12,  1.05it/s]
+CDM:  61%|############################################################                                      | 19/31 [00
+:18<00:08,  1.35it/s]
+CDM:  65%|###############################################################2                                  | 20/31 [00
+:18<00:08,  1.37it/s]
+CDM:  68%|##################################################################3                               | 21/31 [00
+:19<00:07,  1.36it/s]
+CDM:  71%|#####################################################################5                            | 22/31 [00
+:19<00:05,  1.76it/s]
+CDM:  74%|########################################################################7                         | 23/31 [00
+:21<00:06,  1.14it/s]
+CDM:  77%|###########################################################################8                      | 24/31 [00
+:22<00:06,  1.14it/s]
+CDM:  81%|###############################################################################                   | 25/31 [00
+:22<00:04,  1.23it/s]
+CDM:  84%|##################################################################################1               | 26/31 [00
+:22<00:03,  1.63it/s]
+CDM:  87%|#####################################################################################3            | 27/31 [00
+:24<00:03,  1.12it/s]
+CDM:  94%|###########################################################################################6      | 29/31 [00
+:25<00:01,  1.46it/s]
+CDM:  97%|##############################################################################################8   | 30/31 [00
+:25<00:00,  1.55it/s]
+CDM: 100%|##################################################################################################| 31/31 [00
+:25<00:00,  1.97it/s]
+CDM: 100%|##################################################################################################| 31/31 [00
+:26<00:00,  1.17it/s]
+【display_formula】
+Edit_dist:
+---------------  ---------
+ALL_page_avg     0.0686987
+edit_whole       0.0793846
+edit_sample_avg  0.0690102
+---------------  ---------
+====================================================================================================
+CDM:
+---  -----
+all  0.996
+---  -----
+====================================================================================================
+----Anno Attribute---------------
+sample_count:
+
+====================================================================================================
+CDM:
+--------------------------------  --------
+ALL                               0.997704
+data_source: academic_literature  0.993111
+data_source: book                 1
+geometric_deformation             1
+language: english                 0.996556
+language: simplified_chinese      1
+layout: single_column             0.997704
+subset: equation_hard             0.996556
+subset: layout_hard               1
+--------------------------------  --------
+====================================================================================================
+Edit_dist:
+--------------------------------  ---------
+ALL                               0.0686987
+data_source: academic_literature  0.0973451
+data_source: book                 0.0543754
+geometric_deformation             0.0666667
+language: english                 0.0697147
+language: simplified_chinese      0.0666667
+layout: single_column             0.0686987
+subset: equation_hard             0.0697147
+subset: layout_hard               0.0666667
+--------------------------------  ---------
+
+====================================================================================================
+TEDS:   0%|                                                                                                           |
+ 0/4 [00:00<?, ?it/s]
+TEDS:  25%|########################7                                                                          | 1/4 [00
+:04<00:13,  4.39s/it]
+TEDS:  50%|#################################################5                                                 | 2/4 [00
+:11<00:11,  5.96s/it]
+TEDS:  75%|##########################################################################2                        | 3/4 [00
+:18<00:06,  6.64s/it]
+TEDS: 100%|###################################################################################################| 4/4 [00
+:24<00:00,  6.23s/it]
+TEDS: 100%|###################################################################################################| 4/4 [00
+:24<00:00,  6.13s/it]
+【table】
+TEDS:
+---  --------
+all  0.964032
+---  --------
+====================================================================================================
+TEDS_structure_only:
+---  --------
+all  0.976974
+---  --------
+====================================================================================================
+Edit_dist:
+---------------  ---------
+ALL_page_avg     0.0135443
+edit_whole       0.0187441
+edit_sample_avg  0.022737
+---------------  ---------
+====================================================================================================
+----Anno Attribute---------------
+sample_count:
+
+====================================================================================================
+Edit_dist:
+--------------------------------  ---------
+ALL                               0.0135443
+data_source: academic_literature  0.0116796
+data_source: exam_paper           0
+data_source: research_report      0.0289532
+language: english                 0.0116796
+language: simplified_chinese      0.0144766
+layout: double_column             0
+layout: single_column             0.0203164
+subset: table_hard                0.0203164
+subset: v1.5                      0
+--------------------------------  ---------
+====================================================================================================
+TEDS:
+--------------------------------  --------
+ALL                               0.969786
+data_source: academic_literature  0.962589
+data_source: exam_paper           1
+data_source: research_report      0.94677
+language: english                 0.962589
+language: simplified_chinese      0.973385
+layout: double_column             1
+layout: single_column             0.95468
+subset: table_hard                0.95468
+subset: v1.5                      1
+--------------------------------  --------
+====================================================================================================
+TEDS_structure_only:
+--------------------------------  --------
+ALL                               0.984649
+data_source: academic_literature  1
+data_source: exam_paper           1
+data_source: research_report      0.953947
+language: english                 1
+language: simplified_chinese      0.976974
+layout: double_column             1
+layout: single_column             0.976974
+subset: table_hard                0.976974
+subset: v1.5                      1
+--------------------------------  --------
+====================================================================================================
+【reading_order】
+Edit_dist:
+---------------  ---------
+ALL_page_avg     0.149708
+edit_whole       0.0271739
+edit_sample_avg  0.149708
+---------------  ---------
+====================================================================================================
+----Anno Attribute---------------
+sample_count:
+
+====================================================================================================
+Edit_dist:
+--------------------------------  ---------
+ALL                               0.149708
+None                              0
+data_source: academic_literature  0.333333
+data_source: book                 0.111111
+data_source: colorful_textbook    0
+data_source: exam_paper           0.0526316
+data_source: newspaper            0
+data_source: research_report      0.111111
+geometric_deformation             0.333333
+language: en_ch_mixed             0
+language: english                 0.25
+language: simplified_chinese      0.0994152
+layout: 1andmore_column           0
+layout: double_column             0.0263158
+layout: other_layout              0
+layout: single_column             0.288889
+subset: equation_hard             0
+subset: layout_hard               0.166667
+subset: table_hard                0.555556
+subset: v1.5                      0.0131579
+with_watermark                    0
+--------------------------------  ---------
+====================================================================================================
+========== RUNTIME_ENVIRONMENT vl18_rocm_smoke_rep10_quick_match ==========
+save_name: vl18_rocm_smoke_rep10_quick_match
+[system]
+platform: Windows-10-10.0.26200-SP0
+python_version: 3.11.18 (main, Dec  1 2026, 15:59:28) [MSC v.1944 64 bit (AMD64)]
+python_executable: C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\.venv\Scripts\python.exe
+python_prefix: C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\.venv
+conda_env: 
+conda_prefix: 
+libc: 
+uname: Windows DESKTOP-OFPH7NM 10 10.0.26200 AMD64 AMD64 Family 26 Model 112 Stepping 0, AuthenticAMD
+[system_packages]
+package_manager: unavailable
+fontconfig: unavailable (no supported package manager found)
+ghostscript: unavailable (no supported package manager found)
+imagemagick: unavailable (no supported package manager found)
+latexml: unavailable (no supported package manager found)
+python3: unavailable (no supported package manager found)
+python3-pip: unavailable (no supported package manager found)
+python3-setuptools: unavailable (no supported package manager found)
+python3-wheel: unavailable (no supported package manager found)
+texlive-base: unavailable (no supported package manager found)
+texlive-binaries: unavailable (no supported package manager found)
+texlive-fonts-recommended: unavailable (no supported package manager found)
+texlive-lang-chinese: unavailable (no supported package manager found)
+texlive-lang-cjk: unavailable (no supported package manager found)
+texlive-latex-base: unavailable (no supported package manager found)
+texlive-latex-extra: unavailable (no supported package manager found)
+texlive-plain-generic: unavailable (no supported package manager found)
+[python_packages]
+Levenshtein: 0.27.3
+Pillow: 12.3.0
+PyYAML: 6.0.3
+apted: 1.0.3
+beautifulsoup4: 4.15.0
+evaluate: 0.4.6
+func-timeout: 4.3.5
+loguru: 0.7.3
+lxml: 6.1.1
+matplotlib: 3.11.1
+nltk: 3.10.0
+numpy: 2.4.6
+pandas: 3.0.5
+pip: 26.3
+pylatexenc: 2.10
+scipy: 1.17.1
+setuptools: 84.2.1
+tabulate: 0.10.0
+tqdm: 4.69.1
+wheel: 0.48.0
+[external_tools]
+convert: path=C:\Windows\system32\convert.EXE returncode=4 output=Invalid drive specification.
+ghostscript: path=gs returncode=None output=unavailable (FileNotFoundError: [WinError 2] 系统找不到指定的文件。)
+identify: path=C:\Users\AMD\Desktop\paddleocr\cdm-tools\imagemagick\identify.EXE returncode=0 output=Version: ImageMagick 7.1.2-26 Q16-HDRI x64 38ba210:20260621 https://imagemagick.org | Copyright: (C) 1999 ImageMagick Studio LLC | License: https://imagemagick.org/license/ | Features: Channel-masks(64-bit) Cipher DPC HDRI OpenCL OpenMP(2.0) | Delegates (built-in): bzlib cairo freetype gslib heic jng jp2 jpeg jxl lcms lqr lzma openexr pangocairo png ps raqm raw rsvg tiff webp xml zip zlib
+kpsewhich: path=C:\Users\AMD\texlive\2026\bin\windows\kpsewhich.EXE returncode=0 output=kpathsea version 6.4.2 | Copyright 2026 Karl Berry & Olaf Weber. | License LGPLv2.1+: GNU Lesser GPL version 2.1 or later <https://gnu.org/licenses/lgpl.html> | This is free software: you are free to change and redistribute it. | There is NO WARRANTY, to the extent permitted by law.
+latexmlc: path=latexmlc returncode=None output=unavailable (FileNotFoundError: [WinError 2] 系统找不到指定的文件。)
+magick: path=C:\Users\AMD\Desktop\paddleocr\cdm-tools\imagemagick\magick.EXE returncode=0 output=Version: ImageMagick 7.1.2-26 Q16-HDRI x64 38ba210:20260621 https://imagemagick.org | Copyright: (C) 1999 ImageMagick Studio LLC | License: https://imagemagick.org/license/ | Features: Channel-masks(64-bit) Cipher DPC HDRI OpenCL OpenMP(2.0) | Delegates (built-in): bzlib cairo freetype gslib heic jng jp2 jpeg jxl lcms lqr lzma openexr pangocairo png ps raqm raw rsvg tiff webp xml zip zlib
+pdflatex: path=C:\Users\AMD\texlive\2026\bin\windows\pdflatex.EXE returncode=0 output=pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026) | kpathsea version 6.4.2 | Copyright 2026 Han The Thanh (pdfTeX) et al. | There is NO warranty.  Redistribution of this software is | covered by the terms of both the pdfTeX copyright and
+tlmgr: path=C:\Users\AMD\texlive\2026\bin\windows\tlmgr.BAT returncode=None output=unavailable (FileNotFoundError: [WinError 2] 系统找不到指定的文件。)
+[texlive]
+cjk_font_family: gkai
+cjk_sty: status=ok path=c:\Users\AMD\texlive\2026\texmf-dist\tex\latex\cjk\texinput\CJK.sty version=4.8.5 (16-Oct-2021) date=2021/10/16 header=% This is the file CJK.sty of the CJK package
+cjk_font_fd: status=ok path=c:\Users\AMD\texlive\2026\texmf-dist\tex\latex\cjk\texinput\UTF8\c70gkai.fd version=4.8.5 (16-Oct-2021) date=2021/10/16 header=% This is the file c70gkai.fd of the CJK package
+
+========== END_RUNTIME_ENVIRONMENT vl18_rocm_smoke_rep10_quick_match ==========
+========== STAGE_EXECUTION vl18_rocm_smoke_rep10_quick_match ==========
+save_name: vl18_rocm_smoke_rep10_quick_match
+[page_match]
+workers: 1
+page_count: 10
+quick_match_truncated_timeout_sec: 300
+match_timeout_sec: 420
+fallbacks:
+  - page_timeout: count=0
+  - quick_match_timeout: count=0
+[display_formula.CDM]
+workers: 4
+timeout_sec: None
+sample_count: 31
+timeout_case_count: 0
+error_case_count: 0
+exception_case_count: 0
+[table.TEDS]
+workers: 1
+timeout_sec: 120.0
+sample_count: 4
+timeout_case_count: 0
+error_case_count: 0
+exception_case_count: 0
+
+========== END_STAGE_EXECUTION vl18_rocm_smoke_rep10_quick_match ==========
+========== FINAL_EVAL_RUN_REPORT vl18_rocm_smoke_rep10_quick_match ==========
+{
+  "notebook_metric_summary": {
+    "metrics": {
+      "display_formula_CDM": {
+        "notebook_value": 99.77037037037037,
+        "page_denominator": 3,
+        "raw": 0.9977037037037038
+      },
+      "reading_order_Edit_dist": {
+        "notebook_value": 0.1497076023391813,
+        "page_denominator": 10,
+        "raw": 0.1497076023391813
+      },
+      "table_TEDS": {
+        "notebook_value": 96.97864751765547,
+        "page_denominator": 3,
+        "raw": 0.9697864751765547
+      },
+      "table_TEDS_structure_only": {
+        "notebook_value": 98.46491228070175,
+        "page_denominator": 3,
+        "raw": 0.9846491228070176
+      },
+      "text_block_Edit_dist": {
+        "notebook_value": 0.007011655911401179,
+        "page_denominator": 9,
+        "raw": 0.007011655911401179
+      }
+    },
+    "overall_notebook": 98.68261743229523,
+    "source": "tools/generate_result_tables.ipynb#cell-2"
+  },
+  "page_denominators": {
+    "display_formula": {
+      "CDM": {
+        "ALL": 3
+      },
+      "Edit_dist": {
+        "ALL": 3
+      }
+    },
+    "reading_order": {
+      "Edit_dist": {
+        "ALL": 10
+      }
+    },
+    "table": {
+      "Edit_dist": {
+        "ALL": 3
+      },
+      "TEDS": {
+        "ALL": 3
+      },
+      "TEDS_structure_only": {
+        "ALL": 3
+      }
+    },
+    "text_block": {
+      "Edit_dist": {
+        "ALL": 9
+      }
+    }
+  },
+  "runtime_environment": {
+    "external_tools": {
+      "convert": {
+        "output": "Invalid drive specification.",
+        "path": "C:\\Windows\\system32\\convert.EXE",
+        "returncode": 4
+      },
+      "ghostscript": {
+        "output": "unavailable (FileNotFoundError: [WinError 2] 系统找不到指定的文件。)",
+        "path": "gs",
+        "returncode": null
+      },
+      "identify": {
+        "output": "Version: ImageMagick 7.1.2-26 Q16-HDRI x64 38ba210:20260621 https://imagemagick.org | Copyright: (C) 1999 ImageMagick Studio LLC | License: https://imagemagick.org/license/ | Features: Channel-masks(64-bit) Cipher DPC HDRI OpenCL OpenMP(2.0) | Delegates (built-in): bzlib cairo freetype gslib heic jng jp2 jpeg jxl lcms lqr lzma openexr pangocairo png ps raqm raw rsvg tiff webp xml zip zlib",
+        "path": "C:\\Users\\AMD\\Desktop\\paddleocr\\cdm-tools\\imagemagick\\identify.EXE",
+        "returncode": 0
+      },
+      "kpsewhich": {
+        "output": "kpathsea version 6.4.2 | Copyright 2026 Karl Berry & Olaf Weber. | License LGPLv2.1+: GNU Lesser GPL version 2.1 or later <https://gnu.org/licenses/lgpl.html> | This is free software: you are free to change and redistribute it. | There is NO WARRANTY, to the extent permitted by law.",
+        "path": "C:\\Users\\AMD\\texlive\\2026\\bin\\windows\\kpsewhich.EXE",
+        "returncode": 0
+      },
+      "latexmlc": {
+        "output": "unavailable (FileNotFoundError: [WinError 2] 系统找不到指定的文件。)",
+        "path": "latexmlc",
+        "returncode": null
+      },
+      "magick": {
+        "output": "Version: ImageMagick 7.1.2-26 Q16-HDRI x64 38ba210:20260621 https://imagemagick.org | Copyright: (C) 1999 ImageMagick Studio LLC | License: https://imagemagick.org/license/ | Features: Channel-masks(64-bit) Cipher DPC HDRI OpenCL OpenMP(2.0) | Delegates (built-in): bzlib cairo freetype gslib heic jng jp2 jpeg jxl lcms lqr lzma openexr pangocairo png ps raqm raw rsvg tiff webp xml zip zlib",
+        "path": "C:\\Users\\AMD\\Desktop\\paddleocr\\cdm-tools\\imagemagick\\magick.EXE",
+        "returncode": 0
+      },
+      "pdflatex": {
+        "output": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026) | kpathsea version 6.4.2 | Copyright 2026 Han The Thanh (pdfTeX) et al. | There is NO warranty.  Redistribution of this software is | covered by the terms of both the pdfTeX copyright and",
+        "path": "C:\\Users\\AMD\\texlive\\2026\\bin\\windows\\pdflatex.EXE",
+        "returncode": 0
+      },
+      "tlmgr": {
+        "output": "unavailable (FileNotFoundError: [WinError 2] 系统找不到指定的文件。)",
+        "path": "C:\\Users\\AMD\\texlive\\2026\\bin\\windows\\tlmgr.BAT",
+        "returncode": null
+      }
+    },
+    "python_packages": {
+      "Levenshtein": "0.27.3",
+      "Pillow": "12.3.0",
+      "PyYAML": "6.0.3",
+      "apted": "1.0.3",
+      "beautifulsoup4": "4.15.0",
+      "evaluate": "0.4.6",
+      "func-timeout": "4.3.5",
+      "loguru": "0.7.3",
+      "lxml": "6.1.1",
+      "matplotlib": "3.11.1",
+      "nltk": "3.10.0",
+      "numpy": "2.4.6",
+      "pandas": "3.0.5",
+      "pip": "26.3",
+      "pylatexenc": "2.10",
+      "scipy": "1.17.1",
+      "setuptools": "84.2.1",
+      "tabulate": "0.10.0",
+      "tqdm": "4.69.1",
+      "wheel": "0.48.0"
+    },
+    "system": {
+      "conda_env": "",
+      "conda_prefix": "",
+      "libc": "",
+      "os_release": {},
+      "platform": "Windows-10-10.0.26200-SP0",
+      "python_executable": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv\\Scripts\\python.exe",
+      "python_prefix": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv",
+      "python_version": "3.11.18 (main, Dec  1 2026, 15:59:28) [MSC v.1944 64 bit (AMD64)]",
+      "uname": "Windows DESKTOP-OFPH7NM 10 10.0.26200 AMD64 AMD64 Family 26 Model 112 Stepping 0, AuthenticAMD"
+    },
+    "system_packages": {
+      "package_manager": "unavailable",
+      "tracked_packages": {
+        "fontconfig": "unavailable (no supported package manager found)",
+        "ghostscript": "unavailable (no supported package manager found)",
+        "imagemagick": "unavailable (no supported package manager found)",
+        "latexml": "unavailable (no supported package manager found)",
+        "python3": "unavailable (no supported package manager found)",
+        "python3-pip": "unavailable (no supported package manager found)",
+        "python3-setuptools": "unavailable (no supported package manager found)",
+        "python3-wheel": "unavailable (no supported package manager found)",
+        "texlive-base": "unavailable (no supported package manager found)",
+        "texlive-binaries": "unavailable (no supported package manager found)",
+        "texlive-fonts-recommended": "unavailable (no supported package manager found)",
+        "texlive-lang-chinese": "unavailable (no supported package manager found)",
+        "texlive-lang-cjk": "unavailable (no supported package manager found)",
+        "texlive-latex-base": "unavailable (no supported package manager found)",
+        "texlive-latex-extra": "unavailable (no supported package manager found)",
+        "texlive-plain-generic": "unavailable (no supported package manager found)"
+      }
+    },
+    "texlive": {
+      "cjk_font_family": "gkai",
+      "cjk_font_fd": {
+        "date": "2021/10/16",
+        "header": "% This is the file c70gkai.fd of the CJK package",
+        "path": "c:\\Users\\AMD\\texlive\\2026\\texmf-dist\\tex\\latex\\cjk\\texinput\\UTF8\\c70gkai.fd",
+        "status": "ok",
+        "version": "4.8.5 (16-Oct-2021)"
+      },
+      "cjk_sty": {
+        "date": "2021/10/16",
+        "header": "% This is the file CJK.sty of the CJK package",
+        "path": "c:\\Users\\AMD\\texlive\\2026\\texmf-dist\\tex\\latex\\cjk\\texinput\\CJK.sty",
+        "status": "ok",
+        "version": "4.8.5 (16-Oct-2021)"
+      }
+    }
+  },
+  "save_name": "vl18_rocm_smoke_rep10_quick_match",
+  "stage_execution": {
+    "metrics": {
+      "display_formula": {
+        "CDM": {
+          "error_case_count": 0,
+          "error_cases": [],
+          "exception_case_count": 0,
+          "exception_cases": [],
+          "sample_count": 31,
+          "timeout_case_count": 0,
+          "timeout_cases": [],
+          "timeout_sec": null,
+          "workers": 4
+        }
+      },
+      "table": {
+        "TEDS": {
+          "error_case_count": 0,
+          "error_cases": [],
+          "exception_case_count": 0,
+          "exception_cases": [],
+          "sample_count": 4,
+          "timeout_case_count": 0,
+          "timeout_cases": [],
+          "timeout_sec": 120.0,
+          "workers": 1
+        }
+      }
+    },
+    "page_match": {
+      "fallbacks": {
+        "page_timeout": {
+          "cases": [],
+          "count": 0
+        },
+        "quick_match_timeout": {
+          "cases": [],
+          "count": 0
+        }
+      },
+      "match_timeout_sec": 420,
+      "page_count": 10,
+      "quick_match_truncated_timeout_sec": 300,
+      "workers": 1
+    }
+  }
+}
+========== END_FINAL_EVAL_RUN_REPORT vl18_rocm_smoke_rep10_quick_match ==========
+[final-eval-run-report] saved to ./result/vl18_rocm_smoke_rep10_quick_match_run_summary.json
+[runtime-environment-json] saved to ./result/vl18_rocm_smoke_rep10_quick_match_runtime_environment.json
+[runtime-environment-log] saved to ./result/vl18_rocm_smoke_rep10_quick_match_runtime_environment.log
+[stage-execution-json] saved to ./result/vl18_rocm_smoke_rep10_quick_match_stage_execution.json
+[stage-execution-log] saved to ./result/vl18_rocm_smoke_rep10_quick_match_stage_execution.log
+Scoring complete. Results in: C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\eval-infra\01-omnidocbench\OmniDocBench\result\
+
+Next: run verify.ps1 to confirm metric_result.json exists; mandatory metrics are present and non-negative; CDM must be positive when present or required.

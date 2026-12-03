@@ -1,0 +1,23 @@
+﻿=== Windows native CDM verify ===
+OK: tracked Windows CDM patch present
+OK: tracked Windows CDM patch is applied
+OK: Windows CDM latex2bbox_color.py patch sentinels present
+OK: Windows CDM texlive_env.py patch sentinels present
+OK: .venv Python present
+OK: kpsewhich found upgreek.sty
+OK: magick is runnable: Version: ImageMagick 7.1.2-26 Q16-HDRI x64 38ba210:20260621 https://imagemagick.org
+OK: TeX Live bundled Ghostscript bin present: C:\Users\AMD\texlive\2026\tlpkg\tlgs\bin
+OK: TeX Live bundled Ghostscript Resource present: C:\Users\AMD\texlive\2026\tlpkg\tlgs\Resource
+powershell : C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\.venv\Lib\site-packages\PIL\Image.py:1136: UserWar
+ning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+所在位置 行:4 字符: 1
++ powershell -ExecutionPolicy Bypass -File eval-infra\02-cdm-environmen ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\AMD\De... to RGBA images:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+CDM F1_score for identical formulas: 1.0
+OK: CDM identical-formula smoke produced positive F1_score
+
+VERIFY OK: Windows native CDM environment functional.

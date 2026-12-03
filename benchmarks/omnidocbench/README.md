@@ -60,4 +60,11 @@ exceeded 9 minutes without returning).
 - `_run_stats.json` (schema v2) for the strict prediction-set gate
 - Prediction evidence stays in `<dir>__evidence/`, outside the scorer input.
 
+Current status (2026-12-03): the fixed representative 10-page four-metric smoke
+**PASSED**: text Edit-dist 0.007012, reading-order 0.149708, TEDS 96.98,
+CDM 99.77 (overall notebook 98.68); 10/10 pages, 0 timeouts/errors;
+`verify.ps1 -RequireCdm`, `validate_predictions.py` and
+`verify_prediction_set.py` all exit 0. Full evidence:
+`evidence/vl08-rep10/`; report: `docs/vl08-representative-smoke-2026-12-03.md`.
+
 Current status and measured numbers: docs/BENCHMARKS.md.

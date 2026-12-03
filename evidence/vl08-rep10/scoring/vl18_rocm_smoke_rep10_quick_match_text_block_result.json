@@ -1,0 +1,4378 @@
+[
+    {
+        "gt_idx": [
+            1
+        ],
+        "gt": "Then we can compute:",
+        "pred_idx": [
+            0
+        ],
+        "pred": "Then we can compute:",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            1
+        ],
+        "pred_position": 0,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "Thenwecancompute",
+        "norm_pred": "Thenwecancompute",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 16,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            9
+        ],
+        "gt": "as desired.",
+        "pred_idx": [
+            8
+        ],
+        "pred": "as desired.",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            9
+        ],
+        "pred_position": 1517,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "asdesired",
+        "norm_pred": "asdesired",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 9,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            10
+        ],
+        "gt": "### F.2. One-Step Recurrence for the Biased Convergence of the Finite-Particle Algorithm",
+        "pred_idx": [
+            9
+        ],
+        "pred": "#### F.2. One-Step Recurrence for the Biased Convergence of the Finite-Particle Algorithm",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            11
+        ],
+        "pred_position": 1528,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "F2OneStepRecurrencefortheBiasedConvergenceoftheFiniteParticleAlgorithm",
+        "norm_pred": "F2OneStepRecurrencefortheBiasedConvergenceoftheFiniteParticleAlgorithm",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 70,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            11
+        ],
+        "gt": "#### F.2.1. ONE-STEP RECURRENCE IN $ {W}_{2} $ DISTANCE",
+        "pred_idx": [
+            10
+        ],
+        "pred": "F.2.1. ONE-STEP RECURRENCE IN  $ W_{2} $ DISTANCE",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            12
+        ],
+        "pred_position": 1617,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "F21ONESTEPRECURRENCEINW_2DISTANCE",
+        "norm_pred": "F21ONESTEPRECURRENCEINW_2DISTANCE",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 33,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            12
+        ],
+        "gt": "Lemma 22 *Assume Assumption 1. Let $ {\\mathbf{z}}_{k} \\sim {\\rho }_{k}^{\\mathbf{z},\\eta } $ for any $ {\\rho }_{k}^{\\mathbf{z},\\eta } \\in \\mathcal{P}\\left( {\\mathbb{R}}^{2dN}\\right) $ , and let $ {\\mathbf{z}}_{k + 1} \\sim {\\rho }_{k + 1}^{\\mathbf{z},\\eta } $ be one step of the finite-particle algorithm (20) with step size $ 0 < \\eta \\leq \\frac{\\alpha }{{64}{L}^{2}} $ . Then:*",
+        "pred_idx": [
+            11
+        ],
+        "pred": "Lemma 22 Assume Assumption 1. Let  $ \\mathbf{z}_k \\sim \\rho_k^{\\mathbf{z},\\eta} $ for any  $ \\rho_k^{\\mathbf{z},\\eta} \\in \\mathcal{P}(\\mathbb{R}^{2dN}) $, and let  $ \\mathbf{z}_{k+1} \\sim \\rho_{k+1}^{\\mathbf{z},\\eta} $ be one step of the finite-particle algorithm (20) with step size  $ 0 < \\eta \\leq \\frac{\\alpha}{64L^2} $. Then:",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            13
+        ],
+        "pred_position": 1666,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "Lemma22AssumeAssumption1Let𝐳_kρ_k𝐳ηforanyρ_k𝐳η𝒫ℝ2dNandlet𝐳_k1ρ_k1𝐳ηbeonestepofthefiniteparticlealgorithm20withstepsize0ηα64L2Then",
+        "norm_pred": "Lemma22AssumeAssumption1Let𝐳_kρ_k𝐳ηforanyρ_k𝐳η𝒫ℝ2dNandlet𝐳_k1ρ_k1𝐳ηbeonestepofthefiniteparticlealgorithm20withstepsize0ηα64L2Then",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 129,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            14
+        ],
+        "gt": "Proof We consider a continuous-time interpolation of one step of the algorithm (20) as follows. Let $ {\\mathbf{Z}}_{0} \\sim {\\rho }_{0}^{\\mathbf{Z}} $ where we define $ {\\rho }_{0}^{\\mathbf{Z}} = {\\rho }_{k}^{\\mathbf{Z},\\eta } $ . We define $ {\\left( {\\mathbf{Z}}_{t}\\right) }_{0 \\leq t \\leq \\eta } $ where $ {\\mathbf{Z}}_{t} \\sim {\\rho }_{t}^{\\mathbf{Z}} $ evolves following:",
+        "pred_idx": [
+            13
+        ],
+        "pred": "Proof We consider a continuous-time interpolation of one step of the algorithm (20) as follows. Let  $ \\mathbf{Z}_0 \\sim \\rho_0^{\\mathbf{Z}} $ where we define  $ \\rho_0^{\\mathbf{Z}} = \\rho_k^{\\mathbf{Z}, \\eta} $. We define  $ (\\mathbf{Z}_t)_{0 \\leq t \\leq \\eta} $ where  $ \\mathbf{Z}_t \\sim \\rho_t^{\\mathbf{Z}} $ evolves following:",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            15
+        ],
+        "pred_position": 2249,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "ProofWeconsideracontinuoustimeinterpolationofonestepofthealgorithm20asfollowsLet𝐙_0ρ_0𝐙wherewedefineρ_0𝐙ρ_k𝐙ηWedefine𝐙_t_0tηwhere𝐙_tρ_t𝐙evolvesfollowing",
+        "norm_pred": "ProofWeconsideracontinuoustimeinterpolationofonestepofthealgorithm20asfollowsLet𝐙_0ρ_0𝐙wherewedefineρ_0𝐙ρ_k𝐙ηWedefine𝐙_t_0tηwhere𝐙_tρ_t𝐙evolvesfollowing",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 152,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            16
+        ],
+        "gt": "where $ {\\left( {W}_{t}^{\\mathbf{Z}}\\right) }_{t \\geq 0} $ is the standard Brownian motion in $ {\\mathbb{R}}^{2dN} $ which is independent of $ {\\mathbf{Z}}_{0} $ . Then we notice that the distribution of $ {\\mathbf{Z}}_{\\eta } \\sim {\\rho }_{\\eta }^{\\mathbf{Z}} $ of the process (49) is equal to the distribution of the next iterate $ {\\mathbf{x}}_{k + 1} \\sim {\\rho }_{k + 1}^{\\mathbf{z},\\eta } $ along the algorithm (20),i.e., $ {\\rho }_{k + 1}^{\\mathbf{z},\\eta } = {\\rho }_{\\eta }^{\\mathbf{Z}} $ . This is because the solution to the process (49) at time $ t = \\eta $ is:",
+        "pred_idx": [
+            15
+        ],
+        "pred": "where  $ (W_t^{\\mathbf{Z}})_{t \\geq 0} $ is the standard Brownian motion in  $ \\mathbb{R}^{2dN} $ which is independent of  $ \\mathbf{Z}_0 $. Then we notice that the distribution of  $ \\mathbf{Z}_\\eta \\sim \\rho_\\eta^{\\mathbf{Z}} $ of the process (49) is equal to the distribution of the next iterate  $ \\mathbf{x}_{k+1} \\sim \\rho_{k+1}^{\\mathbf{z}, \\eta} $ along the algorithm (20), i.e.,  $ \\rho_{k+1}^{\\mathbf{z}, \\eta} = \\rho_\\eta^{\\mathbf{Z}} $. This is because the solution to the process (49) at time  $ t = \\eta $ is:",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            17
+        ],
+        "pred_position": 2672,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "whereW_t𝐙_t0isthestandardBrownianmotioninℝ2dNwhichisindependentof𝐙_0Thenwenoticethatthedistributionof𝐙_ηρ_η𝐙oftheprocess49isequaltothedistributionofthenextiterate𝐱_k1ρ_k1𝐳ηalongthealgorithm20ieρ_k1𝐳ηρ_η𝐙Thisisbecausethesolutiontotheprocess49attimetηis",
+        "norm_pred": "whereW_t𝐙_t0isthestandardBrownianmotioninℝ2dNwhichisindependentof𝐙_0Thenwenoticethatthedistributionof𝐙_ηρ_η𝐙oftheprocess49isequaltothedistributionofthenextiterate𝐱_k1ρ_k1𝐳ηalongthealgorithm20ieρ_k1𝐳ηρ_η𝐙Thisisbecausethesolutiontotheprocess49attimetηis",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 251,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            18
+        ],
+        "gt": "where $ \\mathbf{\\zeta } \\sim \\mathcal{N}\\left( {0,I}\\right) $ is an independent Gaussian random variable in $ {\\mathbb{R}}^{2dN} $ , and $ \\overset{d}{ = } $ means equality in distribution. This is the same update of the algorithm (20), so indeed $ {\\mathbf{Z}}_{\\eta }\\overset{d}{ = }{\\mathbf{z}}_{k + 1} $ , so $ {\\rho }_{\\eta }^{\\mathbf{Z}} = {\\rho }_{k + 1}^{\\mathbf{z},\\eta } $ .",
+        "pred_idx": [
+            17
+        ],
+        "pred": "where  $ \\zeta \\sim \\mathcal{N}(0, I) $ is an independent Gaussian random variable in  $ \\mathbb{R}^{2dN} $, and  $ \\overset{d}{=} means equality in distribution $. This is the same update of the algorithm (20), so indeed  $ \\mathbf{Z}_{\\eta} \\overset{d}{=} \\mathbf{z}_{k+1} $, so  $ \\rho_{\\eta}^{\\mathbf{Z}} = \\rho_{k+1}^{\\mathbf{z},\\eta} $.",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            19
+        ],
+        "pred_position": 3376,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "whereζ𝒩0IisanindependentGaussianrandomvariableinℝ2dNanddmeansequalityindistributionThisisthesameupdateofthealgorithm20soindeed𝐙_ηd𝐳_k1soρ_η𝐙ρ_k1𝐳η",
+        "norm_pred": "whereζ𝒩0IisanindependentGaussianrandomvariableinℝ2dNanddmeansequalityindistributionThisisthesameupdateofthealgorithm20soindeed𝐙_ηd𝐳_k1soρ_η𝐙ρ_k1𝐳η",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 146,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            19
+        ],
+        "gt": "We also consider $ {\\left( {\\overline{\\mathbf{Z}}}_{t}\\right) }_{0 \\leq t \\leq \\eta } $ where $ {\\overline{\\mathbf{Z}}}_{t} \\sim {\\bar{\\rho }}_{t}^{\\mathbf{Z}} = {\\bar{\\nu }}^{\\mathbf{Z}} $ evolves following the stationary tensorized mean-field dynamics (16):",
+        "pred_idx": [
+            18
+        ],
+        "pred": "We also consider  $ (\\bar{\\mathbf{Z}}_t)_{0\\leq t\\leq\\eta} $ where  $ \\bar{\\mathbf{Z}}_t \\sim \\bar{\\rho}_t^{\\mathbf{Z}} = \\bar{\\nu}^{\\mathbf{Z}} $ evolves following the stationary tensorized mean-field dynamics (16):",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            20
+        ],
+        "pred_position": 3718,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "norm_gt": "Wealsoconsider𝐙_t_0tηwhere𝐙_tρ_t𝐙ν𝐙evolvesfollowingthestationarytensorizedmeanfielddynamics16",
+        "norm_pred": "Wealsoconsider𝐙_t_0tηwhere𝐙_tρ_t𝐙ν𝐙evolvesfollowingthestationarytensorizedmeanfielddynamics16",
+        "image_name": "page-9cca07f9-2e06-4da7-b4f4-496c6e305543.png",
+        "upper_len": 93,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            3
+        ],
+        "gt": "where we denoted",
+        "pred_idx": [
+            3
+        ],
+        "pred": "where we denoted",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            3
+        ],
+        "pred_position": 546,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "wherewedenoted",
+        "norm_pred": "wherewedenoted",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 14,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            5
+        ],
+        "gt": "Combining with (5.26), we have on $ {\\underline{C}}_{n} $ :",
+        "pred_idx": [
+            5
+        ],
+        "pred": "Combining with (5.26), we have on  $ C_{n} $:",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            5
+        ],
+        "pred_position": 606,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "Combiningwith526wehaveonC_n",
+        "norm_pred": "Combiningwith526wehaveonC_n",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 27,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            12
+        ],
+        "gt": "For any fixed $ u $ , taking $ n \\rightarrow \\infty $ and applying Propositions 3.2 and 5.12, we infer$ {}^{58} $",
+        "pred_idx": [
+            12
+        ],
+        "pred": "For any fixed  $ u $, taking  $ n \\to \\infty $ and applying Propositions 3.2 and 5.12, we infer $ ^{58} $",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            12
+        ],
+        "pred_position": 2014,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "ForanyfixedutakingnandapplyingPropositions32and512weinfer58",
+        "norm_pred": "ForanyfixedutakingnandapplyingPropositions32and512weinfer58",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 59,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            19
+        ],
+        "gt": "where $( {{\\mathop{\\operatorname{div}}\\limits^{ \\circ }}{~}^{\\prime},{\\mathop{\\operatorname{curl}}\\limits^{ \\circ }}{~}^{\\prime},{\\overset{ \\circ }{\\Delta }}^{\\prime },{J}^{\\prime \\left( p\\right) }}) $ are defined w.r.t. $ {S}^{\\prime }\\left( {u}^{\\prime }\\right) $ .",
+        "pred_idx": [
+            19
+        ],
+        "pred": "where  $  ({\\mathop{\\operatorname{div}}\\limits^{\\circ}}{~}^{\\prime},{\\mathop{\\operatorname{curl}}\\limits^{\\circ}}{~}^{\\prime},{\\overset{\\circ}{\\Delta}}^{\\prime},{J}^{\\prime \\left(p\\right)})  $ are defined w.r.t.  $  {S}^{\\prime}\\left({u}^{\\prime}\\right)  $.",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            19
+        ],
+        "pred_position": 3365,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "wheremathopoperatornamedivlimitscircprimemathopoperatornamecurllimitscircprimeoversetcircDeltaprimeJprimeleftprightaredefinedwrtSu",
+        "norm_pred": "wheremathopoperatornamedivlimitscircprimemathopoperatornamecurllimitscircprimeoversetcircDeltaprimeJprimeleftprightaredefinedwrtSu",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 130,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            20
+        ],
+        "gt": "Step 4. Limiting GCM (LGCM) conditions.",
+        "pred_idx": [
+            20
+        ],
+        "pred": "Step 4. Limiting GCM (LGCM) conditions.",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            20
+        ],
+        "pred_position": 3622,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "Step4LimitingGCMLGCMconditions",
+        "norm_pred": "Step4LimitingGCMLGCMconditions",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 30,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            21
+        ],
+        "gt": "We have from (5.37) and (5.41)",
+        "pred_idx": [
+            21
+        ],
+        "pred": "We have from (5.37) and (5.41)",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            21
+        ],
+        "pred_position": 3661,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "norm_gt": "Wehavefrom537and541",
+        "norm_pred": "Wehavefrom537and541",
+        "image_name": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+        "upper_len": 19,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            3
+        ],
+        "gt": "# 51 分部报告(续)",
+        "pred_idx": [
+            2
+        ],
+        "pred": "## 51 分部报告(续)",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            3
+        ],
+        "pred_position": 26,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "norm_gt": "51分部报告续",
+        "norm_pred": "51分部报告续",
+        "image_name": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "upper_len": 7,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            6
+        ],
+        "gt": "## (b) 地区分部",
+        "pred_idx": [
+            6
+        ],
+        "pred": "## (b) 地区分部",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            8
+        ],
+        "pred_position": 2639,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "norm_gt": "b地区分部",
+        "norm_pred": "b地区分部",
+        "image_name": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "upper_len": 5,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            7
+        ],
+        "gt": "本集团主要是于中国境内地区经营，分行及支行遍布全国30个省、自治区和直辖市。本行的主要子公司振华财务和中信国金在香港注册，另一子公司临安村镇银行在中国注册。",
+        "pred_idx": [
+            7
+        ],
+        "pred": "本集团主要是于中国境内地区经营，分行及支行遍布全国30个省、自治区和直辖市。本行的主要子公司振华财务和中信国金在香港注册，另一子公司临安村镇银行在中国注册。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            9
+        ],
+        "pred_position": 2650,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "norm_gt": "本集团主要是于中国境内地区经营分行及支行遍布全国30个省自治区和直辖市本行的主要子公司振华财务和中信国金在香港注册另一子公司临安村镇银行在中国注册",
+        "norm_pred": "本集团主要是于中国境内地区经营分行及支行遍布全国30个省自治区和直辖市本行的主要子公司振华财务和中信国金在香港注册另一子公司临安村镇银行在中国注册",
+        "image_name": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "upper_len": 73,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            8
+        ],
+        "gt": "按地区分部列示信息时，经营收入是以产生收入的分行的所在地为基准划分。分部资产和资本性支出则按相关资产的所在地划分。",
+        "pred_idx": [
+            8
+        ],
+        "pred": "按地区分部列示信息时，经营收入是以产生收入的分行的所在地为基准划分。分部资产和资本性支出则按相关资产的所在地划分。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            10
+        ],
+        "pred_position": 2728,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "norm_gt": "按地区分部列示信息时经营收入是以产生收入的分行的所在地为基准划分分部资产和资本性支出则按相关资产的所在地划分",
+        "norm_pred": "按地区分部列示信息时经营收入是以产生收入的分行的所在地为基准划分分部资产和资本性支出则按相关资产的所在地划分",
+        "image_name": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "upper_len": 54,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            9
+        ],
+        "gt": "作为管理层报告的用途，地区分部的定义为:",
+        "pred_idx": [
+            9
+        ],
+        "pred": "作为管理层报告的用途，地区分部的定义为：",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            11
+        ],
+        "pred_position": 2785,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "norm_gt": "作为管理层报告的用途地区分部的定义为",
+        "norm_pred": "作为管理层报告的用途地区分部的定义为",
+        "image_name": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "upper_len": 18,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            10
+        ],
+        "gt": "- “长江三角洲”指本行下列一级分行所在的地区：上海、南京、苏州、杭州、宁波、无锡和温州；以及子公司临安村镇银行；",
+        "pred_idx": [
+            10
+        ],
+        "pred": "一 “长江三角洲”指本行下列一级分行所在的地区：上海、南京、苏州、杭州、宁波、无锡和温州；以及子公司临安村镇银行；",
+        "edit": 0.021739130434782608,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            12
+        ],
+        "pred_position": 2805,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "norm_gt": "长江三角洲指本行下列一级分行所在的地区上海南京苏州杭州宁波无锡和温州以及子公司临安村镇银行",
+        "norm_pred": "一长江三角洲指本行下列一级分行所在的地区上海南京苏州杭州宁波无锡和温州以及子公司临安村镇银行",
+        "image_name": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "upper_len": 46,
+        "metric": {
+            "Edit_dist": 0.021739130434782608
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            11
+        ],
+        "gt": "-“珠江三角洲及海峡西岸\"指本行下列一级分行所在的地区：广州、深圳、东莞、福州、厦门、海口、泉州和佛山；",
+        "pred_idx": [
+            11
+        ],
+        "pred": "一 “珠江三角洲及海峡西岸”指本行下列一级分行所在的地区：广州、深圳、东莞、福州、厦门、海口、泉州和佛山；",
+        "edit": 0.023809523809523808,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            13
+        ],
+        "pred_position": 2862,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "norm_gt": "珠江三角洲及海峡西岸指本行下列一级分行所在的地区广州深圳东莞福州厦门海口泉州和佛山",
+        "norm_pred": "一珠江三角洲及海峡西岸指本行下列一级分行所在的地区广州深圳东莞福州厦门海口泉州和佛山",
+        "image_name": "page-bf3685a0-f0ea-46a7-bb99-1526da8f8077.png",
+        "upper_len": 42,
+        "metric": {
+            "Edit_dist": 0.023809523809523808
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            1
+        ],
+        "gt": "国家机关行使职权时违反法律规定的行为，便是违法行为。对于国家机关的违法行为，要及时依法纠正，防止因国家机关违法行使职权给国家和人民的利益造成损失。",
+        "pred_idx": [
+            1
+        ],
+        "pred": "国家机关行使职权时违反法律规定的行为，便是违法行为。对于国家机关的违法行为，要及时依法纠正，防止因国家机关违法行使职权给国家和人民的利益造成损失。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            1
+        ],
+        "pred_position": 10,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "norm_gt": "国家机关行使职权时违反法律规定的行为便是违法行为对于国家机关的违法行为要及时依法纠正防止因国家机关违法行使职权给国家和人民的利益造成损失",
+        "norm_pred": "国家机关行使职权时违反法律规定的行为便是违法行为对于国家机关的违法行为要及时依法纠正防止因国家机关违法行使职权给国家和人民的利益造成损失",
+        "image_name": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "upper_len": 68,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            2
+        ],
+        "gt": "## 活动园",
+        "pred_idx": [
+            2
+        ],
+        "pred": "## 活动园",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            3
+        ],
+        "pred_position": 83,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "norm_gt": "活动园",
+        "norm_pred": "活动园",
+        "image_name": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "upper_len": 3,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            3
+        ],
+        "gt": "王欣的爸爸刚刚开了一家饭馆，区市场监督管理部门的工作人员检查时，认为饭馆的厨房不符合卫生标准，吊销了饭馆的许可证。",
+        "pred_idx": [
+            3
+        ],
+        "pred": "王欣的爸爸刚刚开了一家饭馆，区市场监督管理部门的工作人员检查时，认为饭馆的厨房不符合卫生标准，吊销了饭馆的许可证。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            4
+        ],
+        "pred_position": 89,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "norm_gt": "王欣的爸爸刚刚开了一家饭馆区市场监督管理部门的工作人员检查时认为饭馆的厨房不符合卫生标准吊销了饭馆的许可证",
+        "norm_pred": "王欣的爸爸刚刚开了一家饭馆区市场监督管理部门的工作人员检查时认为饭馆的厨房不符合卫生标准吊销了饭馆的许可证",
+        "image_name": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "upper_len": 53,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            4
+        ],
+        "gt": "我不服，要去告他们。",
+        "pred_idx": [
+            4
+        ],
+        "pred": "我不服，要去告他们。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            7
+        ],
+        "pred_position": 158,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "norm_gt": "我不服要去告他们",
+        "norm_pred": "我不服要去告他们",
+        "image_name": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "upper_len": 8,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            5
+        ],
+        "gt": "认罚吧！老百姓哪能告政府？就是告也告不赢。",
+        "pred_idx": [
+            5
+        ],
+        "pred": "认罚吧！老百姓哪能告政府？就是告也告不赢。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            9
+        ],
+        "pred_position": 168,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "norm_gt": "认罚吧老百姓哪能告政府就是告也告不赢",
+        "norm_pred": "认罚吧老百姓哪能告政府就是告也告不赢",
+        "image_name": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "upper_len": 18,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            6
+        ],
+        "gt": "你赞成王欣妈妈的观点吗？",
+        "pred_idx": [
+            6
+        ],
+        "pred": "你赞成王欣妈妈的观点吗?",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            11
+        ],
+        "pred_position": 189,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "norm_gt": "你赞成王欣妈妈的观点吗",
+        "norm_pred": "你赞成王欣妈妈的观点吗",
+        "image_name": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "upper_len": 11,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            7
+        ],
+        "gt": "王欣的爸爸不服区市场监督管理部门的行政处罚，起诉到法院。法院判决认定：行政机关的处罚决定事实不清，证据不足，依法予以撤销。",
+        "pred_idx": [
+            7
+        ],
+        "pred": "王欣的爸爸不服区市场监督管理部门的行政处罚，起诉到法院。法院判决认定：行政机关的处罚决定事实不清，证据不足，依法予以撤销。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            12
+        ],
+        "pred_position": 205,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "norm_gt": "王欣的爸爸不服区市场监督管理部门的行政处罚起诉到法院法院判决认定行政机关的处罚决定事实不清证据不足依法予以撤销",
+        "norm_pred": "王欣的爸爸不服区市场监督管理部门的行政处罚起诉到法院法院判决认定行政机关的处罚决定事实不清证据不足依法予以撤销",
+        "image_name": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "upper_len": 55,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            8
+        ],
+        "gt": "你知道法院是依据哪部法律作出的判决吗？",
+        "pred_idx": [
+            8,
+            9
+        ],
+        "pred": "你知道法院是依据哪部法律作出的判决吗？",
+        "edit": 0.05263157894736842,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            14
+        ],
+        "pred_position": 270,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "norm_gt": "你知道法院是依据哪部法律作出的判决吗",
+        "norm_pred": "你知道法院是依据哪部法律作出的判决吗",
+        "image_name": "page-014f6999-c15c-41e8-8d06-47d7523fe352.png",
+        "upper_len": 18,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            3
+        ],
+        "gt": "# 例3",
+        "pred_idx": [
+            1
+        ],
+        "pred": "## 例3",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            3
+        ],
+        "pred_position": 86,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+        "norm_gt": "例3",
+        "norm_pred": "例3",
+        "image_name": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+        "upper_len": 2,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            4
+        ],
+        "gt": "载流直螺线管内部的磁场. 如图7-15所示，有一长为$l$、半径为$R$的载流密绕直螺线管，螺线管的总匝数为$N$，通有电流$I$.设把螺线管放在真空中，求管内轴线上一点处的磁感强度.",
+        "pred_idx": [
+            2
+        ],
+        "pred": "载流直螺线管内部的磁场.如图 7-15 所示,有一长为 l、半径为 R 的载流密绕直螺线管,螺线管的总匝数为 N,通有电流 I 设把螺线管放在真空中,求管内轴线上一点处的磁感强度.",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            5
+        ],
+        "pred_position": 91,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+        "norm_gt": "载流直螺线管内部的磁场如图715所示有一长为l半径为R的载流密绕直螺线管螺线管的总匝数为N通有电流I设把螺线管放在真空中求管内轴线上一点处的磁感强度",
+        "norm_pred": "载流直螺线管内部的磁场如图715所示有一长为l半径为R的载流密绕直螺线管螺线管的总匝数为N通有电流I设把螺线管放在真空中求管内轴线上一点处的磁感强度",
+        "image_name": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+        "upper_len": 74,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            8
+        ],
+        "gt": "解 因为直螺线管上线圈是密绕的，所以每匝线圈上的电流可近似当作闭合的圆形电流于是，轴线上任意点$P$处的磁感强度$B$，可以认为是N个圆电流在该点各自激发的磁感强度的叠加.现取图7-15（a）中轴线上的点$P$为坐标原点$O$，并以轴线为$Ox$轴.在螺线管上取长为$\\mathrm{d} x$的一小段, 匝数为$\\frac{N}{l}\\mathrm{d}x$, 其中$\\frac{N}{l}=n$为单位长度上的匝数.这一小段载流线圈相当于通有电流$In\\mathrm{d} x$的圆形线圈. 利用例2中的式（1）可得，它们在$Ox$轴上点$P$处的磁感强度$\\mathrm{d} B$的值为",
+        "pred_idx": [
+            5
+        ],
+        "pred": "解 因为直螺线管上线圈是密绕的,所以每匝线圈上的电流可近似当作闭合的圆形电流.于是,轴线上任意点 P 处的磁感强度 B,可以认为是 N 个圆电流在该点各自激发的磁感强度的叠加.现取图 7-15(a) 中轴线上的点 P 为坐标原点 O,并以轴线为 Ox 轴.在螺线管上取长为 dx 的一小段,匝数为  $ \\frac{N}{l}dx $, 其中  $ \\frac{N}{l}=n $ 为单位长度上的匝数.这一小段载流线圈相当于通有电流 Indx 的圆形线圈.利用例 2 中的式(1)可得,它们在 Ox 轴上点 P 处的磁感强度 dB 的值为",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            11
+        ],
+        "pred_position": 197,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+        "norm_gt": "解因为直螺线管上线圈是密绕的所以每匝线圈上的电流可近似当作闭合的圆形电流于是轴线上任意点P处的磁感强度B可以认为是N个圆电流在该点各自激发的磁感强度的叠加现取图715a中轴线上的点P为坐标原点O并以轴线为Ox轴在螺线管上取长为dx的一小段匝数为Nldx其中Nln为单位长度上的匝数这一小段载流线圈相当于通有电流Indx的圆形线圈利用例2中的式1可得它们在Ox轴上点P处的磁感强度dB的值为",
+        "norm_pred": "解因为直螺线管上线圈是密绕的所以每匝线圈上的电流可近似当作闭合的圆形电流于是轴线上任意点P处的磁感强度B可以认为是N个圆电流在该点各自激发的磁感强度的叠加现取图715a中轴线上的点P为坐标原点O并以轴线为Ox轴在螺线管上取长为dx的一小段匝数为Nldx其中Nln为单位长度上的匝数这一小段载流线圈相当于通有电流Indx的圆形线圈利用例2中的式1可得它们在Ox轴上点P处的磁感强度dB的值为",
+        "image_name": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+        "upper_len": 194,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            10
+        ],
+        "gt": "d B的方向沿$Ox$轴正向.考虑到螺线管上各小段载流线圈在$Ox$轴上点$P$所激发的磁感强度的方向相同，均沿$Ox$轴正向，所以整个载流螺线管在点$P$处的磁感强度为",
+        "pred_idx": [
+            7
+        ],
+        "pred": "dB 的方向沿 Ox 轴正向. 考虑到螺线管上各小段载流线圈在 Ox 轴上点 P 所激发的磁感强度的方向相同, 均沿 Ox 轴正向, 所以整个载流螺线管在点 P 处的磁感强度为",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            13
+        ],
+        "pred_position": 492,
+        "pred_category_type": "equation_isolated",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+        "norm_gt": "dB的方向沿Ox轴正向考虑到螺线管上各小段载流线圈在Ox轴上点P所激发的磁感强度的方向相同均沿Ox轴正向所以整个载流螺线管在点P处的磁感强度为",
+        "norm_pred": "dB的方向沿Ox轴正向考虑到螺线管上各小段载流线圈在Ox轴上点P所激发的磁感强度的方向相同均沿Ox轴正向所以整个载流螺线管在点P处的磁感强度为",
+        "image_name": "page-b13fef06-6ae9-4b2d-a948-0340e03f97ce.png",
+        "upper_len": 71,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            3
+        ],
+        "gt": "参选价值 Why participate",
+        "pred_idx": [
+            0
+        ],
+        "pred": "# 参选价值 Why participate",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            1
+        ],
+        "pred_position": 0,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "参选价值Whyparticipate",
+        "norm_pred": "参选价值Whyparticipate",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 18,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            4
+        ],
+        "gt": "所有优秀参选企业无论是否获奖都将有所收获： BCM program is highly beneficial to all participants!",
+        "pred_idx": [
+            1,
+            2
+        ],
+        "pred": "所有优秀参选企业无论是否获奖都将有所收获：BCM program is highly beneficial to all participants!",
+        "edit": 0.015151515151515152,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            2
+        ],
+        "pred_position": 22,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "所有优秀参选企业无论是否获奖都将有所收获BCMprogramishighlybeneficialtoallparticipants",
+        "norm_pred": "所有优秀参选企业无论是否获奖都将有所收获BCMprogramishighlybeneficialtoallparticipants",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 65,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            5
+        ],
+        "gt": "参选企业：",
+        "pred_idx": [
+            3
+        ],
+        "pred": "## 参选企业：",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            3
+        ],
+        "pred_position": 96,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "参选企业",
+        "norm_pred": "参选企业",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 4,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            6
+        ],
+        "gt": "- 借助“卓越管理标准”全球框架评价检验公司管理现状，是否能支持未来增长与多元化的致胜方略\n- 由咨询专家基于BMC问卷对公司战略和运营问题进行深入剖析\n- 通过参与“卓越管理CEO实验室”使公司主要管理层达成共识，明确为支持增长需强化的关键能力",
+        "pred_idx": [
+            4,
+            5,
+            6
+        ],
+        "pred": "·借助“卓越管理标准”全球框架评价检验公司管理现状，是否能支持未来增长与多元化的致胜方略• 由咨询专家基于BMC问卷对公司战略和运营问题进行深入剖析- 通过参与 “卓越管理CEO实验室” 使公司主要管理层达成共识，明确为支持增长需强化的关键能力",
+        "edit": 0.018018018018018018,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            4
+        ],
+        "pred_position": 104,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "借助卓越管理标准全球框架评价检验公司管理现状是否能支持未来增长与多元化的致胜方略由咨询专家基于BMC问卷对公司战略和运营问题进行深入剖析通过参与卓越管理CEO实验室使公司主要管理层达成共识明确为支持增长需强化的关键能力",
+        "norm_pred": "借助卓越管理标准全球框架评价检验公司管理现状是否能支持未来增长与多元化的致胜方略由咨询专家基于BMC问卷对公司战略和运营问题进行深入剖析通过参与卓越管理CEO实验室使公司主要管理层达成共识明确为支持增长需强化的关键能力",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 109,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            7
+        ],
+        "gt": "For the participants:",
+        "pred_idx": [
+            7
+        ],
+        "pred": "## For the participants:",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            8
+        ],
+        "pred_position": 226,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "Fortheparticipants",
+        "norm_pred": "Fortheparticipants",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 18,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            8
+        ],
+        "gt": "- Leverage global framework of Best Managed criteria to examine whether existing management is aligned with future growth and diversified strategies\n- Guidance from Deloitte experts to have a detailed analysis on your business based on strategic and operational issues in BMC questionnaire\n- Participate in Best Managed CEO Lab to ensure consensus among the executives, and identify key capabilities to be enhanced for growth",
+        "pred_idx": [
+            8,
+            9,
+            10
+        ],
+        "pred": "• Leverage global framework of Best Managed criteria to examine whether existing management is aligned with future growth and diversified strategies• Guidance from Deloitte experts to have a detailed analysis on your business based on strategic and operational issues in BMC questionnaire• Participate in Best Managed CEO Lab to ensure consensus among the executives, and identify key capabilities to be enhanced for growth",
+        "edit": 0.005571030640668524,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            9
+        ],
+        "pred_position": 250,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "LeverageglobalframeworkofBestManagedcriteriatoexaminewhetherexistingmanagementisalignedwithfuturegrowthanddiversifiedstrategiesGuidancefromDeloitteexpertstohaveadetailedanalysisonyourbusinessbasedonstrategicandoperationalissuesinBMCquestionnaireParticipateinBestManagedCEOLabtoensureconsensusamongtheexecutivesandidentifykeycapabilitiestobeenhancedforgrowth",
+        "norm_pred": "LeverageglobalframeworkofBestManagedcriteriatoexaminewhetherexistingmanagementisalignedwithfuturegrowthanddiversifiedstrategiesGuidancefromDeloitteexpertstohaveadetailedanalysisonyourbusinessbasedonstrategicandoperationalissuesinBMCquestionnaireParticipateinBestManagedCEOLabtoensureconsensusamongtheexecutivesandidentifykeycapabilitiestobeenhancedforgrowth",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 357,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            9
+        ],
+        "gt": "奖项设立：",
+        "pred_idx": [
+            11
+        ],
+        "pred": "## 奖项设立：",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            13
+        ],
+        "pred_position": 673,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "奖项设立",
+        "norm_pred": "奖项设立",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 4,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            10
+        ],
+        "gt": "- 当年获奖者将被授予“年度卓越管理公司”\n- 连续五年获奖，授予“卓越管理公司金奖”\n- 连续七年获奖，授予“卓越管理公司白金奖”",
+        "pred_idx": [
+            12,
+            13,
+            14
+        ],
+        "pred": "· 当年获奖者将被授予“年度卓越管理公司”• 连续五年获奖，授予“卓越管理公司金奖”- 连续七年获奖，授予“卓越管理公司白金奖”",
+        "edit": 0.038461538461538464,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            14
+        ],
+        "pred_position": 681,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "当年获奖者将被授予年度卓越管理公司连续五年获奖授予卓越管理公司金奖连续七年获奖授予卓越管理公司白金奖",
+        "norm_pred": "当年获奖者将被授予年度卓越管理公司连续五年获奖授予卓越管理公司金奖连续七年获奖授予卓越管理公司白金奖",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 50,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            11
+        ],
+        "gt": "Award levels:",
+        "pred_idx": [
+            15
+        ],
+        "pred": "## Award levels:",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            18
+        ],
+        "pred_position": 745,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "Awardlevels",
+        "norm_pred": "Awardlevels",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 11,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            12
+        ],
+        "gt": "- \"Best Managed new winner\"（new winners of this year)\n- \"Gold Standard winner\" (winners that have maintained their Best Managed status for 3 consecutive years)\n- \"Platinum Club member\"(winners that have maintained their Best Managed status for 7 consecutive years)",
+        "pred_idx": [
+            16,
+            17,
+            18
+        ],
+        "pred": "• \"Best Managed new winner\" (new winners of this year)• \"Gold Standard winner\" (winners that have maintained their Best Managed status for 3 consecutive years)• \"Platinum Club member\" (winners that have maintained their Best Managed status for 7 consecutive years)",
+        "edit": 0.009433962264150943,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            19
+        ],
+        "pred_position": 761,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "BestManagednewwinnernewwinnersofthisyearGoldStandardwinnerwinnersthathavemaintainedtheirBestManagedstatusfor3consecutiveyearsPlatinumClubmemberwinnersthathavemaintainedtheirBestManagedstatusfor7consecutiveyears",
+        "norm_pred": "BestManagednewwinnernewwinnersofthisyearGoldStandardwinnerwinnersthathavemaintainedtheirBestManagedstatusfor3consecutiveyearsPlatinumClubmemberwinnersthathavemaintainedtheirBestManagedstatusfor7consecutiveyears",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 210,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            13
+        ],
+        "gt": "获奖企业：",
+        "pred_idx": [
+            19
+        ],
+        "pred": "## 获奖企业：",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            23
+        ],
+        "pred_position": 1025,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "获奖企业",
+        "norm_pred": "获奖企业",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 4,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            14
+        ],
+        "gt": "- 获得当年“年度卓越管理公司”标识的使用权\n- 与中国卓越管理民企进行对标；见证管理团队管理优异成果\n- 彰显国内外影响力，促进境内外融资、收并购、人才招募与市场拓展\n- 高媒体曝光度；帮助企业提炼自身管理特色并可作为管理典范案例录入年度中国民企卓越管理白皮书\n- 与全球和中国卓越民营企业进行深度合作与交流",
+        "pred_idx": [
+            20,
+            21,
+            22,
+            23,
+            24
+        ],
+        "pred": "• 获得当年“年度卓越管理公司”标识的使用权· 与中国卓越管理民企进行对标；见证管理团队管理优异成果·彰显国内外影响力，促进境内外融资、收并购、人才招募与市场拓展·高媒体曝光度；帮助企业提炼自身管理特色并可作为管理典范案例录入年度中国民企卓越管理白皮书• 与全球和中国卓越民营企业进行深度合作与交流",
+        "edit": 0.028985507246376812,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            24
+        ],
+        "pred_position": 1033,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "获得当年年度卓越管理公司标识的使用权与中国卓越管理民企进行对标见证管理团队管理优异成果彰显国内外影响力促进境内外融资收并购人才招募与市场拓展高媒体曝光度帮助企业提炼自身管理特色并可作为管理典范案例录入年度中国民企卓越管理白皮书与全球和中国卓越民营企业进行深度合作与交流",
+        "norm_pred": "获得当年年度卓越管理公司标识的使用权与中国卓越管理民企进行对标见证管理团队管理优异成果彰显国内外影响力促进境内外融资收并购人才招募与市场拓展高媒体曝光度帮助企业提炼自身管理特色并可作为管理典范案例录入年度中国民企卓越管理白皮书与全球和中国卓越民营企业进行深度合作与交流",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 134,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            15
+        ],
+        "gt": "For the winners:",
+        "pred_idx": [
+            25
+        ],
+        "pred": "## For the winners:",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            30
+        ],
+        "pred_position": 1182,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "Forthewinners",
+        "norm_pred": "Forthewinners",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 13,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            16
+        ],
+        "gt": "- Use of the Best Managed Companies certificate for that year\n- Benchmark your organization against best managed private companies in China.Gain insights into years of management excellence of strong private enterprises\n- To witness the continuous achievement of companies and to enhance their market reputation\n- Extensive media exposure\n- To engage in reciprocal communication with extraordinary private companies in nationwide and worldwide.",
+        "pred_idx": [
+            26,
+            27,
+            28,
+            29,
+            30
+        ],
+        "pred": "• Use of the Best Managed Companies certificate for that year• Benchmark your organization against best managed private companies in China. Gain insights into years of management excellence of strong private enterprises• To witness the continuous achievement of companies and to enhance their market reputation• Extensive media exposure• To engage in reciprocal communication with extraordinary private companies in nationwide and worldwide.",
+        "edit": 0.010582010582010581,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            31
+        ],
+        "pred_position": 1201,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "norm_gt": "UseoftheBestManagedCompaniescertificateforthatyearBenchmarkyourorganizationagainstbestmanagedprivatecompaniesinChinaGaininsightsintoyearsofmanagementexcellenceofstrongprivateenterprisesTowitnessthecontinuousachievementofcompaniesandtoenhancetheirmarketreputationExtensivemediaexposureToengageinreciprocalcommunicationwithextraordinaryprivatecompaniesinnationwideandworldwide",
+        "norm_pred": "UseoftheBestManagedCompaniescertificateforthatyearBenchmarkyourorganizationagainstbestmanagedprivatecompaniesinChinaGaininsightsintoyearsofmanagementexcellenceofstrongprivateenterprisesTowitnessthecontinuousachievementofcompaniesandtoenhancetheirmarketreputationExtensivemediaexposureToengageinreciprocalcommunicationwithextraordinaryprivatecompaniesinnationwideandworldwide",
+        "image_name": "yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.jpg",
+        "upper_len": 374,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            3
+        ],
+        "gt": "2023年1月份成都市高三第一次诊断文理试卷",
+        "pred_idx": [
+            0
+        ],
+        "pred": "# 2023 年 1 月份成都市高三第一次诊断文理试卷",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            1
+        ],
+        "pred_position": 0,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "2023年1月份成都市高三第一次诊断文理试卷",
+        "norm_pred": "2023年1月份成都市高三第一次诊断文理试卷",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 22,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            4
+        ],
+        "gt": "数学",
+        "pred_idx": [
+            1
+        ],
+        "pred": "# 数学",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            2
+        ],
+        "pred_position": 27,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "数学",
+        "norm_pred": "数学",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 2,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            5,
+            6
+        ],
+        "gt": "本试卷共4页，22题.全卷满分150分，考试用时120分钟，注意事项：",
+        "pred_idx": [
+            2
+        ],
+        "pred": "## 本试卷共 4 页，22 题．全卷满分 150 分, 考试用时 120 分钟．注意事项：",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            3,
+            4
+        ],
+        "pred_position": 31,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {},
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "本试卷共4页22题全卷满分150分考试用时120分钟注意事项",
+        "norm_pred": "本试卷共4页22题全卷满分150分考试用时120分钟注意事项",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 30,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            7
+        ],
+        "gt": "1. 答卷前，考生务必将自己的姓名、准考证号填写在答题卡上，\n2. 回答选择题时，用铅笔把答题卡上对应题目的答案标号涂黑，写在本试卷上无效.\n3. 考试结束后，将本试卷和答题卡一并交回.\n4. 本试卷由 kmath.cn 自动生成.",
+        "pred_idx": [
+            3,
+            4,
+            5,
+            6
+        ],
+        "pred": "1. 答卷前，考生务必将自己的姓名、准考证号填写在答题卡上.2. 回答选择题时，用铅笔把答题卡上对应题目的答案标号涂黑，写在本试卷上无效.3. 考试结束后，将本试卷和答题卡一并交回.4. 本试卷由 kmath.cn 自动生成.",
+        "edit": 0.03125,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            5
+        ],
+        "pred_position": 77,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "1答卷前考生务必将自己的姓名准考证号填写在答题卡上2回答选择题时用铅笔把答题卡上对应题目的答案标号涂黑写在本试卷上无效3考试结束后将本试卷和答题卡一并交回4本试卷由kmathcn自动生成",
+        "norm_pred": "1答卷前考生务必将自己的姓名准考证号填写在答题卡上2回答选择题时用铅笔把答题卡上对应题目的答案标号涂黑写在本试卷上无效3考试结束后将本试卷和答题卡一并交回4本试卷由kmathcn自动生成",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 93,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            8
+        ],
+        "gt": "一、 单选题：本题共12小题，每小题5分，共40分. 在每小题给出的四个选项中，只有一项是符合题目要求的.",
+        "pred_idx": [
+            7
+        ],
+        "pred": "## 一、 单选题：本题共 12 小题，每小题 5 分，共 40 分。在每小题给出的四个选项中，只有一项是符合题目要求的。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            11
+        ],
+        "pred_position": 264,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "一单选题本题共12小题每小题5分共40分在每小题给出的四个选项中只有一项是符合题目要求的",
+        "norm_pred": "一单选题本题共12小题每小题5分共40分在每小题给出的四个选项中只有一项是符合题目要求的",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 44,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            9
+        ],
+        "gt": "1. 设集合 $ \\{x \\mid-1 < x \\leqslant2 \\} $ $ \\{x \\mid x^{2}-4 x+3 \\leqslant0 \\} $ , 则 $ A \\cap B= $\nA. $ \\{x \\mid-1 < x \\leqslant3 \\} $ B. $ \\{x \\mid-1 < x \\leqslant1 \\} $ C. $ \\{x \\mid1 \\leqslant x \\leqslant2 \\} $ D. $ \\{x \\mid1 \\leqslant x \\leqslant3 \\} $\n[答案]:C [解析]:",
+        "pred_idx": [
+            8,
+            9,
+            10
+        ],
+        "pred": "1. 设集合  $ A = \\{x \\mid -1 < x \\leqslant 2\\} $,  $ B = \\{x \\mid x^2 - 4x + 3 \\leqslant 0\\} $, 则  $ A \\cap B = $A.  $ \\{x \\mid -1 < x \\leqslant 3\\} $  B.  $ \\{x \\mid -1 < x \\leqslant 1\\} $  C.  $ \\{x \\mid 1 \\leqslant x \\leqslant 2\\} $  D.  $ \\{x \\mid 1 \\leqslant x \\leqslant 3\\} $## [答案]:C [解析]:",
+        "edit": 0.0851063829787234,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            12
+        ],
+        "pred_position": 325,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "1设集合x1x2xx24x30则ABAx1x3Bx1x1Cx1x2Dx1x3答案C解析",
+        "norm_pred": "1设集合Ax1x2Bxx24x30则ABAx1x3Bx1x1Cx1x2Dx1x3答案C解析",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 45,
+        "metric": {
+            "Edit_dist": 0.044444444444444446
+        },
+        "Edit_num": 2
+    },
+    {
+        "gt_idx": [
+            10
+        ],
+        "gt": "2. 满足 (1+i)z=3+i (i为虚数单位）的复数 z=\nA. 2-i B. 2+i C. 1+2i D. 1-2i\n[答案]:A [解析]:",
+        "pred_idx": [
+            11,
+            12,
+            13
+        ],
+        "pred": "2. 满足  $ (1 + i)z = 3 + i $ (i 为虚数单位) 的复数  $ z = $A.  $ 2 - i $ B.  $ 2 + i $ C.  $ 1 + 2i $ D.  $ 1 - 2i $## [答案]:A [解析]:",
+        "edit": 0.05128205128205128,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            16
+        ],
+        "pred_position": 618,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "2满足1iz3ii为虚数单位的复数zA2iB2iC12iD12i答案A解析",
+        "norm_pred": "2满足1iz3ii为虚数单位的复数zA2iB2iC12iD12i答案A解析",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 37,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            11
+        ],
+        "gt": "3. 抛物线 $x^{2}=2y$的焦点坐标为\nA. (0,1) B. $ \\left( 0, \\frac{1} {2} \\right) $ C. $ \\left( \\frac{1} {4}, 0 \\right) $ D. $\\left({\\frac{1}{8}},0\\right)$\n[答案]:B [解析]:",
+        "pred_idx": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+        ],
+        "pred": "3. 抛物线  $ x^2 = 2y $ 的焦点坐标为A.  $ (0,1) $B.  $ \\left(0,\\frac{1}{2}\\right) $C.  $ \\left(\\frac{1}{4},0\\right) $D.  $ \\left(\\frac{1}{8},0\\right) $## [答案]:B [解析]:",
+        "edit": 0.1282051282051282,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            20
+        ],
+        "pred_position": 740,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "3抛物线x22y的焦点坐标为A01B012C140D180答案B解析",
+        "norm_pred": "3抛物线x22y的焦点坐标为A01B012C140D180答案B解析",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 34,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            12
+        ],
+        "gt": "4. 下图为2012年一2021年我国电子信息制造业企业和工业企业利润总额增速情况折线图.",
+        "pred_idx": [
+            20
+        ],
+        "pred": "4. 下图为 2012 年一 2021 年我国电子信息制造业企业和工业企业利润总额增速情况折线图.",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            24
+        ],
+        "pred_position": 897,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "4下图为2012年一2021年我国电子信息制造业企业和工业企业利润总额增速情况折线图",
+        "norm_pred": "4下图为2012年一2021年我国电子信息制造业企业和工业企业利润总额增速情况折线图",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 42,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            13
+        ],
+        "gt": "根据该图，下列结论止确的是\nA. 2012年一2021年电子信息制造业企业利润总额遂年递增\nB. 2012年一2021年工业企业利润总额逐年递增\nC. 2012年一2017年电子信息制造业企业利润总额均较上一年实现增长，且其增速均快于当年工业企业利润总额增速\nD. 2012年一2021年工业企业利润总额增速的均值大于电子信息制造业企业利润总额增速的均值\n[答案]:C [解析]:",
+        "pred_idx": [
+            21,
+            22,
+            23,
+            24,
+            25
+        ],
+        "pred": "根据该图, 下列结论正确的是A. 2012 年－2021 年电子信息制造业企业利润总额逐年递增B. 2012 年－2021 年工业企业利润总额逐年递增C. 2012 年－2017 年电子信息制造业企业利润总额均较上一年实现增长，且其增速均快于当年工业企业利润总额增速D. 2012 年－2021 年工业企业利润总额增速的均值大于电子信息制造业企业利润总额增速的均值",
+        "edit": 0.08928571428571429,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            26
+        ],
+        "pred_position": 950,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "根据该图下列结论止确的是A2012年一2021年电子信息制造业企业利润总额遂年递增B2012年一2021年工业企业利润总额逐年递增C2012年一2017年电子信息制造业企业利润总额均较上一年实现增长且其增速均快于当年工业企业利润总额增速D2012年一2021年工业企业利润总额增速的均值大于电子信息制造业企业利润总额增速的均值答案C解析",
+        "norm_pred": "根据该图下列结论正确的是A2012年2021年电子信息制造业企业利润总额逐年递增B2012年2021年工业企业利润总额逐年递增C2012年2017年电子信息制造业企业利润总额均较上一年实现增长且其增速均快于当年工业企业利润总额增速D2012年2021年工业企业利润总额增速的均值大于电子信息制造业企业利润总额增速的均值",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 168,
+        "metric": {
+            "Edit_dist": 0.06547619047619048
+        },
+        "Edit_num": 11
+    },
+    {
+        "gt_idx": [
+            14
+        ],
+        "gt": "5. 若实数 x,y满足约束条件 $ \\left\\{\\begin{array} {l} {{x+y-4 \\leqslant0,}} \\\\ {{y \\geqslant y \\geqslant0.}} \\\\ \\end{array} \\right. $则 z=x+2y的最大值是\nA. 2 B. 4 C. 6 D. 7\n[答案]:C [解析]:",
+        "pred_idx": [
+            28
+        ],
+        "pred": "5. 若实数 x, y 满足约束条件  $ \\left\\{\\begin{array}{l}x + y - 4 \\leqslant 0, \\\\ y \\geqslant y \\geqslant 0.\\end{array}\\right. $ 则  $ z = x + 2y $ 的最大值是",
+        "edit": 0.13829787234042554,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            33
+        ],
+        "pred_position": 1194,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "5若实数xy满足约束条件leftbeginarraylxy4leqslant0ygeqslantygeqslant0endarrayright则zx2y的最大值是A2B4C6D7答案C解析",
+        "norm_pred": "5若实数xy满足约束条件leftbeginarraylxy4leqslant0ygeqslantygeqslant0endarrayright则zx2y的最大值是",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 94,
+        "metric": {
+            "Edit_dist": 0.13829787234042554
+        },
+        "Edit_num": 13
+    },
+    {
+        "gt_idx": [
+            15
+        ],
+        "gt": "6. 若圆雉的侧面展开图为一个半圆面，则它的底面面积与侧面面积之比是\nA. $ \\sqrt{2} : 1 $ B. 2:1 C. $ 1 : \\sqrt{2} $ D. 1:2\n[答案]:D [解析]:",
+        "pred_idx": [
+            31,
+            32,
+            33
+        ],
+        "pred": "6. 若圆锥的侧面展开图为一个半圆面, 则它的底面面积与侧面面积之比是A.  $ \\sqrt{2}:1 $ B.  $ 2:1 $ C.  $ 1:\\sqrt{2} $ D.  $ 1:2 $## [答案]:D [解析]:",
+        "edit": 0.06,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            37
+        ],
+        "pred_position": 1369,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "6若圆雉的侧面展开图为一个半圆面则它的底面面积与侧面面积之比是A21B21C12D12答案D解析",
+        "norm_pred": "6若圆锥的侧面展开图为一个半圆面则它的底面面积与侧面面积之比是A21B21C12D12答案D解析",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 48,
+        "metric": {
+            "Edit_dist": 0.020833333333333332
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            16
+        ],
+        "gt": "7. 下列命题中错误的是\nA. 在回归分析中，相关系数 r的绝对值越大，两个变量的线性相关性越强\nB. 对分类变量 X与 Y ，它们的随机变量 $ K^{2} $的观测值 k越小，说明“ X与 Y有关系” 的把握越大\nC. 线性回归直线 $ \\hat{y}=\\hat{b} x+\\hat{a} $恒过样本中心 $ ( \\bar{x}, \\bar{y} ) $\nD. 在回归分析中，残差平方和越小，模型的拟合效果越好\n[答案]:B [解析]：",
+        "pred_idx": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+        ],
+        "pred": "7. 下列命题中错误的是A. 在回归分析中, 相关系数 r 的绝对值越大, 两个变量的线性相关性越强B. 对分类变量 X 与 Y, 它们的随机变量  $ K^{2} $ 的观测值 k 越小, 说明 “X 与 Y 有关系” 的把握越大C. 线性回归直线  $ \\hat{y} = \\hat{b}x + \\hat{a} $ 恒过样本中心  $ (\\bar{x}, \\bar{y}) $D. 在回归分析中, 残差平方和越小, 模型的拟合效果越好## [答案]:B [解析]:",
+        "edit": 0.038461538461538464,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            41
+        ],
+        "pred_position": 1480,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "7下列命题中错误的是A在回归分析中相关系数r的绝对值越大两个变量的线性相关性越强B对分类变量X与Y它们的随机变量K2的观测值k越小说明X与Y有关系的把握越大C线性回归直线ŷbxâ恒过样本中心xyD在回归分析中残差平方和越小模型的拟合效果越好答案B解析",
+        "norm_pred": "7下列命题中错误的是A在回归分析中相关系数r的绝对值越大两个变量的线性相关性越强B对分类变量X与Y它们的随机变量K2的观测值k越小说明X与Y有关系的把握越大C线性回归直线ŷbxâ恒过样本中心xyD在回归分析中残差平方和越小模型的拟合效果越好答案B解析",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 125,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            17
+        ],
+        "gt": "8. 若函数 $ x^{3}+2 a x^{2}+a^{2} x $在 x=1处有极大值，则实数 a的值为\nA.1 B. - 1或 - 3 C. - 1 D. - 3\n[答案]:D [解析]:",
+        "pred_idx": [
+            40,
+            41,
+            42
+        ],
+        "pred": "8. 若函数  $  f(x) = x^{3} + 2ax^{2} + a^{2}x  $ 在  $ x = 1 $ 处有极大值, 则实数 a 的值为A. 1 B. -1 或 -3 C. -1 D. -3[答案]:D [解析]:",
+        "edit": 0.0851063829787234,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            48
+        ],
+        "pred_position": 1714,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "8若函数x32ax2a2x在x1处有极大值则实数a的值为A1B1或3C1D3答案D解析",
+        "norm_pred": "8若函数fxx32ax2a2x在x1处有极大值则实数a的值为A1B1或3C1D3答案D解析",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 45,
+        "metric": {
+            "Edit_dist": 0.044444444444444446
+        },
+        "Edit_num": 2
+    },
+    {
+        "gt_idx": [
+            18
+        ],
+        "gt": "9. 已知直线 l,m和平面 $ \\alpha, \\beta $ . 若 $ \\alpha\\perp\\beta, l \\perp\\alpha $ ，则 \" $ l \\perp m $ ” 是 \" $ m \\perp\\beta $ ” 的\nA. 充分不必要条件 B. 必要不充分条件\nC. 充要条件 D. 既不充分也不必要条件\n[答案]:B [解析]：",
+        "pred_idx": [
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+        ],
+        "pred": "9. 已知直线  $ l, m $ 和平面  $ \\alpha, \\beta $. 若  $ \\alpha \\perp \\beta, l \\perp \\alpha, $ 则 “ $ l \\perp m $” 是 “ $ m \\perp \\beta $” 的A. 充分不必要条件B. 必要不充分条件C. 充要条件D. 既不充分也不必要条件## [答案]:B [解析]:",
+        "edit": 0.07575757575757576,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            52
+        ],
+        "pred_position": 1828,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "9已知直线lm和平面αβ若αβlα则lm是mβ的A充分不必要条件B必要不充分条件C充要条件D既不充分也不必要条件答案B解析",
+        "norm_pred": "9已知直线lm和平面αβ若αβlα则lm是mβ的A充分不必要条件B必要不充分条件C充要条件D既不充分也不必要条件答案B解析",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 61,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            19
+        ],
+        "gt": "10. 已知数列 $ \\{a_{n} \\} $的前 n项和为 $ S_{n} $ . 若 $ a_{1}=2, a_{n+1}=S_{n} $ ，则 $ S_{8}= $\nA. 512 B. 510 C. 256 D. 254\n[答案]:C [解析]",
+        "pred_idx": [
+            49,
+            50,
+            51
+        ],
+        "pred": "10. 已知数列  $ \\{a_{n}\\} $ 的前 n 项和为  $ S_{n} $. 若  $ a_{1}=2, a_{n+1}=S_{n} $，则  $ S_{8}= $A. 512 B. 510 C. 256 D. 254## [答案]:C [解析]:",
+        "edit": 0.03508771929824561,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            57
+        ],
+        "pred_position": 2011,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "10已知数列a_n的前n项和为S_n若a_12a_n1S_n则S_8A512B510C256D254答案C解析",
+        "norm_pred": "10已知数列a_n的前n项和为S_n若a_12a_n1S_n则S_8A512B510C256D254答案C解析",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 55,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            20
+        ],
+        "gt": "11. 日光射人海水后，一部分被海水吸收（变为热能），同时，另一部分被海水中的有机物和无机物有选择性地吸收与散射．因而海水中的光照强度随着深度增加而减弱，可用 $ I_{D}=I_{0} \\mathrm{e}^{-K D} $表示其总衰减规律，其中 K是平均消光系数(也称衰减系数)， D （单位：米）是海水深度， $ I_{D} $ （单位：坎德拉）和 $ I_{0} $ （单位：坎德拉）分别表示在深度 D处和海面的光强. 已知某海区 10 米深处的光强是海面光强的 30% ，则该海区消光系数 K的值约为（参考数据： $ \\operatorname{l n} 2 \\approx0. 7 $ $ \\operatorname{l n} 3 \\approx1. 1 $ $ \\operatorname{l n} 5 \\approx1. 6 $\nA. 0.12 B. 0.11 C. 0.07 D. 0.01",
+        "pred_idx": [
+            52
+        ],
+        "pred": "11．日光射人海水后，一部分被海水吸收（变为热能），同时，另一部分被海水中的有机物和无机物有选择性地吸收与散射．因而海水中的光照强度随着深度增加而减弱，可用  $ I_{D}=I_{0}e^{-KD} $ 表示其总衰减规律，其中 K 是平均消光系数（也称衰减系数），D（单位：米）是海水深度， $ I_{D} $（单位：坎德拉）和  $ I_{0} $（单位：坎德拉）分别表示在深度 D 处和海面的光强．已知某海区 10 米深处的光强是海面光强的 30%，则该海区消光系数 K 的值约为（参考数据： $ \\ln 2 \\approx 0.7 $,  $ \\ln 3 \\approx 1.1 $,  $ \\ln 5 \\approx 1.6 $）",
+        "edit": 0.07511737089201878,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            61
+        ],
+        "pred_position": 2141,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "norm_gt": "11日光射人海水后一部分被海水吸收变为热能同时另一部分被海水中的有机物和无机物有选择性地吸收与散射因而海水中的光照强度随着深度增加而减弱可用I_DI_0eKD表示其总衰减规律其中K是平均消光系数也称衰减系数D单位米是海水深度I_D单位坎德拉和I_0单位坎德拉分别表示在深度D处和海面的光强已知某海区10米深处的光强是海面光强的30则该海区消光系数K的值约为参考数据ln207ln311ln516A012B011C007D001",
+        "norm_pred": "11日光射人海水后一部分被海水吸收变为热能同时另一部分被海水中的有机物和无机物有选择性地吸收与散射因而海水中的光照强度随着深度增加而减弱可用I_DI_0eKD表示其总衰减规律其中K是平均消光系数也称衰减系数D单位米是海水深度I_D单位坎德拉和I_0单位坎德拉分别表示在深度D处和海面的光强已知某海区10米深处的光强是海面光强的30则该海区消光系数K的值约为参考数据ln207ln311ln516",
+        "image_name": "jiaocaineedrop_55196913.pdf_0.jpg",
+        "upper_len": 213,
+        "metric": {
+            "Edit_dist": 0.07511737089201878
+        },
+        "Edit_num": 16
+    },
+    {
+        "gt_idx": [
+            2
+        ],
+        "gt": "non-indigenous cases. BreastScreen Cairns screened \n 2310 indigenous women in the 5-year period of this study. Their detection rate (per 1000) was 3.9 among indigenous women compared with 3.77 among all women (BreastScreen Queensland Cairns Service, unpubl. data, 2001). The districts of drainage of the Cairns Base Hospital, BreastScreen Cairns and the Australian Bureau of Statistics survey may all differ slightly.",
+        "pred_idx": [
+            0
+        ],
+        "pred": "non-indigenous cases. BreastScreen Cairns screened 2310 indigenous women in the 5-year period of this study. Their detection rate (per 1000) was 3.9 among indigenous women compared with 3.77 among all women (BreastScreen Queensland Cairns Service, unpubl. data, 2001). The districts of drainage of the Cairns Base Hospital, BreastScreen Cairns and the Australian Bureau of Statistics survey may all differ slightly.",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            1
+        ],
+        "pred_position": 0,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "nonindigenouscasesBreastScreenCairnsscreened2310indigenouswomeninthe5yearperiodofthisstudyTheirdetectionrateper1000was39amongindigenouswomencomparedwith377amongallwomenBreastScreenQueenslandCairnsServiceunpubldata2001ThedistrictsofdrainageoftheCairnsBaseHospitalBreastScreenCairnsandtheAustralianBureauofStatisticssurveymayalldifferslightly",
+        "norm_pred": "nonindigenouscasesBreastScreenCairnsscreened2310indigenouswomeninthe5yearperiodofthisstudyTheirdetectionrateper1000was39amongindigenouswomencomparedwith377amongallwomenBreastScreenQueenslandCairnsServiceunpubldata2001ThedistrictsofdrainageoftheCairnsBaseHospitalBreastScreenCairnsandtheAustralianBureauofStatisticssurveymayalldifferslightly",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 340,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            3
+        ],
+        "gt": "Despite this, indigenous women presented with larger tumours and a higher incidence of nodal and metastatic disease, although these figures did not all reach statistical significance perhaps because of the small numbers in this study. These figures may be extrapolated to support epidemiological findings that breast cancer in indigenous women has a higher mortality rate.",
+        "pred_idx": [
+            1
+        ],
+        "pred": "Despite this, indigenous women presented with larger tumours and a higher incidence of nodal and metastatic disease, although these figures did not all reach statistical significance perhaps because of the small numbers in this study. These figures may be extrapolated to support epidemiological findings that breast cancer in indigenous women has a higher mortality rate. $ ^{2} $",
+        "edit": 0.0031746031746031746,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            2
+        ],
+        "pred_position": 415,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "DespitethisindigenouswomenpresentedwithlargertumoursandahigherincidenceofnodalandmetastaticdiseasealthoughthesefiguresdidnotallreachstatisticalsignificanceperhapsbecauseofthesmallnumbersinthisstudyThesefiguresmaybeextrapolatedtosupportepidemiologicalfindingsthatbreastcancerinindigenouswomenhasahighermortalityrate",
+        "norm_pred": "DespitethisindigenouswomenpresentedwithlargertumoursandahigherincidenceofnodalandmetastaticdiseasealthoughthesefiguresdidnotallreachstatisticalsignificanceperhapsbecauseofthesmallnumbersinthisstudyThesefiguresmaybeextrapolatedtosupportepidemiologicalfindingsthatbreastcancerinindigenouswomenhasahighermortalityrate2",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 315,
+        "metric": {
+            "Edit_dist": 0.0031746031746031746
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            4
+        ],
+        "gt": "Despite larger tumour size,indigenous women were considered suitable for breast conservation surgery at a rate similar to the non-indigenous population. All patients received adjuvant therapy as directed by visiting oncologists although completion was not recorded in all cases. As such, it would be hoped that stage-for-stage,indigenous women will have the same choices and outcomes as non-indigenous women.",
+        "pred_idx": [
+            2
+        ],
+        "pred": "Despite larger tumour size, indigenous women were consid-ered suitable for breast conservation surgery at a rate similar to the non-indigenous population. All patients received adjuvant therapy as directed by visiting oncologists although completion was not recorded in all cases. As such, it would be hoped that stage-for-stage, indigenous women will have the same choices and outcomes as non-indigenous women.",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            3
+        ],
+        "pred_position": 796,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "DespitelargertumoursizeindigenouswomenwereconsideredsuitableforbreastconservationsurgeryataratesimilartothenonindigenouspopulationAllpatientsreceivedadjuvanttherapyasdirectedbyvisitingoncologistsalthoughcompletionwasnotrecordedinallcasesAssuchitwouldbehopedthatstageforstageindigenouswomenwillhavethesamechoicesandoutcomesasnonindigenouswomen",
+        "norm_pred": "DespitelargertumoursizeindigenouswomenwereconsideredsuitableforbreastconservationsurgeryataratesimilartothenonindigenouspopulationAllpatientsreceivedadjuvanttherapyasdirectedbyvisitingoncologistsalthoughcompletionwasnotrecordedinallcasesAssuchitwouldbehopedthatstageforstageindigenouswomenwillhavethesamechoicesandoutcomesasnonindigenouswomen",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 342,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            5
+        ],
+        "gt": "According to the Australian Bureau of Statistics there are more than 23000 Aboriginal and Torres Strait Islander women aged 40 and over. This belies the often claimed notion that the age profile of the Aboriginal and Torres Strait Islander reduces the importance ofbreast cancer",
+        "pred_idx": [
+            3
+        ],
+        "pred": "According to the Australian Bureau of Statistics there are more than 23000 Aboriginal and Torres Strait Islander women aged 40 and over. $ ^{5} $ This belies the often claimed notion that the age profile of the Aboriginal and Torres Strait Islander reduces the importance of breast cancer.",
+        "edit": 0.00425531914893617,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            4
+        ],
+        "pred_position": 1207,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "AccordingtotheAustralianBureauofStatisticstherearemorethan23000AboriginalandTorresStraitIslanderwomenaged40andoverThisbeliestheoftenclaimednotionthattheageprofileoftheAboriginalandTorresStraitIslanderreducestheimportanceofbreastcancer",
+        "norm_pred": "AccordingtotheAustralianBureauofStatisticstherearemorethan23000AboriginalandTorresStraitIslanderwomenaged40andover5ThisbeliestheoftenclaimednotionthattheageprofileoftheAboriginalandTorresStraitIslanderreducestheimportanceofbreastcancer",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 235,
+        "metric": {
+            "Edit_dist": 0.00425531914893617
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            6
+        ],
+        "gt": "The benefit from this audit study will be the intention for all future patients to be included prospectively in the Royal Australasian College of Surgeons' Breast Cancer Surgical Audit. This will allow the trends found in the present study to be followed to see if the apparent later presentation of indigenous patients continues.If so,strategies currently in place in Far North Queensland to detect early breast cancer can then be reviewed. If,with time, future audits show no difference in presentation, this information can be used to support the continued use of these strategies (such as those used by BreastScreen Queensland). In 5 to 10 years,audits will also allow a review of mortality rates in the two groups.From these data,we will be able to ensure that indigenous women can expect the same outcomes as other women in regional Australia.",
+        "pred_idx": [
+            4
+        ],
+        "pred": "The benefit from this audit study will be the intention for all future patients to be included prospectively in the Royal Australasian College of Surgeons' Breast Cancer Surgical Audit. This will allow the trends found in the present study to be followed to see if the apparent later presentation of indigenous patients continues. If so, strategies currently in place in Far North Queensland to detect early breast cancer can then be reviewed. If, with time, future audits show no difference in presentation, this information can be used to support the continued use of these strategies (such as those used by BreastScreen Queensland). In 5 to 10 years, audits will also allow a review of mortality rates in the two groups. From these data, we will be able to ensure that indigenous women can expect the same outcomes as other women in regional Australia.",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            5
+        ],
+        "pred_position": 1496,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "ThebenefitfromthisauditstudywillbetheintentionforallfuturepatientstobeincludedprospectivelyintheRoyalAustralasianCollegeofSurgeonsBreastCancerSurgicalAuditThiswillallowthetrendsfoundinthepresentstudytobefollowedtoseeiftheapparentlaterpresentationofindigenouspatientscontinuesIfsostrategiescurrentlyinplaceinFarNorthQueenslandtodetectearlybreastcancercanthenbereviewedIfwithtimefutureauditsshownodifferenceinpresentationthisinformationcanbeusedtosupportthecontinueduseofthesestrategiessuchasthoseusedbyBreastScreenQueenslandIn5to10yearsauditswillalsoallowareviewofmortalityratesinthetwogroupsFromthesedatawewillbeabletoensurethatindigenouswomencanexpectthesameoutcomesasotherwomeninregionalAustralia",
+        "norm_pred": "ThebenefitfromthisauditstudywillbetheintentionforallfuturepatientstobeincludedprospectivelyintheRoyalAustralasianCollegeofSurgeonsBreastCancerSurgicalAuditThiswillallowthetrendsfoundinthepresentstudytobefollowedtoseeiftheapparentlaterpresentationofindigenouspatientscontinuesIfsostrategiescurrentlyinplaceinFarNorthQueenslandtodetectearlybreastcancercanthenbereviewedIfwithtimefutureauditsshownodifferenceinpresentationthisinformationcanbeusedtosupportthecontinueduseofthesestrategiessuchasthoseusedbyBreastScreenQueenslandIn5to10yearsauditswillalsoallowareviewofmortalityratesinthetwogroupsFromthesedatawewillbeabletoensurethatindigenouswomencanexpectthesameoutcomesasotherwomeninregionalAustralia",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 698,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            7
+        ],
+        "gt": "ACKNOWLEDGEMENTS",
+        "pred_idx": [
+            5
+        ],
+        "pred": "## ACKNOWLEDGEMENTS",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            7
+        ],
+        "pred_position": 2351,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "ACKNOWLEDGEMENTS",
+        "norm_pred": "ACKNOWLEDGEMENTS",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 16,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            8
+        ],
+        "gt": "The authors wish to thank Dr David Whiteman (Queensland Institute of Medical Research)for assistance with statistical analysis and Mr Keith Coakley of BreastScreen Cairns.",
+        "pred_idx": [
+            6
+        ],
+        "pred": "The authors wish to thank Dr David Whiteman (Queensland Institute of Medical Research) for assistance with statistical analysis and Mr Keith Coakley of BreastScreen Cairns.",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            8
+        ],
+        "pred_position": 2370,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "TheauthorswishtothankDrDavidWhitemanQueenslandInstituteofMedicalResearchforassistancewithstatisticalanalysisandMrKeithCoakleyofBreastScreenCairns",
+        "norm_pred": "TheauthorswishtothankDrDavidWhitemanQueenslandInstituteofMedicalResearchforassistancewithstatisticalanalysisandMrKeithCoakleyofBreastScreenCairns",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 145,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            9
+        ],
+        "gt": "REFERENCES",
+        "pred_idx": [
+            7
+        ],
+        "pred": "## REFERENCES",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            9
+        ],
+        "pred_position": 2542,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "REFERENCES",
+        "norm_pred": "REFERENCES",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 10,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            10
+        ],
+        "gt": "1. National Breast Cancer Centre. NHMRC National Breast Cancer Centre Breast Cancer and Aboriginal and Torres Strait Islander Women Executive Summary. Canberra: National Breast Cancer Centre, 15 July 1999. Available from URL: http://www.nbcc.org.au Accessed on: 20 January 2002.",
+        "pred_idx": [
+            8
+        ],
+        "pred": "1. National Breast Cancer Centre. NHMRC National Breast Cancer Centre Breast Cancer and Aboriginal and Torres Strait Islander Women Executive Summary. Canberra: National Breast Cancer Centre, 15 July 1999. Available from URL: http://www.nbcc.org.au Accessed on: 20 January 2002.",
+        "edit": 0.0,
+        "gt_category_type": "reference",
+        "gt_position": [
+            10
+        ],
+        "pred_position": 2555,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "1NationalBreastCancerCentreNHMRCNationalBreastCancerCentreBreastCancerandAboriginalandTorresStraitIslanderWomenExecutiveSummaryCanberraNationalBreastCancerCentre15July1999AvailablefromURLhttpwwwnbccorgauAccessedon20January2002",
+        "norm_pred": "1NationalBreastCancerCentreNHMRCNationalBreastCancerCentreBreastCancerandAboriginalandTorresStraitIslanderWomenExecutiveSummaryCanberraNationalBreastCancerCentre15July1999AvailablefromURLhttpwwwnbccorgauAccessedon20January2002",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 226,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            11
+        ],
+        "gt": "2. Australian Institute of Health and Welfare. Australia's Health 1992:The Third Biennial Report of the Australian Institute of Health and Welfare. Canberra: AGPS, 1992.",
+        "pred_idx": [
+            9
+        ],
+        "pred": "2. Australian Institute of Health and Welfare. Australia's Health 1992: The Third Biennial Report of the Australian Institute of Health and Welfare. Canberra: AGPS, 1992.",
+        "edit": 0.0,
+        "gt_category_type": "reference",
+        "gt_position": [
+            11
+        ],
+        "pred_position": 2833,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "2AustralianInstituteofHealthandWelfareAustraliasHealth1992TheThirdBiennialReportoftheAustralianInstituteofHealthandWelfareCanberraAGPS1992",
+        "norm_pred": "2AustralianInstituteofHealthandWelfareAustraliasHealth1992TheThirdBiennialReportoftheAustralianInstituteofHealthandWelfareCanberraAGPS1992",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 138,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            12
+        ],
+        "gt": "3. Scrimgeour D, Bartlett B. Cancer Screening in Aboriginal Populations.CancerForum 1998; 22: 36-9.",
+        "pred_idx": [
+            10
+        ],
+        "pred": "3. Scrimgeour D, Bartlett B. Cancer Screening in Aboriginal Populations. Cancer Forum 1998; 22: 36–9.",
+        "edit": 0.0,
+        "gt_category_type": "reference",
+        "gt_position": [
+            12
+        ],
+        "pred_position": 3003,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "3ScrimgeourDBartlettBCancerScreeninginAboriginalPopulationsCancerForum199822369",
+        "norm_pred": "3ScrimgeourDBartlettBCancerScreeninginAboriginalPopulationsCancerForum199822369",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 79,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            13
+        ],
+        "gt": "4. Kricker  A, Jeffs P. Breast Cancer in Australian Women 1921-1994. Canberra: Australian Institute of Health and Welfare, 1996.",
+        "pred_idx": [
+            11
+        ],
+        "pred": "4. Kricker A, Jeffs P. Breast Cancer in Australian Women 1921–1994. Canberra: Australian Institute of Health and Welfare, 1996.",
+        "edit": 0.0,
+        "gt_category_type": "reference",
+        "gt_position": [
+            13
+        ],
+        "pred_position": 3104,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "4KrickerAJeffsPBreastCancerinAustralianWomen19211994CanberraAustralianInstituteofHealthandWelfare1996",
+        "norm_pred": "4KrickerAJeffsPBreastCancerinAustralianWomen19211994CanberraAustralianInstituteofHealthandWelfare1996",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 101,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            14
+        ],
+        "gt": "5. Australian Bureau of Statistics.National Aboriginal and Torres Strait Islander and Torres Strait Islander Survey.Canberra: Australian Bureau of Statistics, 1995 (Catalogue No. 4190.0).",
+        "pred_idx": [
+            12
+        ],
+        "pred": "5. Australian Bureau of Statistics. National Aboriginal and Torres Strait Islander and Torres Strait Islander Survey. Canberra: Australian Bureau of Statistics, 1995 (Catalogue No. 4190.0).",
+        "edit": 0.0,
+        "gt_category_type": "reference",
+        "gt_position": [
+            14
+        ],
+        "pred_position": 3231,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "5AustralianBureauofStatisticsNationalAboriginalandTorresStraitIslanderandTorresStraitIslanderSurveyCanberraAustralianBureauofStatistics1995CatalogueNo41900",
+        "norm_pred": "5AustralianBureauofStatisticsNationalAboriginalandTorresStraitIslanderandTorresStraitIslanderSurveyCanberraAustralianBureauofStatistics1995CatalogueNo41900",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 155,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            15
+        ],
+        "gt": "6. McMichael C, Kirk M, Manderson L, Hoban E, Potts H. Indigenous women's perceptions of breast cancer diagnosis and treatment in Queensland. Aust. N. Z. J. Pub. Health 2000; 24: 515-19.",
+        "pred_idx": [
+            13
+        ],
+        "pred": "6. McMichael C, Kirk M, Manderson L, Hoban E, Potts H. Indigenous women's perceptions of breast cancer diagnosis and treatment in Queensland. Aust. N. Z. J. Pub. Health 2000; 24: 515–19.",
+        "edit": 0.0,
+        "gt_category_type": "reference",
+        "gt_position": [
+            15
+        ],
+        "pred_position": 3420,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "6McMichaelCKirkMMandersonLHobanEPottsHIndigenouswomensperceptionsofbreastcancerdiagnosisandtreatmentinQueenslandAustNZJPubHealth20002451519",
+        "norm_pred": "6McMichaelCKirkMMandersonLHobanEPottsHIndigenouswomensperceptionsofbreastcancerdiagnosisandtreatmentinQueenslandAustNZJPubHealth20002451519",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 139,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            16
+        ],
+        "gt": "7. Kirk M, McMichael C, Potts H, Hoban E, Hill D, Manderson L Breast Cancer: Screening,Diagnosis, Treatment and Care for Aboriginal Women and Torres Strait Islander Women in QueenslandReport.Brisbane: QueenslandHealth, 2000",
+        "pred_idx": [
+            14
+        ],
+        "pred": "7. Kirk M, McMichael C, Potts H, Hoban E, Hill D, Manderson L. Breast Cancer: Screening, Diagnosis, Treatment and Care for Aboriginal Women and Torres Strait Islander Women in Queensland Report. Brisbane: Queensland Health, 2000.",
+        "edit": 0.0,
+        "gt_category_type": "reference",
+        "gt_position": [
+            16
+        ],
+        "pred_position": 3606,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "norm_gt": "7KirkMMcMichaelCPottsHHobanEHillDMandersonLBreastCancerScreeningDiagnosisTreatmentandCareforAboriginalWomenandTorresStraitIslanderWomeninQueenslandReportBrisbaneQueenslandHealth2000",
+        "norm_pred": "7KirkMMcMichaelCPottsHHobanEHillDMandersonLBreastCancerScreeningDiagnosisTreatmentandCareforAboriginalWomenandTorresStraitIslanderWomeninQueenslandReportBrisbaneQueenslandHealth2000",
+        "image_name": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "upper_len": 181,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            5
+        ],
+        "gt": "中非农业合作：帮助非洲解决粮食安全问题",
+        "pred_idx": [
+            0
+        ],
+        "pred": "# 中非农业合作:帮助非洲解决粮食安全问题",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            1
+        ],
+        "pred_position": 0,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "中非农业合作帮助非洲解决粮食安全问题",
+        "norm_pred": "中非农业合作帮助非洲解决粮食安全问题",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 18,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            6
+        ],
+        "gt": "中国国务院新闻办公室日前发表的（中国与非洲的经贸合作）白皮书说，粮食安全关系到非洲的稳定发展和脱贫减困。中国始终将帮助非洲解决粮食安全问题作为中非农业合作的根本目的。",
+        "pred_idx": [
+            1
+        ],
+        "pred": "中国国务院新闻办公室日前发表的《中国与非洲的经贸合作》白皮书说，粮食安全关系到非洲的稳定发展和脱贫减困。中国始终将帮助非洲解决粮食安全问题作为中非农业合作的根本目的。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            2
+        ],
+        "pred_position": 21,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "中国国务院新闻办公室日前发表的中国与非洲的经贸合作白皮书说粮食安全关系到非洲的稳定发展和脱贫减困中国始终将帮助非洲解决粮食安全问题作为中非农业合作的根本目的",
+        "norm_pred": "中国国务院新闻办公室日前发表的中国与非洲的经贸合作白皮书说粮食安全关系到非洲的稳定发展和脱贫减困中国始终将帮助非洲解决粮食安全问题作为中非农业合作的根本目的",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 78,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            7
+        ],
+        "gt": "白皮书说，农业是大部分非洲国家的支柱产业.也是中非经贸合作的优先领域。中非农业合作的主要领越包括农业基础设施建设，粮食生产、养殖业，农业实用技术交流和转让，农产品加工和储运等。截至2009年底，中国共为非洲援建农业技术试验站、推广站，农场等农业项目142个，启动14个农业技术示范中心项目，并向非洲国家提供大批农用物资、农业设备。",
+        "pred_idx": [
+            3
+        ],
+        "pred": "国家的支柱产业，也是中非经贸合作的优先领域。中非农业合作的主要领域包括农业基础设施建设、粮食生产、养殖业、农业实用技术交流和转让、农产品加工和储运等。截至2009年底，中国共为非洲援建农业技术试验站、推广站、农场等农业项目142个，启动14个农业技术示范中心项目，并向非洲国家提供大批农用物资、农业设备。",
+        "edit": 0.08666666666666667,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            3
+        ],
+        "pred_position": 117,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "白皮书说农业是大部分非洲国家的支柱产业也是中非经贸合作的优先领域中非农业合作的主要领越包括农业基础设施建设粮食生产养殖业农业实用技术交流和转让农产品加工和储运等截至2009年底中国共为非洲援建农业技术试验站推广站农场等农业项目142个启动14个农业技术示范中心项目并向非洲国家提供大批农用物资农业设备",
+        "norm_pred": "国家的支柱产业也是中非经贸合作的优先领域中非农业合作的主要领域包括农业基础设施建设粮食生产养殖业农业实用技术交流和转让农产品加工和储运等截至2009年底中国共为非洲援建农业技术试验站推广站农场等农业项目142个启动14个农业技术示范中心项目并向非洲国家提供大批农用物资农业设备",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 150,
+        "metric": {
+            "Edit_dist": 0.08666666666666667
+        },
+        "Edit_num": 13
+    },
+    {
+        "gt_idx": [
+            8
+        ],
+        "gt": "为帮助提升非洲民生水准，中国还致力于改善非洲医疗卫生条件。白皮书说，援建医院，派遣医疗队，提供药品和医疗物资援助。是中国帮助非洲国家改善医疗卫生条件的主要措施。截至2009年底，中国在非洲援建了54所医院，设立30个疟疾防治中心，向35个非洲国家提供价值约2亿元人民币的抗疟药品。",
+        "pred_idx": [
+            4,
+            5
+        ],
+        "pred": "为帮助提升非洲民生水准，中国还致力于改善非洲医疗卫生条件。白皮书说，援建医院、派遣医疗队、提供药品和医疗物资援助，是中国帮助非洲国家改善医疗卫生条件的主要措施。截至2009年底，中国在非洲援建了54所医院，设立30个疟疾防治中心，向35个非洲国家提供价值约2亿元人民币的抗疟药品。",
+        "edit": 0.007692307692307693,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            6
+        ],
+        "pred_position": 269,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "为帮助提升非洲民生水准中国还致力于改善非洲医疗卫生条件白皮书说援建医院派遣医疗队提供药品和医疗物资援助是中国帮助非洲国家改善医疗卫生条件的主要措施截至2009年底中国在非洲援建了54所医院设立30个疟疾防治中心向35个非洲国家提供价值约2亿元人民币的抗疟药品",
+        "norm_pred": "为帮助提升非洲民生水准中国还致力于改善非洲医疗卫生条件白皮书说援建医院派遣医疗队提供药品和医疗物资援助是中国帮助非洲国家改善医疗卫生条件的主要措施截至2009年底中国在非洲援建了54所医院设立30个疟疾防治中心向35个非洲国家提供价值约2亿元人民币的抗疟药品",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 129,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            9
+        ],
+        "gt": "白皮书说，中国与非洲积极开展减灾，救灾领域的人员变流，技术合作以及经验共享。当非洲国家遭受自然灾害和战乱影响时，中国坚持及时向其提供人道主义援助。随着国力提升，中国对非洲的人道主义援助力度不断加大",
+        "pred_idx": [
+            6
+        ],
+        "pred": "白皮书说，中国与非洲积极开展减灾、救灾领域的人员交流、技术合作以及经验共享。当非洲国家遭受自然灾害和战乱影响时，中国坚持及时向其提供人道主义援助。随着国力提升，中国对非洲的人道主义援助力度不断加大。",
+        "edit": 0.01098901098901099,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            8
+        ],
+        "pred_position": 409,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "白皮书说中国与非洲积极开展减灾救灾领域的人员变流技术合作以及经验共享当非洲国家遭受自然灾害和战乱影响时中国坚持及时向其提供人道主义援助随着国力提升中国对非洲的人道主义援助力度不断加大",
+        "norm_pred": "白皮书说中国与非洲积极开展减灾救灾领域的人员交流技术合作以及经验共享当非洲国家遭受自然灾害和战乱影响时中国坚持及时向其提供人道主义援助随着国力提升中国对非洲的人道主义援助力度不断加大",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 91,
+        "metric": {
+            "Edit_dist": 0.01098901098901099
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            10
+        ],
+        "gt": "新华社记者 潘林青 刘劼",
+        "pred_idx": [
+            7
+        ],
+        "pred": "新华社记者 潘林青 刘劼",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            10
+        ],
+        "pred_position": 508,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "新华社记者潘林青刘劼",
+        "norm_pred": "新华社记者潘林青刘劼",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 10,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            11
+        ],
+        "gt": "环球农业瞭望",
+        "pred_idx": [
+            8
+        ],
+        "pred": "## 环球农业瞭望",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            11
+        ],
+        "pred_position": 520,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "环球农业瞭望",
+        "norm_pred": "环球农业瞭望",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 6,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            12
+        ],
+        "gt": "俄罗斯计划五年内实现肉奶完全自给",
+        "pred_idx": [
+            9
+        ],
+        "pred": "# 俄罗斯计划五年内实现肉奶完全自给",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            12
+        ],
+        "pred_position": 529,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "俄罗斯计划五年内实现肉奶完全自给",
+        "norm_pred": "俄罗斯计划五年内实现肉奶完全自给",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 16,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            13
+        ],
+        "gt": "俄罗斯总统梅德韦杰夫在 2010年粮食安全工作会议上表示，俄罗斯应大力推动畜牧业发展，减少肉类进口，保证肉类自给自足，并促使俄罗斯成为禽肉和猪肉出口国。根据俄罗斯粮食安全准则，俄罗斯计划在未来4~5年内实现肉类，牛奶和食糖完全自给。",
+        "pred_idx": [
+            10
+        ],
+        "pred": "俄罗斯总统梅德韦杰夫在2010年粮食安全工作会议上表示，俄罗斯应大力推动畜牧业发展，减少肉类进口，保证肉类自给自足，并促使俄罗斯成为禽肉和猪肉出口国。根据俄罗斯粮食安全准则，俄罗斯计划在未来4～5年内实现肉类、牛奶和食糖完全自给。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            13
+        ],
+        "pred_position": 547,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "俄罗斯总统梅德韦杰夫在2010年粮食安全工作会议上表示俄罗斯应大力推动畜牧业发展减少肉类进口保证肉类自给自足并促使俄罗斯成为禽肉和猪肉出口国根据俄罗斯粮食安全准则俄罗斯计划在未来45年内实现肉类牛奶和食糖完全自给",
+        "norm_pred": "俄罗斯总统梅德韦杰夫在2010年粮食安全工作会议上表示俄罗斯应大力推动畜牧业发展减少肉类进口保证肉类自给自足并促使俄罗斯成为禽肉和猪肉出口国根据俄罗斯粮食安全准则俄罗斯计划在未来45年内实现肉类牛奶和食糖完全自给",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 106,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            14
+        ],
+        "gt": "“畜牧业是农工综合体优先发展方向，俄罗斯从2006年开始实施肉类生产国家项目使猪肉和禽肉生产分别增长40%和76%。肉类总 40%和 76% 。肉类总体生产从2005年至2009年增加 27%。与此同时，俄罗斯对肉类特到是牛肉进口的依赖依然严重，为此必须扩大生产降低进口量。\"梅德韦杰夫表示，俄罗斯应当在国际食品市场扮演“重要角色” 并成为禽肉和猪肉重要出口国。",
+        "pred_idx": [
+            11
+        ],
+        "pred": "“畜牧业是农工综合体优先发展方向，俄罗斯从2006年开始实施肉类生产国家项目，使猪肉和禽肉生产分别增长40%和76%，肉类总体生产从2005年至2009年增加27%。与此同时，俄罗斯对肉类特别是牛肉进口的依赖依然严重，为此必须扩大生产降低进口量。”梅德韦杰夫表示，俄罗斯应当在国际食品市场扮演“重要角色”，并成为禽肉和猪肉重要出口国。",
+        "edit": 0.056962025316455694,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            14
+        ],
+        "pred_position": 662,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "畜牧业是农工综合体优先发展方向俄罗斯从2006年开始实施肉类生产国家项目使猪肉和禽肉生产分别增长40和76肉类总40和76肉类总体生产从2005年至2009年增加27与此同时俄罗斯对肉类特到是牛肉进口的依赖依然严重为此必须扩大生产降低进口量梅德韦杰夫表示俄罗斯应当在国际食品市场扮演重要角色并成为禽肉和猪肉重要出口国",
+        "norm_pred": "畜牧业是农工综合体优先发展方向俄罗斯从2006年开始实施肉类生产国家项目使猪肉和禽肉生产分别增长40和76肉类总体生产从2005年至2009年增加27与此同时俄罗斯对肉类特别是牛肉进口的依赖依然严重为此必须扩大生产降低进口量梅德韦杰夫表示俄罗斯应当在国际食品市场扮演重要角色并成为禽肉和猪肉重要出口国",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 158,
+        "metric": {
+            "Edit_dist": 0.056962025316455694
+        },
+        "Edit_num": 9
+    },
+    {
+        "gt_idx": [
+            15
+        ],
+        "gt": "使罗斯是畜牧业大国，畜牧养殖业是国民经济的重要部门。苏联解体后，畜牧业是受到打击较大的部门之一，交付屠宰的牲畜和家禽数，总挤奶，蛋产量均出现下降。虽然个体副业和农户 （农场）的产量增加，但增加额不足以弥补农业产量减少的部分。普京在任总统期间，随着农业形势好转，畜牧业状况相应好转，但仍未能达到预期目标",
+        "pred_idx": [
+            12
+        ],
+        "pred": "俄罗斯是畜牧业大国，畜牧养殖业是国民经济的重要部门。苏联解体后，畜牧业是受到打击较大的部门之一，交付屠宰的牲畜和家禽数、总挤奶、蛋产量均出现下降。虽然个体副业和农户（农场）的产量增加，但增加额不足以弥补农业产量减少的部分。普京在任总统期间，随着农业形势好转，畜牧业状况相应好转，但仍未能达到预期目标。",
+        "edit": 0.007407407407407408,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            15
+        ],
+        "pred_position": 829,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "使罗斯是畜牧业大国畜牧养殖业是国民经济的重要部门苏联解体后畜牧业是受到打击较大的部门之一交付屠宰的牲畜和家禽数总挤奶蛋产量均出现下降虽然个体副业和农户农场的产量增加但增加额不足以弥补农业产量减少的部分普京在任总统期间随着农业形势好转畜牧业状况相应好转但仍未能达到预期目标",
+        "norm_pred": "俄罗斯是畜牧业大国畜牧养殖业是国民经济的重要部门苏联解体后畜牧业是受到打击较大的部门之一交付屠宰的牲畜和家禽数总挤奶蛋产量均出现下降虽然个体副业和农户农场的产量增加但增加额不足以弥补农业产量减少的部分普京在任总统期间随着农业形势好转畜牧业状况相应好转但仍未能达到预期目标",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 135,
+        "metric": {
+            "Edit_dist": 0.007407407407407408
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            16
+        ],
+        "gt": "在国际金融危机愈演愈烈背景之下，2010年俄畜牧业生产却呈现出良好的发展态势。据俄联邦统计局公布的数据显示，全年农业，畜业生产总值为26027亿卢布（折合845亿美元），同比增长 10.8% ，与上年增幅 3.4%相比，增速明显加快，成为保障2010年俄罗斯粮畜安全的一大亮点。",
+        "pred_idx": [
+            13
+        ],
+        "pred": "在国际金融危机愈演愈烈背景之下，2010年俄畜牧业生产却呈现出良好的发展态势。据俄联邦统计局公布的数据显示，全年农业、畜业生产总值为26027亿卢布（折合845亿美元），同比增长10.8%，与上年增幅3.4%相比，增速明显加快，成为保障2010年俄罗斯粮食安全的一大亮点。",
+        "edit": 0.008264462809917356,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            17
+        ],
+        "pred_position": 979,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "在国际金融危机愈演愈烈背景之下2010年俄畜牧业生产却呈现出良好的发展态势据俄联邦统计局公布的数据显示全年农业畜业生产总值为26027亿卢布折合845亿美元同比增长108与上年增幅34相比增速明显加快成为保障2010年俄罗斯粮畜安全的一大亮点",
+        "norm_pred": "在国际金融危机愈演愈烈背景之下2010年俄畜牧业生产却呈现出良好的发展态势据俄联邦统计局公布的数据显示全年农业畜业生产总值为26027亿卢布折合845亿美元同比增长108与上年增幅34相比增速明显加快成为保障2010年俄罗斯粮食安全的一大亮点",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 121,
+        "metric": {
+            "Edit_dist": 0.008264462809917356
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            17
+        ],
+        "gt": "俄罗斯联邦农业部长叶莲娜·鲍里索芙娜·斯科雷尼克向媒体介绍，2010年全年俄罗斯肉制品的产量预计增长 6.5%，增至 1060万吨。她说：“2010年全年俄罗斯肉制品的产量将达到1060万吨.与2009年相比增长 6.5%，与俄罗斯农业发展国家规划的目标指数相比高出 5%。 2010年1~10月，俄罗斯牲畜及禽类生产的活重增长了6.7%，达到780万吨。”",
+        "pred_idx": [
+            14
+        ],
+        "pred": "俄罗斯联邦农业部长叶莲娜·鲍里索芙娜·斯科雷尼克向媒体介绍，2010年全年俄罗斯肉制品的产量预计增长6.5%，增至1060万吨。她说：“2010年全年俄罗斯肉制品的产量将达到1060万吨，与2009年相比增长6.5%，与俄罗斯农业发展国家规划的目标指数相比高出5%。2010年1~10月，俄罗斯牲畜及禽类生产的活重增长了6.7%，达到780万吨。”",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            18
+        ],
+        "pred_position": 1115,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "俄罗斯联邦农业部长叶莲娜鲍里索芙娜斯科雷尼克向媒体介绍2010年全年俄罗斯肉制品的产量预计增长65增至1060万吨她说2010年全年俄罗斯肉制品的产量将达到1060万吨与2009年相比增长65与俄罗斯农业发展国家规划的目标指数相比高出52010年110月俄罗斯牲畜及禽类生产的活重增长了67达到780万吨",
+        "norm_pred": "俄罗斯联邦农业部长叶莲娜鲍里索芙娜斯科雷尼克向媒体介绍2010年全年俄罗斯肉制品的产量预计增长65增至1060万吨她说2010年全年俄罗斯肉制品的产量将达到1060万吨与2009年相比增长65与俄罗斯农业发展国家规划的目标指数相比高出52010年110月俄罗斯牲畜及禽类生产的活重增长了67达到780万吨",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 152,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            18
+        ],
+        "gt": "2009年以来，俄罗斯全力抗击在南部十多个州和自治共和国肆虐的旱灾，保障粮食正常生产。斯科雷尼克说：“尽管旱灾对牛肉制品及乳制品的生产造成了严重的影响，但是这些指标还是实现了。一些地区井未顺利摆脱饲料不足的状况。在这种情况下，有关限制粮食出口的决议起到了积极作用，也成为对畜牧业进行扶持的方针之一。”",
+        "pred_idx": [
+            15
+        ],
+        "pred": "2009年以来，俄罗斯全力抗击在南部十多个州和自治共和国肆虐的旱灾，保障粮食正常生产。斯科雷尼克说：“尽管旱灾对牛肉制品及乳制品的生产造成了严重的影响，但是这些指标还是实现了。一些地区并未顺利摆脱饲料不足的状况。在这种情况下，有关限制粮食出口的决议起到了积极作用，也成为对畜牧业进行扶持的方针之一。”",
+        "edit": 0.007246376811594203,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            20
+        ],
+        "pred_position": 1289,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "2009年以来俄罗斯全力抗击在南部十多个州和自治共和国肆虐的旱灾保障粮食正常生产斯科雷尼克说尽管旱灾对牛肉制品及乳制品的生产造成了严重的影响但是这些指标还是实现了一些地区井未顺利摆脱饲料不足的状况在这种情况下有关限制粮食出口的决议起到了积极作用也成为对畜牧业进行扶持的方针之一",
+        "norm_pred": "2009年以来俄罗斯全力抗击在南部十多个州和自治共和国肆虐的旱灾保障粮食正常生产斯科雷尼克说尽管旱灾对牛肉制品及乳制品的生产造成了严重的影响但是这些指标还是实现了一些地区并未顺利摆脱饲料不足的状况在这种情况下有关限制粮食出口的决议起到了积极作用也成为对畜牧业进行扶持的方针之一",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 138,
+        "metric": {
+            "Edit_dist": 0.007246376811594203
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            19
+        ],
+        "gt": "2010年为保证牛的总头数，俄罗斯联邦政府额外划拨40亿卢布对具有经济意义的肉制品和乳制品畜牧业地区规划提供资金支持。抵押物不足成为农户特别是种养大户融资的突出问题。为有效缓解这一问题，作为唯一一家专门支农的俄罗斯农业银行开设了“养殖业活物浮动抵押贷款”，通过以养殖大户饲养的幼畜，成长畜，良种等活体为抵押物而发放贷款。",
+        "pred_idx": [
+            16
+        ],
+        "pred": "2010年为保证牛的总头数，俄罗斯联邦政府额外划拨40亿卢布对具有经济意义的肉制品和乳制品畜牧业地区规划提供资金支持。抵押物不足成为农户特别是种养大户融资的突出问题。为有效缓解这一问题，作为唯一一家专门支农的俄罗斯农业银行开设了“养殖业活物浮动抵押贷款”，通过以养殖大户饲养的幼畜、成长畜、良种等活体为抵押物而发放贷款。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            21
+        ],
+        "pred_position": 1439,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "2010年为保证牛的总头数俄罗斯联邦政府额外划拨40亿卢布对具有经济意义的肉制品和乳制品畜牧业地区规划提供资金支持抵押物不足成为农户特别是种养大户融资的突出问题为有效缓解这一问题作为唯一一家专门支农的俄罗斯农业银行开设了养殖业活物浮动抵押贷款通过以养殖大户饲养的幼畜成长畜良种等活体为抵押物而发放贷款",
+        "norm_pred": "2010年为保证牛的总头数俄罗斯联邦政府额外划拨40亿卢布对具有经济意义的肉制品和乳制品畜牧业地区规划提供资金支持抵押物不足成为农户特别是种养大户融资的突出问题为有效缓解这一问题作为唯一一家专门支农的俄罗斯农业银行开设了养殖业活物浮动抵押贷款通过以养殖大户饲养的幼畜成长畜良种等活体为抵押物而发放贷款",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 150,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            20
+        ],
+        "gt": "位于乌拉尔山区的斯维尔德洛夫斯克州，2010年投入州预算资金16.48亿卢布。投入联邦预算资金8.46亿卢布，主要用于：每公斤原料牛奶补贴3卢布。为农业生产者贷款利率贴息，补贴扶持育种畜牧业，培育良种，获得现代化植保剂。同时，该州拨款9600万卢布建设10700平方米住宅以改善81名年轻农业专业技术人员家庭居住条件，为118名年轻技术人员提供住宅。",
+        "pred_idx": [
+            17
+        ],
+        "pred": "位于乌拉尔山区的斯维尔德洛夫斯克州，2010年投入州预算资金16.48亿卢布，投入联邦预算资金8.46亿卢布，主要用于：每公斤原料牛奶补贴3卢布，为农业生产者贷款利率贴息，补贴扶持育种畜牧业、培育良种，获得现代化植保剂。同时，该州拨款9600万卢布建设10700平方米住宅以改善81名年轻农业专业技术人员家庭居住条件，为118名年轻技术人员提供住宅。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            23
+        ],
+        "pred_position": 1599,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "位于乌拉尔山区的斯维尔德洛夫斯克州2010年投入州预算资金1648亿卢布投入联邦预算资金846亿卢布主要用于每公斤原料牛奶补贴3卢布为农业生产者贷款利率贴息补贴扶持育种畜牧业培育良种获得现代化植保剂同时该州拨款9600万卢布建设10700平方米住宅以改善81名年轻农业专业技术人员家庭居住条件为118名年轻技术人员提供住宅",
+        "norm_pred": "位于乌拉尔山区的斯维尔德洛夫斯克州2010年投入州预算资金1648亿卢布投入联邦预算资金846亿卢布主要用于每公斤原料牛奶补贴3卢布为农业生产者贷款利率贴息补贴扶持育种畜牧业培育良种获得现代化植保剂同时该州拨款9600万卢布建设10700平方米住宅以改善81名年轻农业专业技术人员家庭居住条件为118名年轻技术人员提供住宅",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 161,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            21
+        ],
+        "gt": "斯科雷尼克同时指出：“目前我们的主要任务是搞好牲畜越冬。当前畜牧业的粗粮饲料保障程度达到了 98%，多汁饲料的保障程度为 75%根据估算，每头牲畜将获得20.7公担的饲料。这与 2009年每头21.7公担的指标相比略有减少，但在畜牧头数损失较小的情况下安排越冬足够了。”",
+        "pred_idx": [
+            18
+        ],
+        "pred": "斯科雷尼克同时指出：“目前我们的主要任务是搞好牲畜越冬。当前畜牧业的粗粮饲料保障程度达到了98%，多汁饲料的保障程度为75%。根据估算，每头牲畜将获得20.7公担的饲料。这与2009年每头21.7公担的指标相比略有减少，但在牲畜头数损失较小的情况下安排越冬足够了。”",
+        "edit": 0.01680672268907563,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            24
+        ],
+        "pred_position": 1774,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "斯科雷尼克同时指出目前我们的主要任务是搞好牲畜越冬当前畜牧业的粗粮饲料保障程度达到了98多汁饲料的保障程度为75根据估算每头牲畜将获得207公担的饲料这与2009年每头217公担的指标相比略有减少但在畜牧头数损失较小的情况下安排越冬足够了",
+        "norm_pred": "斯科雷尼克同时指出目前我们的主要任务是搞好牲畜越冬当前畜牧业的粗粮饲料保障程度达到了98多汁饲料的保障程度为75根据估算每头牲畜将获得207公担的饲料这与2009年每头217公担的指标相比略有减少但在牲畜头数损失较小的情况下安排越冬足够了",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 119,
+        "metric": {
+            "Edit_dist": 0.01680672268907563
+        },
+        "Edit_num": 2
+    },
+    {
+        "gt_idx": [
+            22
+        ],
+        "gt": "俄罗斯畜牧业未来规划现已明确，2011年政府对肉制品和乳制品畜牧业地区的拨款还将继续，预计将划拨30亿卢布。将拨款45亿卢布扶持育种业，俄罗斯联邦农业部即将完成2020年以前俄罗斯肉制品畜牧业发展战略的编制工作。该规划的执行将保证2020年前俄罗斯牲畜和禽类肉制品生产的活重达到1560万吨，其中罗斯禽肉年产量将提高 78%至620万吨：猪肉年产量将增加 84%至535万吨：牛肉年产量将增加 14%至 350万吨。同时，出口的潜力达到 60万吨左右（折合15亿美元）。",
+        "pred_idx": [
+            19
+        ],
+        "pred": "俄罗斯畜牧业未来规划现已明确，2011年政府对肉制品和乳制品畜牧业地区的拨款还将继续，预计将划拨30亿卢布。将拨款45亿卢布扶持育种业。俄罗斯联邦农业部即将完成2020年以前俄罗斯肉制品畜牧业发展战略的编制工作。该规划的执行将保证2020年前俄罗斯牲畜和禽类肉制品生产的活重达到1560万吨，其中俄罗斯禽肉年产量将提高78%至620万吨；猪肉年产量将增加84%至535万吨；牛肉年产量将增加14%至350万吨。同时，出口的潜力达到60万吨左右（折合15亿美元）。",
+        "edit": 0.004651162790697674,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            26
+        ],
+        "pred_position": 1907,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "俄罗斯畜牧业未来规划现已明确2011年政府对肉制品和乳制品畜牧业地区的拨款还将继续预计将划拨30亿卢布将拨款45亿卢布扶持育种业俄罗斯联邦农业部即将完成2020年以前俄罗斯肉制品畜牧业发展战略的编制工作该规划的执行将保证2020年前俄罗斯牲畜和禽类肉制品生产的活重达到1560万吨其中罗斯禽肉年产量将提高78至620万吨猪肉年产量将增加84至535万吨牛肉年产量将增加14至350万吨同时出口的潜力达到60万吨左右折合15亿美元",
+        "norm_pred": "俄罗斯畜牧业未来规划现已明确2011年政府对肉制品和乳制品畜牧业地区的拨款还将继续预计将划拨30亿卢布将拨款45亿卢布扶持育种业俄罗斯联邦农业部即将完成2020年以前俄罗斯肉制品畜牧业发展战略的编制工作该规划的执行将保证2020年前俄罗斯牲畜和禽类肉制品生产的活重达到1560万吨其中俄罗斯禽肉年产量将提高78至620万吨猪肉年产量将增加84至535万吨牛肉年产量将增加14至350万吨同时出口的潜力达到60万吨左右折合15亿美元",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 215,
+        "metric": {
+            "Edit_dist": 0.004651162790697674
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            23
+        ],
+        "gt": "刘鸿燕 译自罗斯《嘹望》报",
+        "pred_idx": [
+            20
+        ],
+        "pred": "刘鸿燕 译自俄罗斯《瞭望》报",
+        "edit": 0.18181818181818182,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            27
+        ],
+        "pred_position": 2138,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "刘鸿燕译自罗斯嘹望报",
+        "norm_pred": "刘鸿燕译自俄罗斯瞭望报",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 11,
+        "metric": {
+            "Edit_dist": 0.18181818181818182
+        },
+        "Edit_num": 2
+    },
+    {
+        "gt_idx": [
+            26
+        ],
+        "gt": "交流与合作",
+        "pred_idx": [
+            23
+        ],
+        "pred": "## 交流与合作",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            31
+        ],
+        "pred_position": 2316,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "交流与合作",
+        "norm_pred": "交流与合作",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 5,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            27
+        ],
+        "gt": "全球化格局突破要素配置瓶颈",
+        "pred_idx": [
+            24
+        ],
+        "pred": "# 全球化格局突破要素配置瓶颈",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            32
+        ],
+        "pred_position": 2324,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "全球化格局突破要素配置瓶颈",
+        "norm_pred": "全球化格局突破要素配置瓶颈",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 13,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            28
+        ],
+        "gt": "50万浙商海外务农",
+        "pred_idx": [
+            25
+        ],
+        "pred": "# 50万浙商海外务农",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            33
+        ],
+        "pred_position": 2339,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "50万浙商海外务农",
+        "norm_pred": "50万浙商海外务农",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 9,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            29
+        ],
+        "gt": "根据江省商务厅，农业厅等部门的统计数据，截至目前，已有50万浙商在全球40多个国家和地区从事农，林，牧、渔等产业，承包土地面积 300余万亩；加上国内跨省承包的 5000万亩土地，面积已超过本省耕地，相当于再造了一个浙江农业。",
+        "pred_idx": [
+            26
+        ],
+        "pred": "根据浙江省商务厅、农业厅等部门的统计数据，截至目前，已有50万浙商在全球40多个国家和地区从事农、林、牧、渔等产业，承包土地面积300余万亩；加上国内跨省承包的5000万亩土地，面积已超过本省耕地，相当于再造了一个浙江农业。",
+        "edit": 0.009900990099009901,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            34
+        ],
+        "pred_position": 2350,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "根据江省商务厅农业厅等部门的统计数据截至目前已有50万浙商在全球40多个国家和地区从事农林牧渔等产业承包土地面积300余万亩加上国内跨省承包的5000万亩土地面积已超过本省耕地相当于再造了一个浙江农业",
+        "norm_pred": "根据浙江省商务厅农业厅等部门的统计数据截至目前已有50万浙商在全球40多个国家和地区从事农林牧渔等产业承包土地面积300余万亩加上国内跨省承包的5000万亩土地面积已超过本省耕地相当于再造了一个浙江农业",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 101,
+        "metric": {
+            "Edit_dist": 0.009900990099009901
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            30
+        ],
+        "gt": "国际上一些资源大国，如巴西领土面积8.5亿公顷.其中可耕农地 1.5亿公顷，是中国的3倍。在种植成本、物流成本，生产成本均低于国内的前提下，浙商通过“资本输出”用“全球化”来突破生产资料配置的时空格局。",
+        "pred_idx": [
+            28
+        ],
+        "pred": "领土面积8.5亿公顷，其中可耕农地1.5亿公顷，是中国的3倍。在种植成本、物流成本、生产成本均低于国内的前提下，浙商通过“资本输出”，用“全球化”来突破生产资料配置的时空格局。",
+        "edit": 0.13953488372093023,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            35
+        ],
+        "pred_position": 2475,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "国际上一些资源大国如巴西领土面积85亿公顷其中可耕农地15亿公顷是中国的3倍在种植成本物流成本生产成本均低于国内的前提下浙商通过资本输出用全球化来突破生产资料配置的时空格局",
+        "norm_pred": "领土面积85亿公顷其中可耕农地15亿公顷是中国的3倍在种植成本物流成本生产成本均低于国内的前提下浙商通过资本输出用全球化来突破生产资料配置的时空格局",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 86,
+        "metric": {
+            "Edit_dist": 0.13953488372093023
+        },
+        "Edit_num": 12
+    },
+    {
+        "gt_idx": [
+            31
+        ],
+        "gt": "据了解，浙江省整体上已进入工业化中后期阶段，该省在2008年的人均GDP就已达到6000美元左右，目前已经进入大规模资本流出时期。分析人士认为，引导资本流到海外大搞农业，这样的路子非常正确，这样一可以缓解国内的土地等资源压力，二可以充分利用国内的资本优势，三有助于解决国内的粮食供应问题。刘斌",
+        "pred_idx": [
+            29
+        ],
+        "pred": "据了解，浙江省整体上已进入工业化中后期阶段，该省在2008年的人均GDP就已达到6000美元左右，目前已经进入大规模资本流出时期。分析人士认为，引导资本流到海外大搞农业，这样的路子非常正确，这样一可以缓解国内的土地等资源压力，二可以充分利用国内的资本优势，三有助于解决国内的粮食供应问题。刘斌",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            37
+        ],
+        "pred_position": 2563,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "据了解浙江省整体上已进入工业化中后期阶段该省在2008年的人均GDP就已达到6000美元左右目前已经进入大规模资本流出时期分析人士认为引导资本流到海外大搞农业这样的路子非常正确这样一可以缓解国内的土地等资源压力二可以充分利用国内的资本优势三有助于解决国内的粮食供应问题刘斌",
+        "norm_pred": "据了解浙江省整体上已进入工业化中后期阶段该省在2008年的人均GDP就已达到6000美元左右目前已经进入大规模资本流出时期分析人士认为引导资本流到海外大搞农业这样的路子非常正确这样一可以缓解国内的土地等资源压力二可以充分利用国内的资本优势三有助于解决国内的粮食供应问题刘斌",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 136,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            32
+        ],
+        "gt": "美国用农业废弃物制取燃料氢",
+        "pred_idx": [
+            30
+        ],
+        "pred": "# 美国用农业废弃物制取燃料氢",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            39
+        ],
+        "pred_position": 2709,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "美国用农业废弃物制取燃料氢",
+        "norm_pred": "美国用农业废弃物制取燃料氢",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 13,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            33
+        ],
+        "gt": "氢作为一种清洁能源已被广泛重视，并普遍作为燃料电池的动力源，然而制取氢的传统方法成本高，技术复杂。美国研究人员日前开发出一种利用木屑或农业废弃物的纤维素制取氢的技术，有望解决氢制取费用高的难题。",
+        "pred_idx": [
+            31
+        ],
+        "pred": "氢作为一种清洁能源已被广泛重视，并普遍作为燃料电池的动力源，然而制取氢的传统方法成本高，技术复杂。美国研究人员日前开发出一种利用木屑或农业废弃物的纤维素制取氢的技术，有望解决氢制取费用高的难题。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            40
+        ],
+        "pred_position": 2724,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "氢作为一种清洁能源已被广泛重视并普遍作为燃料电池的动力源然而制取氢的传统方法成本高技术复杂美国研究人员日前开发出一种利用木屑或农业废弃物的纤维素制取氢的技术有望解决氢制取费用高的难题",
+        "norm_pred": "氢作为一种清洁能源已被广泛重视并普遍作为燃料电池的动力源然而制取氢的传统方法成本高技术复杂美国研究人员日前开发出一种利用木屑或农业废弃物的纤维素制取氢的技术有望解决氢制取费用高的难题",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 91,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            34
+        ],
+        "gt": "来自美国弗吉尼亚理工大学橡树岭国家实验室等机构的研究人员发表报告说，他们把14种酶、1种辅酶，纤维素原料和加热到32摄氏度左右的水混合，制造出纯度足以驱动燃料电池的氢气",
+        "pred_idx": [
+            32
+        ],
+        "pred": "来自美国弗吉尼亚理工大学、橡树岭国家实验室等机构的研究人员发表报告说，他们把14种酶、1种辅酶、纤维素原料和加热到32摄氏度左右的水混合，制造出纯度足以驱动燃料电池的氢气。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            41
+        ],
+        "pred_position": 2821,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "来自美国弗吉尼亚理工大学橡树岭国家实验室等机构的研究人员发表报告说他们把14种酶1种辅酶纤维素原料和加热到32摄氏度左右的水混合制造出纯度足以驱动燃料电池的氢气",
+        "norm_pred": "来自美国弗吉尼亚理工大学橡树岭国家实验室等机构的研究人员发表报告说他们把14种酶1种辅酶纤维素原料和加热到32摄氏度左右的水混合制造出纯度足以驱动燃料电池的氢气",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 80,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            35
+        ],
+        "gt": "研究人员说，他们的“一锅烩”过程有不少进步，比如采用与众不同的酶混合物，还提高了氢气的生成速度。此外，除了把纤维素中分解出的糖转化为化学能量外，这一过程还可产出高质量的氢。",
+        "pred_idx": [
+            33
+        ],
+        "pred": "研究人员说，他们的“一锅烩”过程有不少进步，比如采用与众不同的酶混合物，还提高了氢气的生成速度。此外，除了把纤维素中分解出的糖转化为化学能量外，这一过程还可产出高质量的氢。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            43
+        ],
+        "pred_position": 2907,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "研究人员说他们的一锅烩过程有不少进步比如采用与众不同的酶混合物还提高了氢气的生成速度此外除了把纤维素中分解出的糖转化为化学能量外这一过程还可产出高质量的氢",
+        "norm_pred": "研究人员说他们的一锅烩过程有不少进步比如采用与众不同的酶混合物还提高了氢气的生成速度此外除了把纤维素中分解出的糖转化为化学能量外这一过程还可产出高质量的氢",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 77,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            36
+        ],
+        "gt": "研究人员说，他们主要使用从木屑中分解的纤维素原料制取氢，不过也可以使用稻草，废弃的庄稼秆等，木屑或农业废弃物资源非常丰富，利用它们制取氢，不仅可降低制造成本，而目将大大扩大生产氢的原料资源。",
+        "pred_idx": [
+            34
+        ],
+        "pred": "研究人员说，他们主要使用从木屑中分解的纤维素原料制取氢，不过也可以使用稻草、废弃的庄稼秆等。木屑或农业废弃物资源非常丰富，利用它们制取氢，不仅可降低制造成本，而且将大大扩大生产氢的原料资源。",
+        "edit": 0.011494252873563218,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            45
+        ],
+        "pred_position": 2993,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "研究人员说他们主要使用从木屑中分解的纤维素原料制取氢不过也可以使用稻草废弃的庄稼秆等木屑或农业废弃物资源非常丰富利用它们制取氢不仅可降低制造成本而目将大大扩大生产氢的原料资源",
+        "norm_pred": "研究人员说他们主要使用从木屑中分解的纤维素原料制取氢不过也可以使用稻草废弃的庄稼秆等木屑或农业废弃物资源非常丰富利用它们制取氢不仅可降低制造成本而且将大大扩大生产氢的原料资源",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 87,
+        "metric": {
+            "Edit_dist": 0.011494252873563218
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            37
+        ],
+        "gt": "新华社发",
+        "pred_idx": [
+            35
+        ],
+        "pred": "新华社发",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            46
+        ],
+        "pred_position": 3088,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "新华社发",
+        "norm_pred": "新华社发",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 4,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            38
+        ],
+        "gt": "（上接第一版）管理员摘下几个，热情地让大家品尝。记者剥开青中泛红的橘皮，掰下品莹剔透的橘瓣送入口中，酸酸甜甜，已经“味道好极了”。果园负责人透露，2010年上半年，这片园子的果子在欧洲市场卖到了16元一斤。",
+        "pred_idx": [
+            36
+        ],
+        "pred": "（上接第一版）管理员摘下几个，热情地让大家品尝。记者剥开青中泛红的橘皮，掰下晶莹剔透的橘瓣送入口中，酸酸甜甜，已经“味道好极了”。果园负责人透露，2010年上半年，这片园子的果子在欧洲市场卖到了16元一斤。",
+        "edit": 0.011111111111111112,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            47
+        ],
+        "pred_position": 3092,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "上接第一版管理员摘下几个热情地让大家品尝记者剥开青中泛红的橘皮掰下品莹剔透的橘瓣送入口中酸酸甜甜已经味道好极了果园负责人透露2010年上半年这片园子的果子在欧洲市场卖到了16元一斤",
+        "norm_pred": "上接第一版管理员摘下几个热情地让大家品尝记者剥开青中泛红的橘皮掰下晶莹剔透的橘瓣送入口中酸酸甜甜已经味道好极了果园负责人透露2010年上半年这片园子的果子在欧洲市场卖到了16元一斤",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 90,
+        "metric": {
+            "Edit_dist": 0.011111111111111112
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            39
+        ],
+        "gt": "相比传统的农业种植方式，现代农业园区的科技无处不在。",
+        "pred_idx": [
+            37
+        ],
+        "pred": "相比传统的农业种植方式，现代农业园区的科技无处不在。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            48
+        ],
+        "pred_position": 3195,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "相比传统的农业种植方式现代农业园区的科技无处不在",
+        "norm_pred": "相比传统的农业种植方式现代农业园区的科技无处不在",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 24,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            40
+        ],
+        "gt": "蔬菜产业上，除了地膜、小拱膜等传统技术外，钢架大棚、喷滴罐、无土裁培、集中温室育苗等现代化的高科技技术被广泛应用。柑橘产业方面，结合长寿地域特点，现代农业种院区统一向晚熟柑橘品种迈进，默科特等国际上领先的一流品种成为种植的主流。打窝定植，测土配方施肥，营养液管道传输、物理加生物防治等，新兴技术的大量应用无疑让长寿柑橘成为了一张独特的名片。",
+        "pred_idx": [
+            38
+        ],
+        "pred": "蔬菜产业上，除了地膜、小拱膜等传统技术外，钢架大棚、喷滴灌、无土栽培、集中温室育苗等现代化的高科技技术被广泛应用。柑橘产业方面，结合长寿地域特点，现代农业种植园区统一向晚熟柑橘品种迈进，默科特等国际上领先的一流品种成为种植的主流。打窝定植、测土配方施肥、营养液管道传输、物理加生物防治等，新兴技术的大量应用无疑让长寿柑橘成为了一张独特的名片。",
+        "edit": 0.025806451612903226,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            49
+        ],
+        "pred_position": 3221,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "蔬菜产业上除了地膜小拱膜等传统技术外钢架大棚喷滴罐无土裁培集中温室育苗等现代化的高科技技术被广泛应用柑橘产业方面结合长寿地域特点现代农业种院区统一向晚熟柑橘品种迈进默科特等国际上领先的一流品种成为种植的主流打窝定植测土配方施肥营养液管道传输物理加生物防治等新兴技术的大量应用无疑让长寿柑橘成为了一张独特的名片",
+        "norm_pred": "蔬菜产业上除了地膜小拱膜等传统技术外钢架大棚喷滴灌无土栽培集中温室育苗等现代化的高科技技术被广泛应用柑橘产业方面结合长寿地域特点现代农业种植园区统一向晚熟柑橘品种迈进默科特等国际上领先的一流品种成为种植的主流打窝定植测土配方施肥营养液管道传输物理加生物防治等新兴技术的大量应用无疑让长寿柑橘成为了一张独特的名片",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 155,
+        "metric": {
+            "Edit_dist": 0.025806451612903226
+        },
+        "Edit_num": 4
+    },
+    {
+        "gt_idx": [
+            41
+        ],
+        "gt": "除了对科技成分的选择，规模档次也是企业入园和园区建设的重要门槛之一。",
+        "pred_idx": [
+            39
+        ],
+        "pred": "除了对科技成分的选择，规模档次也是企业入园和园区建设的重要门槛之一。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            50
+        ],
+        "pred_position": 3392,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "除了对科技成分的选择规模档次也是企业入园和园区建设的重要门槛之一",
+        "norm_pred": "除了对科技成分的选择规模档次也是企业入园和园区建设的重要门槛之一",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 32,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            42
+        ],
+        "gt": "长寿区农委主任张国轩介绍，长寿现代农业种植园区建设从一开始就坚持”园区式发展工业“的模式发展农业，按照农田标准化、布局合理化，管理规范化、生产科技化，功能多元化标准全面推进园区建设。统计显示，邻封，双龙、龙河三镇规模达1000亩以上的农业龙头企业已超过10家.累计种植面积达到2.5万亩。一个个农业企业的生产基地俨然一座座农业工厂",
+        "pred_idx": [
+            40,
+            41
+        ],
+        "pred": "长寿区农委主任张国轩介绍，长寿现代农业种植园区建设从一开始就坚持“园区式发展工业”的模式发展农业，按照农田标准化、布局合理化、管理规范化、生产科技化、功能多元化标准全面推进园区建设。统计显示，邻封、双龙、龙河三镇规模达1000亩以上的农业龙头企业已超过10家，累计种植面积达到2.5万亩。一个个农业企业的生产基地俨然一座座农业工厂。",
+        "edit": 0.006622516556291391,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            51
+        ],
+        "pred_position": 3426,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "长寿区农委主任张国轩介绍长寿现代农业种植园区建设从一开始就坚持园区式发展工业的模式发展农业按照农田标准化布局合理化管理规范化生产科技化功能多元化标准全面推进园区建设统计显示邻封双龙龙河三镇规模达1000亩以上的农业龙头企业已超过10家累计种植面积达到25万亩一个个农业企业的生产基地俨然一座座农业工厂",
+        "norm_pred": "长寿区农委主任张国轩介绍长寿现代农业种植园区建设从一开始就坚持园区式发展工业的模式发展农业按照农田标准化布局合理化管理规范化生产科技化功能多元化标准全面推进园区建设统计显示邻封双龙龙河三镇规模达1000亩以上的农业龙头企业已超过10家累计种植面积达到25万亩一个个农业企业的生产基地俨然一座座农业工厂",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 150,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            43
+        ],
+        "gt": "张国轩告诉记者，高标准，高门槛增加了长寿农业园区的吸引力，目前，数十家全国各地的农业龙头企业已多次联系，明确表达了入园愿望",
+        "pred_idx": [
+            42
+        ],
+        "pred": "张国轩告诉记者，高标准、高门槛增加了长寿农业园区的吸引力，目前，数十家全国各地的农业龙头企业已多次联系，明确表达了入园愿望。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            53
+        ],
+        "pred_position": 3592,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "张国轩告诉记者高标准高门槛增加了长寿农业园区的吸引力目前数十家全国各地的农业龙头企业已多次联系明确表达了入园愿望",
+        "norm_pred": "张国轩告诉记者高标准高门槛增加了长寿农业园区的吸引力目前数十家全国各地的农业龙头企业已多次联系明确表达了入园愿望",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 56,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            44
+        ],
+        "gt": "规模发展：抱团闯市打造产业集群",
+        "pred_idx": [
+            43
+        ],
+        "pred": "## 规模发展: 抱团闯市打造产业集群",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            54
+        ],
+        "pred_position": 3654,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "规模发展抱团闯市打造产业集群",
+        "norm_pred": "规模发展抱团闯市打造产业集群",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 14,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            45
+        ],
+        "gt": "在前不久举行的第二届中欧农业研讨会暨百家中外企业投资农业重庆行活动中，长寿区农委副主任苏治泉向与会代表推介该区35万亩，年产30万吨的晚熟柑橘项目。",
+        "pred_idx": [
+            44
+        ],
+        "pred": "在前不久举行的第二届中欧农业研讨会暨百家中外企业投资农业重庆行活动中，长寿区农委副主任苏治泉向与会代表推介该区35万亩、年产30万吨的晚熟柑橘项目。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            55
+        ],
+        "pred_position": 3673,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "在前不久举行的第二届中欧农业研讨会暨百家中外企业投资农业重庆行活动中长寿区农委副主任苏治泉向与会代表推介该区35万亩年产30万吨的晚熟柑橘项目",
+        "norm_pred": "在前不久举行的第二届中欧农业研讨会暨百家中外企业投资农业重庆行活动中长寿区农委副主任苏治泉向与会代表推介该区35万亩年产30万吨的晚熟柑橘项目",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 71,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            46
+        ],
+        "gt": "苏治泉发言结束刚落座，荷兰瓦格宁根大学及研究中心驻中国首席代表胡定寰教授便走到他跟前： “我可以牵线，帮助你们把晚熟柑橘销往北京的各大超市。“他告诉苏治泉，长寿的晚熟柑橘是一个好产品，而且如此规模庞大的集群化产业完全能够掌握市场的主动权，他十分看好长寿晚熟柑橘的市场前景。",
+        "pred_idx": [
+            45
+        ],
+        "pred": "苏治泉发言结束刚落座，荷兰瓦格宁根大学及研究中心驻中国首席代表胡定寰教授便走到他跟前：“我可以牵线，帮助你们把晚熟柑橘销往北京的各大超市。”他告诉苏治泉，长寿的晚熟柑橘是一个好产品，而且如此规模庞大的集群化产业完全能够掌握市场的主动权，他十分看好长寿晚熟柑橘的市场前景。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            56
+        ],
+        "pred_position": 3747,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "苏治泉发言结束刚落座荷兰瓦格宁根大学及研究中心驻中国首席代表胡定寰教授便走到他跟前我可以牵线帮助你们把晚熟柑橘销往北京的各大超市他告诉苏治泉长寿的晚熟柑橘是一个好产品而且如此规模庞大的集群化产业完全能够掌握市场的主动权他十分看好长寿晚熟柑橘的市场前景",
+        "norm_pred": "苏治泉发言结束刚落座荷兰瓦格宁根大学及研究中心驻中国首席代表胡定寰教授便走到他跟前我可以牵线帮助你们把晚熟柑橘销往北京的各大超市他告诉苏治泉长寿的晚熟柑橘是一个好产品而且如此规模庞大的集群化产业完全能够掌握市场的主动权他十分看好长寿晚熟柑橘的市场前景",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 125,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            47
+        ],
+        "gt": "“只有抱成团，才能让产品更具市场优势。“苏治泉说，长寿的柑橘产业现在主要进军晚熟品种，这是因为晚熟柑橘目前在国内还属于柑橘的“空档期”，而规模过小，则在市场上很难形成竞争力。",
+        "pred_idx": [
+            46
+        ],
+        "pred": "“只有抱成团，才能让产品更具市场优势。”苏治泉说，长寿的柑橘产业现在主要进军晚熟品种，这是因为晚熟柑橘目前在国内还属于柑橘的“空档期”，而规模过小，则在市场上很难形成竞争力。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            57
+        ],
+        "pred_position": 3882,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "只有抱成团才能让产品更具市场优势苏治泉说长寿的柑橘产业现在主要进军晚熟品种这是因为晚熟柑橘目前在国内还属于柑橘的空档期而规模过小则在市场上很难形成竞争力",
+        "norm_pred": "只有抱成团才能让产品更具市场优势苏治泉说长寿的柑橘产业现在主要进军晚熟品种这是因为晚熟柑橘目前在国内还属于柑橘的空档期而规模过小则在市场上很难形成竞争力",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 76,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            48
+        ],
+        "gt": "在100平方公里的现代农业种植园区，不仅柑橘产业呈现了井喷式的发展，蔬菜，花卉苗木等产业同样快速兴起。",
+        "pred_idx": [
+            47
+        ],
+        "pred": "在 100 平方公里的现代农业种植园区，不仅柑橘产业呈现了井喷式的发展，蔬菜、花卉苗木等产业同样快速兴起。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            59
+        ],
+        "pred_position": 3969,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "在100平方公里的现代农业种植园区不仅柑橘产业呈现了井喷式的发展蔬菜花卉苗木等产业同样快速兴起",
+        "norm_pred": "在100平方公里的现代农业种植园区不仅柑橘产业呈现了井喷式的发展蔬菜花卉苗木等产业同样快速兴起",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 47,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            49
+        ],
+        "gt": "在全国最大的花卉苗本企业 ——森禾种业抢先与长寿签订人驻持议后不到一个月，全国第三大的广东东莞岭南园林公司董事长尹洪卫一行，先后多次来到长寿实地考察。看到农业园区环道建设快速推进，干道、水系配套完善，迅速与长寿区签订投资协议，投资5000万元建设2000亩的现代花卉苗本生产基地。",
+        "pred_idx": [
+            49
+        ],
+        "pred": "——森禾种业抢先与长寿签订入驻协议后不到一个月，全国第三大的广东东莞岭南园林公司董事长尹洪卫一行，先后多次来到长寿实地考察。看到农业园区环道建设快速推进，干道、水系配套完善，迅速与长寿区签订投资协议，投资5000万元建设2000亩的现代花卉苗木生产基地。",
+        "edit": 0.11627906976744186,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            60
+        ],
+        "pred_position": 4034,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "在全国最大的花卉苗本企业森禾种业抢先与长寿签订人驻持议后不到一个月全国第三大的广东东莞岭南园林公司董事长尹洪卫一行先后多次来到长寿实地考察看到农业园区环道建设快速推进干道水系配套完善迅速与长寿区签订投资协议投资5000万元建设2000亩的现代花卉苗本生产基地",
+        "norm_pred": "森禾种业抢先与长寿签订入驻协议后不到一个月全国第三大的广东东莞岭南园林公司董事长尹洪卫一行先后多次来到长寿实地考察看到农业园区环道建设快速推进干道水系配套完善迅速与长寿区签订投资协议投资5000万元建设2000亩的现代花卉苗木生产基地",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 129,
+        "metric": {
+            "Edit_dist": 0.11627906976744186
+        },
+        "Edit_num": 15
+    },
+    {
+        "gt_idx": [
+            50
+        ],
+        "gt": "蔬菜产业方面，在双龙镇的龙连，联合，飞石等村，大棚设施随处可见，该镇的负责人告诉记者，目前在该镇的签约企业中，蔬菜种植成为最受欢迎的产业，2010年动工开建的面积就达2000亩，相当于2009年全区蔬菜新发展面积的总和。同时，预计在今年年底之前，双龙的设施蔬菜种植将达5000亩。",
+        "pred_idx": [
+            50
+        ],
+        "pred": "蔬菜产业方面，在双龙镇的龙滩、联合、飞石等村，大棚设施随处可见，该镇的负责人告诉记者，目前在该镇的签约企业中，蔬菜种植成为最受欢迎的产业，2010年动工开建的面积就达2000亩，相当于2009年全区蔬菜新发展面积的总和。同时，预计在今年年底之前，双龙的设施蔬菜种植将达5000亩。",
+        "edit": 0.007874015748031496,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            61
+        ],
+        "pred_position": 4161,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "蔬菜产业方面在双龙镇的龙连联合飞石等村大棚设施随处可见该镇的负责人告诉记者目前在该镇的签约企业中蔬菜种植成为最受欢迎的产业2010年动工开建的面积就达2000亩相当于2009年全区蔬菜新发展面积的总和同时预计在今年年底之前双龙的设施蔬菜种植将达5000亩",
+        "norm_pred": "蔬菜产业方面在双龙镇的龙滩联合飞石等村大棚设施随处可见该镇的负责人告诉记者目前在该镇的签约企业中蔬菜种植成为最受欢迎的产业2010年动工开建的面积就达2000亩相当于2009年全区蔬菜新发展面积的总和同时预计在今年年底之前双龙的设施蔬菜种植将达5000亩",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 127,
+        "metric": {
+            "Edit_dist": 0.007874015748031496
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            51
+        ],
+        "gt": "在长寿将目光从本地扩展到重庆、全国乃至国际市场的同时，规模化企业的发展也为长寿农产品的深加工提供了前所未有的契机，国内多家著名的农产品精细加工，深加工、冷链物流企业也将投资的目光瞄准了现代农业种植园区。",
+        "pred_idx": [
+            51
+        ],
+        "pred": "在长寿将目光从本地扩展到重庆、全国乃至国际市场的同时，规模化企业的发展也为长寿农产品的深加工提供了前所未有的契机，国内多家著名的农产品精细加工、深加工、冷链物流企业也将投资的目光瞄准了现代农业种植园区。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            62
+        ],
+        "pred_position": 4301,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "在长寿将目光从本地扩展到重庆全国乃至国际市场的同时规模化企业的发展也为长寿农产品的深加工提供了前所未有的契机国内多家著名的农产品精细加工深加工冷链物流企业也将投资的目光瞄准了现代农业种植园区",
+        "norm_pred": "在长寿将目光从本地扩展到重庆全国乃至国际市场的同时规模化企业的发展也为长寿农产品的深加工提供了前所未有的契机国内多家著名的农产品精细加工深加工冷链物流企业也将投资的目光瞄准了现代农业种植园区",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 95,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            52
+        ],
+        "gt": "山东泰华食品有限公司是一家专业从事农产品冷链物流的企业。具有成功的市场运作要式以及销售网络，公司董事长刘孝仁在成功入驻长寿现代农业园区后告诉记者： “园区内的晚熟柑橘和绿色蔬菜，实现了规模化、标准化生产，为我们的发展提供了充足原料保障。”",
+        "pred_idx": [
+            52
+        ],
+        "pred": "山东泰华食品有限公司是一家专业从事农产品冷链物流的企业，具有成功的市场运作模式以及销售网络，公司董事长刘孝仁在成功入驻长寿现代农业园区后告诉记者：“园区内的晚熟柑橘和绿色蔬菜，实现了规模化、标准化生产，为我们的发展提供了充足原料保障。”",
+        "edit": 0.009174311926605505,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            64
+        ],
+        "pred_position": 4402,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "山东泰华食品有限公司是一家专业从事农产品冷链物流的企业具有成功的市场运作要式以及销售网络公司董事长刘孝仁在成功入驻长寿现代农业园区后告诉记者园区内的晚熟柑橘和绿色蔬菜实现了规模化标准化生产为我们的发展提供了充足原料保障",
+        "norm_pred": "山东泰华食品有限公司是一家专业从事农产品冷链物流的企业具有成功的市场运作模式以及销售网络公司董事长刘孝仁在成功入驻长寿现代农业园区后告诉记者园区内的晚熟柑橘和绿色蔬菜实现了规模化标准化生产为我们的发展提供了充足原料保障",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 109,
+        "metric": {
+            "Edit_dist": 0.009174311926605505
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            53
+        ],
+        "gt": "激发创业：名企员工变身职业农民",
+        "pred_idx": [
+            53
+        ],
+        "pred": "## 激发创业：名企员工变身职业农民",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            65
+        ],
+        "pred_position": 4520,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "激发创业名企员工变身职业农民",
+        "norm_pred": "激发创业名企员工变身职业农民",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 14,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            54
+        ],
+        "gt": "韩小东是双龙镇出去的一名大学生，大学毕业后，他成为了重庆一家知名企业的员工，然而，在得到家乡现代农业种植园区开建的消息后，他告别了舒适的城市生活，回乡搞起了设施蔬莱种植。",
+        "pred_idx": [
+            54
+        ],
+        "pred": "韩小东是双龙镇出去的一名大学生，大学毕业后，他成为了重庆一家知名企业的员工，然而，在得到家乡现代农业种植园区开建的消息后，他告别了舒适的城市生活，回乡搞起了设施蔬菜种植。",
+        "edit": 0.01282051282051282,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            66
+        ],
+        "pred_position": 4538,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "韩小东是双龙镇出去的一名大学生大学毕业后他成为了重庆一家知名企业的员工然而在得到家乡现代农业种植园区开建的消息后他告别了舒适的城市生活回乡搞起了设施蔬莱种植",
+        "norm_pred": "韩小东是双龙镇出去的一名大学生大学毕业后他成为了重庆一家知名企业的员工然而在得到家乡现代农业种植园区开建的消息后他告别了舒适的城市生活回乡搞起了设施蔬菜种植",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 78,
+        "metric": {
+            "Edit_dist": 0.01282051282051282
+        },
+        "Edit_num": 1
+    },
+    {
+        "gt_idx": [
+            55
+        ],
+        "gt": "“农业园区的建立是一个前所未有的机遇，它激发了我的创业信心只要做好了，肯定比在外上班要强。”韩小东说起未来充满了信心。",
+        "pred_idx": [
+            55
+        ],
+        "pred": "“农业园区的建立是一个前所未有的机遇，它激发了我的创业信心。只要做好了，肯定比在外上班要强。”韩小东说起未来充满了信心。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            67
+        ],
+        "pred_position": 4623,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "农业园区的建立是一个前所未有的机遇它激发了我的创业信心只要做好了肯定比在外上班要强韩小东说起未来充满了信心",
+        "norm_pred": "农业园区的建立是一个前所未有的机遇它激发了我的创业信心只要做好了肯定比在外上班要强韩小东说起未来充满了信心",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 53,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            56
+        ],
+        "gt": "在数十家企业抢人驻的同时，园区的就业机会也比以前明显增加。从福建来长寿的崇美农业开发公司负责人李恩告诉记者，100亩菜地最少需要工人35名，该公司 300亩蔬菜基地即将建成，届时用工将超过100人",
+        "pred_idx": [
+            56
+        ],
+        "pred": "在数十家企业抢滩入驻的同时，园区的就业机会也比以前明显增加。从福建来长寿的崇美农业开发公司负责人李恩告诉记者，100亩菜地最少需要工人35名，该公司300亩蔬菜基地即将建成，届时用工将超过100人。",
+        "edit": 0.021505376344086023,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            68
+        ],
+        "pred_position": 4683,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "在数十家企业抢人驻的同时园区的就业机会也比以前明显增加从福建来长寿的崇美农业开发公司负责人李恩告诉记者100亩菜地最少需要工人35名该公司300亩蔬菜基地即将建成届时用工将超过100人",
+        "norm_pred": "在数十家企业抢滩入驻的同时园区的就业机会也比以前明显增加从福建来长寿的崇美农业开发公司负责人李恩告诉记者100亩菜地最少需要工人35名该公司300亩蔬菜基地即将建成届时用工将超过100人",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 93,
+        "metric": {
+            "Edit_dist": 0.021505376344086023
+        },
+        "Edit_num": 2
+    },
+    {
+        "gt_idx": [
+            57
+        ],
+        "gt": "据了解，2010年以来，双龙镇将蔬菜产业作为全镇重点产业发展，先后引进种植业主6家，在建蔬菜基地面积达到2000亩，这就意味看从今年年初开始，光是蔬莱产业就可以为当地农民提供超过700个就业岗位。",
+        "pred_idx": [
+            57
+        ],
+        "pred": "据了解，2010年以来，双龙镇将蔬菜产业作为全镇重点产业发展，先后引进种植业主6家，在建蔬菜基地面积达到2000亩，这就意味着从今年年初开始，光是蔬菜产业就可以为当地农民提供超过700个就业岗位。",
+        "edit": 0.02197802197802198,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            69
+        ],
+        "pred_position": 4782,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "据了解2010年以来双龙镇将蔬菜产业作为全镇重点产业发展先后引进种植业主6家在建蔬菜基地面积达到2000亩这就意味看从今年年初开始光是蔬莱产业就可以为当地农民提供超过700个就业岗位",
+        "norm_pred": "据了解2010年以来双龙镇将蔬菜产业作为全镇重点产业发展先后引进种植业主6家在建蔬菜基地面积达到2000亩这就意味着从今年年初开始光是蔬菜产业就可以为当地农民提供超过700个就业岗位",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 91,
+        "metric": {
+            "Edit_dist": 0.02197802197802198
+        },
+        "Edit_num": 2
+    },
+    {
+        "gt_idx": [
+            58
+        ],
+        "gt": "为了解决企业用工难题，同时拓宽村民就业渠道，双龙镇举办了蔬菜种植培训班。培训内容包括种植技术和意识理念两个部分，一方面，要让农民懂得蔬菜种植技术，另一方面，要让他们接受工厂化生产的理念。",
+        "pred_idx": [
+            58
+        ],
+        "pred": "为了解决企业用工难题，同时拓宽村民就业渠道，双龙镇举办了蔬菜种植培训班。培训内容包括种植技术和意识理念两个部分，一方面，要让农民懂得蔬菜种植技术，另一方面，要让他们接受工厂化生产的理念。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            70
+        ],
+        "pred_position": 4880,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "为了解决企业用工难题同时拓宽村民就业渠道双龙镇举办了蔬菜种植培训班培训内容包括种植技术和意识理念两个部分一方面要让农民懂得蔬菜种植技术另一方面要让他们接受工厂化生产的理念",
+        "norm_pred": "为了解决企业用工难题同时拓宽村民就业渠道双龙镇举办了蔬菜种植培训班培训内容包括种植技术和意识理念两个部分一方面要让农民懂得蔬菜种植技术另一方面要让他们接受工厂化生产的理念",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 85,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            59
+        ],
+        "gt": "“以前农民的收入主要依靠外出打工，而现在农民的收入则增加了土地流转的租金以及就业两个渠道。“双龙镇镇长张光勇说，现代农业种植园区包括了种植、加工，物流等多个项目，提高农业附加值的同时，也给不少外出务工人员提供了回乡就业的机会，特别是当地的老人和妇女等半劳力，以前外出不好找工作，现在经过培训，从事农业生产却是行家里手。",
+        "pred_idx": [
+            59
+        ],
+        "pred": "“以前农民的收入主要依靠外出打工，而现在农民的收入则增加了土地流转的租金以及就业两个渠道。”双龙镇镇长张光勇说，现代农业种植园区包括了种植、加工、物流等多个项目，提高农业附加值的同时，也给不少外出务工人员提供了回乡就业的机会，特别是当地的老人和妇女等半劳力，以前外出不好找工作，现在经过培训，从事农业生产却是行家里手。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            71
+        ],
+        "pred_position": 4973,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "以前农民的收入主要依靠外出打工而现在农民的收入则增加了土地流转的租金以及就业两个渠道双龙镇镇长张光勇说现代农业种植园区包括了种植加工物流等多个项目提高农业附加值的同时也给不少外出务工人员提供了回乡就业的机会特别是当地的老人和妇女等半劳力以前外出不好找工作现在经过培训从事农业生产却是行家里手",
+        "norm_pred": "以前农民的收入主要依靠外出打工而现在农民的收入则增加了土地流转的租金以及就业两个渠道双龙镇镇长张光勇说现代农业种植园区包括了种植加工物流等多个项目提高农业附加值的同时也给不少外出务工人员提供了回乡就业的机会特别是当地的老人和妇女等半劳力以前外出不好找工作现在经过培训从事农业生产却是行家里手",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 145,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            60
+        ],
+        "gt": "申雄表示，发展现代农业的根本目的是增加农民收入。增加农民的就业渠道，让传统农民变身职业农民，让”园艺农业工厂“引领农民致富增收路。",
+        "pred_idx": [
+            60
+        ],
+        "pred": "申雄表示，发展现代农业的根本目的是增加农民收入。增加农民的就业渠道，让传统农民变身职业农民，让“园艺农业工厂”引领农民致富增收路。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            72
+        ],
+        "pred_position": 5132,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "申雄表示发展现代农业的根本目的是增加农民收入增加农民的就业渠道让传统农民变身职业农民让园艺农业工厂引领农民致富增收路",
+        "norm_pred": "申雄表示发展现代农业的根本目的是增加农民收入增加农民的就业渠道让传统农民变身职业农民让园艺农业工厂引领农民致富增收路",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 58,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            61
+        ],
+        "gt": "环球短波",
+        "pred_idx": [
+            61
+        ],
+        "pred": "## 环球短波",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            73
+        ],
+        "pred_position": 5201,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "环球短波",
+        "norm_pred": "环球短波",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 4,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            62
+        ],
+        "gt": "肯尼亚政府斥资助畜牧业摆脱干旱危机",
+        "pred_idx": [
+            62
+        ],
+        "pred": "# 肯尼亚政府斥资 助畜牧业摆脱干旱危机",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            74
+        ],
+        "pred_position": 5208,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "肯尼亚政府斥资助畜牧业摆脱干旱危机",
+        "norm_pred": "肯尼亚政府斥资助畜牧业摆脱干旱危机",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 17,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            63
+        ],
+        "gt": "肯尼亚畜牧业发展部日前宣布，肯财政部将于近期拨款15亿肯尼亚先令（约合 1880万美元）帮助国内受严重干旱影响的畜牧业摆脱危机。",
+        "pred_idx": [
+            63
+        ],
+        "pred": "肯尼亚畜牧业发展部日前宣布，肯财政部将于近期拨款15亿肯尼亚先令（约合1880万美元），帮助国内受严重干旱影响的畜牧业摆脱危机。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            75
+        ],
+        "pred_position": 5228,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "肯尼亚畜牧业发展部日前宣布肯财政部将于近期拨款15亿肯尼亚先令约合1880万美元帮助国内受严重干旱影响的畜牧业摆脱危机",
+        "norm_pred": "肯尼亚畜牧业发展部日前宣布肯财政部将于近期拨款15亿肯尼亚先令约合1880万美元帮助国内受严重干旱影响的畜牧业摆脱危机",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 59,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            64
+        ],
+        "gt": "肯尼亚畜牧业发展部部长穆罕默德.库蒂说，受拉尼娜现象影响，自去年10月以来肯尼亚西北部及东北部地区持续干早，降水极其匮乏。而经过2009年全国大面积严重干旱后，很多畜牧业从业者还未从灾害中完全恢复，新一轮干旱可谓雪上加霜。畜牧业是肯尼亚经济的重要组成部分。2009年，肯尼亚遭遇了近10年来最严重的干早，造成大批牲蓄死亡，每10个肯尼亚人中就有1人需要粮食援助。",
+        "pred_idx": [
+            64
+        ],
+        "pred": "肯尼亚畜牧业发展部部长穆罕默德·库蒂说，受拉尼娜现象影响，自去年10月以来肯尼亚西北部及东北部地区持续干旱，降水极其匮乏。而经过2009年全国大面积严重干旱后，很多畜牧业从业者还未从灾害中完全恢复，新一轮干旱可谓雪上加霜。畜牧业是肯尼亚经济的重要组成部分。2009年，肯尼亚遭遇了近10年来最严重的干旱，造成大批牲畜死亡，每10个肯尼亚人中就有1人需要粮食援助。",
+        "edit": 0.017857142857142856,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            76
+        ],
+        "pred_position": 5292,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "肯尼亚畜牧业发展部部长穆罕默德库蒂说受拉尼娜现象影响自去年10月以来肯尼亚西北部及东北部地区持续干早降水极其匮乏而经过2009年全国大面积严重干旱后很多畜牧业从业者还未从灾害中完全恢复新一轮干旱可谓雪上加霜畜牧业是肯尼亚经济的重要组成部分2009年肯尼亚遭遇了近10年来最严重的干早造成大批牲蓄死亡每10个肯尼亚人中就有1人需要粮食援助",
+        "norm_pred": "肯尼亚畜牧业发展部部长穆罕默德库蒂说受拉尼娜现象影响自去年10月以来肯尼亚西北部及东北部地区持续干旱降水极其匮乏而经过2009年全国大面积严重干旱后很多畜牧业从业者还未从灾害中完全恢复新一轮干旱可谓雪上加霜畜牧业是肯尼亚经济的重要组成部分2009年肯尼亚遭遇了近10年来最严重的干旱造成大批牲畜死亡每10个肯尼亚人中就有1人需要粮食援助",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 168,
+        "metric": {
+            "Edit_dist": 0.017857142857142856
+        },
+        "Edit_num": 3
+    },
+    {
+        "gt_idx": [
+            65
+        ],
+        "gt": "库蒂说，相关财政部拨款将主要用于收购受灾地区畜牧业农民所有牲畜，以避免牲畜大面积死亡.并同时向受灾地区提供必需的生活用水。王雅楠",
+        "pred_idx": [
+            65
+        ],
+        "pred": "库蒂说，相关财政部拨款将主要用于收购受灾地区畜牧业农民所有牲畜，以避免牲畜大面积死亡，并同时向受灾地区提供必需的生活用水。王雅楠",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            77
+        ],
+        "pred_position": 5473,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "库蒂说相关财政部拨款将主要用于收购受灾地区畜牧业农民所有牲畜以避免牲畜大面积死亡并同时向受灾地区提供必需的生活用水王雅楠",
+        "norm_pred": "库蒂说相关财政部拨款将主要用于收购受灾地区畜牧业农民所有牲畜以避免牲畜大面积死亡并同时向受灾地区提供必需的生活用水王雅楠",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 60,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            66
+        ],
+        "gt": "韩国专家称粪便回收车是口蹄疫肆虐主因",
+        "pred_idx": [
+            66
+        ],
+        "pred": "# 韩国专家称粪便回收车是口蹄疫肆虐主因",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            78
+        ],
+        "pred_position": 5537,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "韩国专家称粪便回收车是口蹄疫肆虐主因",
+        "norm_pred": "韩国专家称粪便回收车是口蹄疫肆虐主因",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 18,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            68
+        ],
+        "gt": "以色列开发出新技术可在沙漠中养海鱼",
+        "pred_idx": [
+            68
+        ],
+        "pred": "# 以色列开发出新技术 可在沙漠中养海鱼",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            81
+        ],
+        "pred_position": 5729,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "以色列开发出新技术可在沙漠中养海鱼",
+        "norm_pred": "以色列开发出新技术可在沙漠中养海鱼",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 17,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            69
+        ],
+        "gt": "海鱼味道鲜美：营养丰富，但由于过度捕捞，种类和数量在逐年减少。针对过度捕捞这种情况，以色列GFA公司的科学家日前开发出了一种在陆地养殖海鱼的新方法。",
+        "pred_idx": [
+            69
+        ],
+        "pred": "海鱼味道鲜美，营养丰富，但由于过度捕捞，种类和数量在逐年减少。针对过度捕捞这种情况，以色列GFA公司的科学家日前开发出了一种在陆地养殖海鱼的新方法。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            82
+        ],
+        "pred_position": 5749,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "海鱼味道鲜美营养丰富但由于过度捕捞种类和数量在逐年减少针对过度捕捞这种情况以色列GFA公司的科学家日前开发出了一种在陆地养殖海鱼的新方法",
+        "norm_pred": "海鱼味道鲜美营养丰富但由于过度捕捞种类和数量在逐年减少针对过度捕捞这种情况以色列GFA公司的科学家日前开发出了一种在陆地养殖海鱼的新方法",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 68,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            70
+        ],
+        "gt": "传统的海鱼养殖通常存在废水排放的问题，一些临海养鱼场将养鱼废水排入海中，再从海中引入新鲜的海水，一且这些含有大量氨和其他有机物的皮水潜水区聚集扩散不出去，就会对周国的鱼构成威助。",
+        "pred_idx": [
+            70
+        ],
+        "pred": "传统的海鱼养殖通常存在废水排放的问题，一些临海养鱼场将养鱼废水排入海中，再从海中引入新鲜的海水，一旦这些含有大量氮和其他有机物的废水潜水区聚集扩散不出去，就会对周围的鱼构成威胁。",
+        "edit": 0.05952380952380952,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            83
+        ],
+        "pred_position": 5823,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "传统的海鱼养殖通常存在废水排放的问题一些临海养鱼场将养鱼废水排入海中再从海中引入新鲜的海水一且这些含有大量氨和其他有机物的皮水潜水区聚集扩散不出去就会对周国的鱼构成威助",
+        "norm_pred": "传统的海鱼养殖通常存在废水排放的问题一些临海养鱼场将养鱼废水排入海中再从海中引入新鲜的海水一旦这些含有大量氮和其他有机物的废水潜水区聚集扩散不出去就会对周围的鱼构成威胁",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 84,
+        "metric": {
+            "Edit_dist": 0.05952380952380952
+        },
+        "Edit_num": 5
+    },
+    {
+        "gt_idx": [
+            71
+        ],
+        "gt": "而以色列科学家发明了一种新的方法。他们利用生物过滤器和一种特殊培养的细菌，处理养鱼过程中产生的废水。使用时，只需向养鱼的水箱中加入该公司研发的这种混合微生物，即可处理养鱼过程中产生的氮和其他有机废料",
+        "pred_idx": [
+            71
+        ],
+        "pred": "而以色列科学家发明了一种新的方法，他们利用生物过滤器和一种特殊培养的细菌，处理养鱼过程中产生的废水。使用时，只需向养鱼的水箱中加入该公司研发的这种混合微生物，即可处理养鱼过程中产生的氮和其他有机废料。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            84
+        ],
+        "pred_position": 5912,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "而以色列科学家发明了一种新的方法他们利用生物过滤器和一种特殊培养的细菌处理养鱼过程中产生的废水使用时只需向养鱼的水箱中加入该公司研发的这种混合微生物即可处理养鱼过程中产生的氮和其他有机废料",
+        "norm_pred": "而以色列科学家发明了一种新的方法他们利用生物过滤器和一种特殊培养的细菌处理养鱼过程中产生的废水使用时只需向养鱼的水箱中加入该公司研发的这种混合微生物即可处理养鱼过程中产生的氮和其他有机废料",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 94,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            72
+        ],
+        "gt": "据称，该系统可以在任何地方，包括离海数干英里的沙模中使用。目前，以色列科学家已在几个地方安装了这种系统，每立方米水能养100公斤鱼。郑晓春",
+        "pred_idx": [
+            72
+        ],
+        "pred": "据称，该系统可以在任何地方，包括离海数千英里的沙漠中使用。目前，以色列科学家已在几个地方安装了这种系统，每立方米水能养100公斤鱼。郑晓春",
+        "edit": 0.031746031746031744,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            85
+        ],
+        "pred_position": 6012,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "据称该系统可以在任何地方包括离海数干英里的沙模中使用目前以色列科学家已在几个地方安装了这种系统每立方米水能养100公斤鱼郑晓春",
+        "norm_pred": "据称该系统可以在任何地方包括离海数千英里的沙漠中使用目前以色列科学家已在几个地方安装了这种系统每立方米水能养100公斤鱼郑晓春",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 63,
+        "metric": {
+            "Edit_dist": 0.031746031746031744
+        },
+        "Edit_num": 2
+    },
+    {
+        "gt_idx": [
+            73
+        ],
+        "gt": "美培育“熊猫牛”外型可爱受欢迎",
+        "pred_idx": [
+            73
+        ],
+        "pred": "# 美培育“熊猫牛” 外型可爱受欢迎",
+        "edit": 0.0,
+        "gt_category_type": "title",
+        "gt_position": [
+            86
+        ],
+        "pred_position": 6081,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "美培育熊猫牛外型可爱受欢迎",
+        "norm_pred": "美培育熊猫牛外型可爱受欢迎",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 13,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            74
+        ],
+        "gt": "美国科罗拉多地区培育出一头“身体颜色分布类似大熊猫”的小牛犊。这种所谓的“熊猫牛“现在全世界只有24头。它们成年后身材依旧娇小，看上去十分可爱。这个名叫“本“的小家伙去年12月31日清晨出生在拉米拉县的一家农场内。",
+        "pred_idx": [
+            74
+        ],
+        "pred": "美国科罗拉多地区培育出一头“身体颜色分布类似大熊猫”的小牛犊。这种所谓的“熊猫牛”现在全世界只有24头。它们成年后身材依旧娇小，看上去十分可爱。这个名叫“本”的小家伙去年12月31日清晨出生在拉米拉县的一家农场内。",
+        "edit": 0.0,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            88
+        ],
+        "pred_position": 6103,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "美国科罗拉多地区培育出一头身体颜色分布类似大熊猫的小牛犊这种所谓的熊猫牛现在全世界只有24头它们成年后身材依旧娇小看上去十分可爱这个名叫本的小家伙去年12月31日清晨出生在拉米拉县的一家农场内",
+        "norm_pred": "美国科罗拉多地区培育出一头身体颜色分布类似大熊猫的小牛犊这种所谓的熊猫牛现在全世界只有24头它们成年后身材依旧娇小看上去十分可爱这个名叫本的小家伙去年12月31日清晨出生在拉米拉县的一家农场内",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 96,
+        "metric": {
+            "Edit_dist": 0.0
+        },
+        "Edit_num": 0
+    },
+    {
+        "gt_idx": [
+            75
+        ],
+        "gt": "据报道，“熊描牛”是一种通过人工基因改良培育的宠物。这种小牛最可爱的地方就是它们的脸是白色的，而且长着同熊猫类似的黑眼圈。据悉，“熊猫牛“每头售价3万美元。除了“熊猫牛“外，上述农场还培音出来迷你驴和迷你袋鼠供宠物爱好者挑选。",
+        "pred_idx": [
+            75
+        ],
+        "pred": "据报道，“熊猫牛”是一种通过人工基因改良培育的宠物。这种小牛最可爱的地方就是它们的脸是白色的，而且长着同熊猫类似的黑眼圈。据悉，“熊猫牛”每头售价3万美元。除了“熊猫牛”外，上述农场还培育出来迷你驴和迷你袋鼠供宠物爱好者挑选。",
+        "edit": 0.020202020202020204,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            89
+        ],
+        "pred_position": 6210,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "据报道熊描牛是一种通过人工基因改良培育的宠物这种小牛最可爱的地方就是它们的脸是白色的而且长着同熊猫类似的黑眼圈据悉熊猫牛每头售价3万美元除了熊猫牛外上述农场还培音出来迷你驴和迷你袋鼠供宠物爱好者挑选",
+        "norm_pred": "据报道熊猫牛是一种通过人工基因改良培育的宠物这种小牛最可爱的地方就是它们的脸是白色的而且长着同熊猫类似的黑眼圈据悉熊猫牛每头售价3万美元除了熊猫牛外上述农场还培育出来迷你驴和迷你袋鼠供宠物爱好者挑选",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 99,
+        "metric": {
+            "Edit_dist": 0.020202020202020204
+        },
+        "Edit_num": 2
+    },
+    {
+        "gt_idx": [
+            76
+        ],
+        "gt": "有关资料显示，“熊猫牛是美国华盛顿州农民历时44年研制出的“杰作”，并以其独特造型广受顾客欢迎。由于”熊猫牛”身材太小，只能在羊圈里生活。高轶军",
+        "pred_idx": [
+            76
+        ],
+        "pred": "有关资料显示，“熊猫牛”是美国华盛顿州农民历时44年研制出的“杰作”，并以其独特造型广受顾客欢迎。由于“熊猫牛”身材太小，只能在羊圈里生活。高铁军",
+        "edit": 0.016129032258064516,
+        "gt_category_type": "text_block",
+        "gt_position": [
+            90
+        ],
+        "pred_position": 6323,
+        "pred_category_type": "text_block",
+        "gt_attribute": [
+            {}
+        ],
+        "img_id": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "norm_gt": "有关资料显示熊猫牛是美国华盛顿州农民历时44年研制出的杰作并以其独特造型广受顾客欢迎由于熊猫牛身材太小只能在羊圈里生活高轶军",
+        "norm_pred": "有关资料显示熊猫牛是美国华盛顿州农民历时44年研制出的杰作并以其独特造型广受顾客欢迎由于熊猫牛身材太小只能在羊圈里生活高铁军",
+        "image_name": "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+        "upper_len": 62,
+        "metric": {
+            "Edit_dist": 0.016129032258064516
+        },
+        "Edit_num": 1
+    }
+]

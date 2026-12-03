@@ -19,7 +19,7 @@ OmniDocBench v1.6 and MDPBench evaluation glue.
 | Layout model on GPU | not available (Paddle CPU only on Windows) | GPU_HYBRID declared and enforced |
 | 10-page PPT smoke | **10/10 PASS**, byte-reproducible | `evidence/vl08/` |
 | OmniDocBench v1.6 dataset + Windows native CDM | **READY - CDM gate PASS** | `evidence/cdm/verify-windows-2026-12-03.log` |
-| Representative 10-page four-metric smoke | **IN PROGRESS** | `docs/BENCHMARKS.md` |
+| Representative 10-page four-metric smoke | **PASS** - text 0.0070 / RO 0.1497 / TEDS 96.98 / CDM 99.77 | `docs/vl08-representative-smoke-2026-12-03.md` |
 | Full 1,651-page OmniDocBench | not started (throughput work first) | `docs/PERFORMANCE.md` |
 | MDPBench | provisioning in progress | `benchmarks/mdpbench/README.md` |
 

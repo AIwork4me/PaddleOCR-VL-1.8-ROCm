@@ -62,7 +62,7 @@ function Read-LedgerPages([string] $dir) {
 
 function Get-AttemptDirs {
     $dirs = @()
-    if (Test-Path (Join-Path $OutDir '_run_stats.json')) { $dirs += $OutDir }
+    if (Test-Path $OutDir) { $dirs += $OutDir }
     $dirs += @(Get-ChildItem $OutDir -Directory -Filter 'attempt*' -ErrorAction SilentlyContinue | Sort-Object Name | ForEach-Object { $_.FullName })
     return $dirs
 }
@@ -70,14 +70,27 @@ function Get-AttemptDirs {
 $failed = @()
 $attempts = @()
 if (-not $MergeOnly) {
-    $remaining = @($allPages)
+    # Crash-resilient resume: pages already present in this run directory are not redone.
+    $existingDirs = @(Get-AttemptDirs)
+    $existingStems = @{}
+    foreach ($d in $existingDirs) {
+        foreach ($mf in @(Get-ChildItem $d -File -Filter "*.md" -ErrorAction SilentlyContinue)) { $existingStems[$mf.BaseName] = $true }
+        $pages = Read-LedgerPages $d
+        foreach ($k in $pages.Keys) { $existingStems[[System.IO.Path]::GetFileNameWithoutExtension($k)] = $true }
+    }
+    $remaining = @($allPages | Where-Object { -not $existingStems.ContainsKey([System.IO.Path]::GetFileNameWithoutExtension($_)) })
+    $usedNumbers = @(Get-ChildItem $OutDir -Directory -Filter "attempt*" -ErrorAction SilentlyContinue | ForEach-Object { [int]($_.Name -replace "attempt", "") })
     $attemptIndex = 1
+    if ($usedNumbers.Count -gt 0) { $attemptIndex = ($usedNumbers | Measure-Object -Maximum).Maximum + 1 }
+    elseif ($remaining.Count -lt $allPages.Count) { $attemptIndex = 2 }
+    if ($remaining.Count -eq 0) { Write-Host "All pages already present in $OutDir; skipping inference." -ForegroundColor Green }
     while ($remaining.Count -gt 0) {
         if ($attemptIndex -gt (1 + $MaxStallEvents)) { throw "too many stalled attempts; giving up" }
         if ($attemptIndex -eq 1) { $attemptDir = $OutDir } else { $attemptDir = Join-Path $OutDir ("attempt{0}" -f $attemptIndex) }
         New-Item -ItemType Directory -Force -Path $attemptDir | Out-Null
         $listFile = Join-Path $attemptDir "pages.txt"
-        Set-Content -LiteralPath $listFile -Value $remaining -Encoding UTF8
+        $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+        [System.IO.File]::WriteAllLines($listFile, [string[]]$remaining, $utf8NoBom)
         $adapterArgs = @((Join-Path $AdapterDir "run_adapter.py"),
             '--img-dir', $ImgDir, '--page-list', $listFile, '--out-dir', $attemptDir,
             '--models-root', $ModelsRoot, '--mode', $Mode, '--vlm-batch', "$VlmBatch")

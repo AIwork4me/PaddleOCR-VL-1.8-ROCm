@@ -1,0 +1,51 @@
+{
+  "schema": "vl18-rep10-evidence-normalization/1",
+  "reason": "PowerShell Tee-Object wrote console logs as UTF-16LE; after the run they were normalized to UTF-8 in place (BOM-less) so the evidence pack is directly readable. Text content is unchanged.",
+  "converted_logs": [
+    {
+      "path": "cdm\\verify-windows.log",
+      "bytes": 1323,
+      "sha256": "c3f2d8e85effbe89a60961c7d417a887d6bbaa0370bc12841b3c157e3bbdc074"
+    },
+    {
+      "path": "verification\\verify-require-cdm.log",
+      "bytes": 558,
+      "sha256": "f7d142e65f7e32829546dd758ddc8c7a122814c6c38b8d78f9651efc6ddd60f0"
+    },
+    {
+      "path": "scoring\\score.log",
+      "bytes": 32227,
+      "sha256": "d40fd72df463f8b9e02972c1cfad8e14ec7428f8419cdc849b10fc359b02db84"
+    },
+    {
+      "path": "predictions\\validate_predictions.log",
+      "bytes": 121,
+      "sha256": "00248b2cb0d58559facc0266d8ebdda8b7176bd3f044b76f146ce3d981e9d3c5"
+    },
+    {
+      "path": "predictions\\verify_prediction_set.log",
+      "bytes": 139,
+      "sha256": "e4135af0b535ba26a9b354ed6981aa433aa8a63c4c96df14d94f219a43bfe8c7"
+    },
+    {
+      "path": "predictions\\build_prediction_subset.log",
+      "bytes": 90,
+      "sha256": "ca56d95a5cf36cd2d046196d10333bb293e8ac90faec4d50e3884ea9075e8d48"
+    },
+    {
+      "path": "predictions\\hash_prediction_tree.log",
+      "bytes": 97,
+      "sha256": "203b13b8c330001844c2a28878450c249f0c22953b18467cf5c83d9841f5f9e2"
+    },
+    {
+      "path": "predictions\\gt-subset-crosscheck.log",
+      "bytes": 1821,
+      "sha256": "fde184fc23ad302ea9e7a6988dc4d968f873c28c7e6d4cf70d010f01c37ff66c"
+    },
+    {
+      "path": "inference\\rep10-run.log",
+      "bytes": 3899,
+      "sha256": "8861f0ff52400ddcd64214542eeec01deb12c82434a193a1e69673ec9aa22991"
+    }
+  ]
+}
