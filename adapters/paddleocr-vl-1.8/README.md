@@ -73,4 +73,5 @@ accept it for genuinely empty-GT pages.
 - Representative 10-page and full 1651-page four-metric evaluation: in progress.
 - Batch size is forced to 1 by PaddleX for the local PaddleOCR-VL model;
   `PADDLEOCR_VL_MAX_NEW_TOKENS` defaults to 8192 per crop (long-tail latency risk).
-- No hard per-page preemption yet.
+- No hard per-page preemption yet; use scripts/run-adapter-with-watchdog.ps1
+  from the parent repository for a stall watchdog + attempt merge.

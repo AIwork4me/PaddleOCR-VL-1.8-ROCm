@@ -30,6 +30,27 @@ p90 6,417, p99 12,531); 458 table pages, 313 formula pages.
 3. The adapter's `--page-timeout` only labels a page TIMEOUT after it returns;
    it cannot interrupt a running generation, so a full run can stall.
 
+## Hard-stall protection (watchdog)
+
+`scripts/run-adapter-with-watchdog.ps1` wraps the adapter and enforces a hard
+wall-clock stall limit: it polls the run ledger, and if no page completes for
+`-StallMinutes` it kills the process tree, records that page as failed, and
+restarts the adapter on the remaining pages in a fresh attempt directory. All
+completed predictions are merged into `-OutDir` with a schema-v2 `_run_stats.json`
+and an evidence summary (`<out>__evidence/watchdog-summary.json`). Example:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\run-adapter-with-watchdog.ps1 `
+  -ImgDir  <omnidocbench-repo>\eval-infra\01-omnidocbench\data\images `
+  -PageList <fixed-page-list.txt> `
+  -OutDir   <omnidocbench-repo>\predictions\vl18_rocm_smoke_rep10 `
+  -ModelsRoot C:\path\to\vl18-models `
+  -StallMinutes 8 -MaxNewTokens 0
+```
+
+Caption: `-MaxNewTokens 0` keeps the official per-crop default (8192). For a
+latency-bounded smoke experiment set a smaller cap and state it in the evidence.
+
 ## Full-set estimate
 
 - At dense-page throughput (~25-40 chars/s) the 4.36M-character set implies
