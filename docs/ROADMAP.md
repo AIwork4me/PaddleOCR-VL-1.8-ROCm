@@ -30,7 +30,15 @@ VL00-VL12 plan.
 - **MDPBench provisioning**: 7.73 GB / 3,049 files downloaded into
   `C:/Users/AMD/Desktop/paddleocr/mdpbench/data` (public images + GT), official
   evaluation code and dependency audit in progress.
+- **MDPBench provisioning is DONE** (2026-12-03): 2,723/2,723 files sha256
+  verified (7.52 GB), official code at commit 5770b5c, non-CDM evaluator smoke
+  passed; CDM dependency gaps documented. See `benchmarks/mdpbench/`.
 - Mission state is tracked in the repository root `MISSION_STATE.json`.
+
+When the full run finishes, `scripts/finalize-full-run.ps1` performs the whole
+post-processing chain (prediction-tree hash, validation, four-metric CDM
+scoring, scoring verify, strict prediction-set gate) and archives the scorer
+outputs under `outputs/vl18/VL09/` in the evaluation repo.
 
 ## Immediate plan
 

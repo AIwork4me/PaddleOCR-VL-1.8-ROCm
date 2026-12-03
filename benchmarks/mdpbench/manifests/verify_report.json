@@ -1,0 +1,14 @@
+{
+ "checked_at": "2026-12-03T02:30:27Z",
+ "manifest_commit": "252df132fe1b418dbd5830515ef4b5a06fa7164f",
+ "files_expected": 2723,
+ "files_present": 2723,
+ "images": 2720,
+ "total_bytes": 7524743214,
+ "json": {
+  "type": "list",
+  "count": 2720
+ },
+ "full_hash_verified": true,
+ "problems": []
+}

@@ -1,0 +1,953 @@
+{
+ "repo": "Yuliang-Liu/MultimodalOCR",
+ "repo_url": "https://github.com/Yuliang-Liu/MultimodalOCR",
+ "commit_sha": "5770b5c93855027207b3d6511f11d108853a18c3",
+ "commit_date": "2026-11-17T03:45:24Z",
+ "commit_message": "Update README.md",
+ "fetched_at": "2026-12-03T02:29:49Z",
+ "subdir": "MDPBench",
+ "local_dir": "C:\\Users\\AMD\\Desktop\\paddleocr\\mdpbench\\code\\MultimodalOCR-5770b5c",
+ "file_count": 235,
+ "files": [
+  {
+   "path": "MDPBench\\.gitignore",
+   "size": 240
+  },
+  {
+   "path": "MDPBench\\configs\\end2end.yaml",
+   "size": 634
+  },
+  {
+   "path": "MDPBench\\dataset\\__init__.py",
+   "size": 416
+  },
+  {
+   "path": "MDPBench\\dataset\\detection_dataset.py",
+   "size": 8552
+  },
+  {
+   "path": "MDPBench\\dataset\\end2end_dataset.py",
+   "size": 18413
+  },
+  {
+   "path": "MDPBench\\dataset\\md2md_dataset.py",
+   "size": 7722
+  },
+  {
+   "path": "MDPBench\\dataset\\recog_dataset.py",
+   "size": 8869
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\ar_newspaper_21.md",
+   "size": 20988
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\ar_newspaper_21_indoor_light_top_shadow_wrinkle_bend-in.md",
+   "size": 21221
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\ar_newspaper_21_indoor_light_top_wrinkle.md",
+   "size": 20313
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\ar_newspaper_21_outdoor_light_top_shadow_wrinkle.md",
+   "size": 21295
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\de_book_12.md",
+   "size": 9204
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\de_book_12_indoor_light_right.md",
+   "size": 13255
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\de_book_12_indoor_light_right_bend-out.md",
+   "size": 6442
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\de_book_12_outdoor_light_top.md",
+   "size": 4692
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\en_paper_13.md",
+   "size": 9090
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\en_paper_13_indoor_irregular-light_top_wrinkle.md",
+   "size": 9105
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\en_paper_13_indoor_light_top_bend-in.md",
+   "size": 12176
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\en_paper_13_outdoor_underexposure_flashlight-on_top_wrinkle.md",
+   "size": 8966
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\es_book_0.md",
+   "size": 6229
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\es_book_0_indoor_light_top_bend-in.md",
+   "size": 6428
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\es_book_0_indoor_light_top_crease_bend-in.md",
+   "size": 6569
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\es_book_0_outdoor_light_top_wrinkle_blur.md",
+   "size": 6516
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\fr_magazine_25.md",
+   "size": 3033
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\fr_magazine_25_indoor_light_top_bend-out.md",
+   "size": 3015
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\fr_magazine_25_indoor_light_top_wrinkle_bend-in_hold.md",
+   "size": 3039
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\fr_magazine_25_outdoor_light_top_wrinkle_bend-in.md",
+   "size": 3035
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\hi_magazine_0.md",
+   "size": 6867
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\hi_magazine_0_indoor_light_top_bend-in.md",
+   "size": 7035
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\hi_magazine_0_indoor_light_top_bend-in_crease_shadow.md",
+   "size": 6814
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\hi_magazine_0_outdoor_light_top_crease_shadow.md",
+   "size": 6350
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\id_note_42.md",
+   "size": 2489
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\id_note_42_indoor_light_shadow_top_crease_bend-in.md",
+   "size": 2424
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\id_note_42_indoor_light_top_bend-in.md",
+   "size": 3500
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\id_note_42_outdoor_underexposure_flashlight-off_top_bend-in_wrinkle.md",
+   "size": 2233
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\it_magazine_24.md",
+   "size": 2954
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\it_magazine_24_indoor_light_oblique_crease.md",
+   "size": 3004
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\it_magazine_24_indoor_light_top_crease_bend-in.md",
+   "size": 2933
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\it_magazine_24_outdoor_underexposure_flashlight-off_right_crease.md",
+   "size": 2868
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\jp_newspaper_48.md",
+   "size": 11173
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\jp_newspaper_48_indoor_light_oblique_bend-in_blur.md",
+   "size": 13212
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\jp_newspaper_48_indoor_light_top_hold.md",
+   "size": 10883
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\jp_newspaper_48_outdoor_light_top_hold.md",
+   "size": 11939
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\ko_textbook_19.md",
+   "size": 2794
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\ko_textbook_19_indoor_light_top_crease_bend-out.md",
+   "size": 2248
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\ko_textbook_19_indoor_light_top_crease_hold.md",
+   "size": 3485
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\ko_textbook_19_outdoor_light_shadow_top_crease_bend-in.md",
+   "size": 2245
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\nl_newspaper_14.md",
+   "size": 5586
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\nl_newspaper_14_indoor_light_top.md",
+   "size": 5493
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\nl_newspaper_14_indoor_light_top_screen.md",
+   "size": 5587
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\nl_newspaper_14_outdoor_light_shadow_right.md",
+   "size": 5769
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\pt_comicbook_23.md",
+   "size": 807
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\pt_comicbook_23_indoor_light_right_crease_shadow_bend-in.md",
+   "size": 991
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\pt_comicbook_23_indoor_light_top_crease.md",
+   "size": 889
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\pt_comicbook_23_indoor_light_top_screen.md",
+   "size": 773
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\ru_note_33.md",
+   "size": 4229
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\ru_note_33_indoor_light_wrinkle_oblique_shadow_hold.md",
+   "size": 4155
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\ru_note_33_indoor_light_wrinkle_right_hold.md",
+   "size": 4209
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\ru_note_33_outdoor_underexposure_flashlight-on_bend-in_top_hold.md",
+   "size": 4219
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\th_book_38.md",
+   "size": 5073
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\th_book_38_indoor_light_top_wrinkle.md",
+   "size": 4664
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\th_book_38_indoor_light_top_wrinkle_shadow.md",
+   "size": 4241
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\th_book_38_outdoor_light_top_wrinkle_shadow_bend-in.md",
+   "size": 4383
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\vi_exampaper_3.md",
+   "size": 1781
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\vi_exampaper_3_bend-in_blur_hold_indoor_oblique_shadow_underexposure_flashlight-on.md",
+   "size": 1768
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\vi_exampaper_3_bend-in_hold_left_outdoor_shadow_light.md",
+   "size": 1856
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\vi_exampaper_3_indoor_oblique_underexposure_flashlight-on.md",
+   "size": 1771
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\zh-CHT_newspaper_15_indoor_light_top.md",
+   "size": 10918
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\zh-CHT_newspaper_15_indoor_light_top_bend-out.md",
+   "size": 9196
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\zh-CHT_newspaper_15_outdoor_light_top_bend-out.md",
+   "size": 11420
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\zh_slide_45.md",
+   "size": 2625
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\zh_slide_45_indoor_light_right_bend-in.md",
+   "size": 1965
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\zh_slide_45_indoor_light_right_bend-out.md",
+   "size": 1885
+  },
+  {
+   "path": "MDPBench\\demo_data\\Gemini3-pro-preview_demo_result\\zh_slide_45_outdoor_light_top.md",
+   "size": 1772
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench.jpg",
+   "size": 2161853
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\ar_newspaper_21.jpeg",
+   "size": 949088
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\ar_newspaper_21_indoor_light_top_shadow_wrinkle_bend-in.JPEG",
+   "size": 1178857
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\ar_newspaper_21_indoor_light_top_wrinkle.JPEG",
+   "size": 1009133
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\ar_newspaper_21_outdoor_light_top_shadow_wrinkle.JPEG",
+   "size": 1017182
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\de_book_12.jpeg",
+   "size": 295973
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\de_book_12_indoor_light_right.JPEG",
+   "size": 870017
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\de_book_12_indoor_light_right_bend-out.JPEG",
+   "size": 892885
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\de_book_12_outdoor_light_top.JPEG",
+   "size": 978460
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\en_paper_13.jpg",
+   "size": 677323
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\en_paper_13_indoor_irregular-light_top_wrinkle.JPEG",
+   "size": 968477
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\en_paper_13_indoor_light_top_bend-in.JPEG",
+   "size": 815557
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\en_paper_13_outdoor_underexposure_flashlight-on_top_wrinkle.JPEG",
+   "size": 771696
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\es_book_0.jpg",
+   "size": 959107
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\es_book_0_indoor_light_top_bend-in.jpg",
+   "size": 300707
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\es_book_0_indoor_light_top_crease_bend-in.jpg",
+   "size": 399930
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\es_book_0_outdoor_light_top_wrinkle_blur.jpg",
+   "size": 231288
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\fr_magazine_25.jpeg",
+   "size": 320610
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\fr_magazine_25_indoor_light_top_bend-out.JPEG",
+   "size": 1071044
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\fr_magazine_25_indoor_light_top_wrinkle_bend-in_hold.JPEG",
+   "size": 976323
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\fr_magazine_25_outdoor_light_top_wrinkle_bend-in.JPEG",
+   "size": 1062053
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\hi_magazine_0.jpeg",
+   "size": 303547
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\hi_magazine_0_indoor_light_top_bend-in.JPEG",
+   "size": 989480
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\hi_magazine_0_indoor_light_top_bend-in_crease_shadow.JPEG",
+   "size": 942564
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\hi_magazine_0_outdoor_light_top_crease_shadow.JPEG",
+   "size": 988821
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\id_note_42.jpg",
+   "size": 663469
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\id_note_42_indoor_light_shadow_top_crease_bend-in.JPEG",
+   "size": 1183928
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\id_note_42_indoor_light_top_bend-in.JPEG",
+   "size": 1139018
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\id_note_42_outdoor_underexposure_flashlight-off_top_bend-in_wrinkle.JPEG",
+   "size": 804828
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\it_magazine_24.jpeg",
+   "size": 453095
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\it_magazine_24_indoor_light_oblique_crease.JPEG",
+   "size": 1212958
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\it_magazine_24_indoor_light_top_crease_bend-in.JPEG",
+   "size": 864332
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\it_magazine_24_outdoor_underexposure_flashlight-off_right_crease.JPEG",
+   "size": 725627
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\jp_newspaper_48.jpg",
+   "size": 1099568
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\jp_newspaper_48_indoor_light_oblique_bend-in_blur.JPEG",
+   "size": 1000130
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\jp_newspaper_48_indoor_light_top_hold.JPEG",
+   "size": 920580
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\jp_newspaper_48_outdoor_light_top_hold.JPEG",
+   "size": 1008032
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\ko_textbook_19.jpeg",
+   "size": 193570
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\ko_textbook_19_indoor_light_top_crease_bend-out.JPEG",
+   "size": 618608
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\ko_textbook_19_indoor_light_top_crease_hold.JPEG",
+   "size": 629543
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\ko_textbook_19_outdoor_light_shadow_top_crease_bend-in.JPEG",
+   "size": 831837
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\nl_newspaper_14.jpeg",
+   "size": 1580769
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\nl_newspaper_14_indoor_light_top.JPEG",
+   "size": 1236884
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\nl_newspaper_14_indoor_light_top_screen.JPEG",
+   "size": 1116356
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\nl_newspaper_14_outdoor_light_shadow_right.JPEG",
+   "size": 1068751
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\pt_comicbook_23.jpeg",
+   "size": 533632
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\pt_comicbook_23_indoor_light_right_crease_shadow_bend-in.JPEG",
+   "size": 1132843
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\pt_comicbook_23_indoor_light_top_crease.JPEG",
+   "size": 886904
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\pt_comicbook_23_indoor_light_top_screen.JPEG",
+   "size": 1200798
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\ru_note_33.jpeg",
+   "size": 1132628
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\ru_note_33_indoor_light_wrinkle_oblique_shadow_hold.JPG",
+   "size": 3106562
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\ru_note_33_indoor_light_wrinkle_right_hold.JPG",
+   "size": 3091739
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\ru_note_33_outdoor_underexposure_flashlight-on_bend-in_top_hold.JPG",
+   "size": 3262077
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\th_book_38.jpeg",
+   "size": 256203
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\th_book_38_indoor_light_top_wrinkle.JPEG",
+   "size": 916910
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\th_book_38_indoor_light_top_wrinkle_shadow.JPEG",
+   "size": 920391
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\th_book_38_outdoor_light_top_wrinkle_shadow_bend-in.JPEG",
+   "size": 781247
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\vi_exampaper_3.png",
+   "size": 106604
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\vi_exampaper_3_bend-in_blur_hold_indoor_oblique_shadow_underexposure_flashlight-on.jpg",
+   "size": 5736191
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\vi_exampaper_3_bend-in_hold_left_outdoor_shadow_light.jpg",
+   "size": 839277
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\vi_exampaper_3_indoor_oblique_underexposure_flashlight-on.jpg",
+   "size": 6697979
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\zh-CHT_newspaper_15.jpg",
+   "size": 42779398
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\zh-CHT_newspaper_15_indoor_light_top.JPEG",
+   "size": 1702266
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\zh-CHT_newspaper_15_indoor_light_top_bend-out.JPEG",
+   "size": 1687469
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\zh-CHT_newspaper_15_outdoor_light_top_bend-out.JPEG",
+   "size": 1412392
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\zh_slide_45.jpg",
+   "size": 329887
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\zh_slide_45_indoor_light_right_bend-in.JPEG",
+   "size": 933858
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\zh_slide_45_indoor_light_right_bend-out.JPEG",
+   "size": 749950
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo\\zh_slide_45_outdoor_light_top.JPEG",
+   "size": 856326
+  },
+  {
+   "path": "MDPBench\\demo_data\\MDPBench_demo.json",
+   "size": 2792021
+  },
+  {
+   "path": "MDPBench\\metrics\\__init__.py",
+   "size": 381
+  },
+  {
+   "path": "MDPBench\\metrics\\cal_metric.py",
+   "size": 17242
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\app.py",
+   "size": 15353
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\assets\\demo\\cdm_demo.png",
+   "size": 425371
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\assets\\demo\\cdm_framework.png",
+   "size": 544309
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\assets\\demo\\cdm_framework_new.png",
+   "size": 314193
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\assets\\example\\input_example.json",
+   "size": 1225
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\assets\\example\\table_example.json",
+   "size": 1826
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\convert2cdm_format.py",
+   "size": 1005
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\evaluation.py",
+   "size": 11030
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\latex2bbox_color.py",
+   "size": 7652
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\latex_processor.py",
+   "size": 26641
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\latex_render_percentage.py",
+   "size": 3316
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\preprocess_formula.js",
+   "size": 10703
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\preprocess_tabular.js",
+   "size": 11016
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\cli.js",
+   "size": 927
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\katex.js",
+   "size": 2223
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\package.json",
+   "size": 2473
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\README.md",
+   "size": 3689
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\buildCommon.js",
+   "size": 14362
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\buildHTML.js",
+   "size": 49168
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\buildMathML.js",
+   "size": 14472
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\buildTree.js",
+   "size": 1090
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\delimiter.js",
+   "size": 18988
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\domTree.js",
+   "size": 7224
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\environments.js",
+   "size": 8512
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\fontMetrics.js",
+   "size": 4274
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\fontMetricsData.js",
+   "size": 67282
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\functions.js",
+   "size": 16828
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\Lexer.js",
+   "size": 5300
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\mathMLTree.js",
+   "size": 2694
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\Options.js",
+   "size": 4911
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\parseData.js",
+   "size": 221
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\ParseError.js",
+   "size": 1322
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\Parser.js",
+   "size": 26372
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\parseTree.js",
+   "size": 377
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\Settings.js",
+   "size": 783
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\Style.js",
+   "size": 3199
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\symbols.js",
+   "size": 33147
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\katex\\src\\utils.js",
+   "size": 2330
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\match-at\\lib\\matchAt.js",
+   "size": 1309
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\match-at\\package.json",
+   "size": 1328
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\match-at\\README.md",
+   "size": 125
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\third_party\\README.md",
+   "size": 60
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\tokenize_latex\\tokenize_latex.py",
+   "size": 4273
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\modules\\visual_matcher.py",
+   "size": 6740
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\README-CN.md",
+   "size": 4209
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\README.md",
+   "size": 4337
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm\\requirements.txt",
+   "size": 77
+  },
+  {
+   "path": "MDPBench\\metrics\\cdm_metric.py",
+   "size": 9582
+  },
+  {
+   "path": "MDPBench\\metrics\\parallel.py",
+   "size": 2130
+  },
+  {
+   "path": "MDPBench\\metrics\\show_result.py",
+   "size": 7807
+  },
+  {
+   "path": "MDPBench\\metrics\\table_metric.py",
+   "size": 6230
+  },
+  {
+   "path": "MDPBench\\pdf_validation.py",
+   "size": 2462
+  },
+  {
+   "path": "MDPBench\\README.md",
+   "size": 32360
+  },
+  {
+   "path": "MDPBench\\README_zh-CN.md",
+   "size": 33178
+  },
+  {
+   "path": "MDPBench\\registry\\__init__.py",
+   "size": 75
+  },
+  {
+   "path": "MDPBench\\registry\\registry.py",
+   "size": 703
+  },
+  {
+   "path": "MDPBench\\requirements.txt",
+   "size": 279
+  },
+  {
+   "path": "MDPBench\\result\\.gitkeep",
+   "size": 0
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_paddleocr_doc_parser.py",
+   "size": 6438
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_process_chandra-ocr-2.py",
+   "size": 2171
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_process_chatgpt-5.2-2025-12-11.py",
+   "size": 4382
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_process_claude-sonnet-5-6.py",
+   "size": 6640
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_process_dots_mocr.py",
+   "size": 3821
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_process_doubao-seed-2-0-pro.py",
+   "size": 7438
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_process_falcon_ocr.py",
+   "size": 3543
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_process_gemini-3-pro-preview.py",
+   "size": 5729
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_process_hunyuanocr.py",
+   "size": 3926
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_process_kimi-k2.5.py",
+   "size": 5519
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_process_lightonocr-2-1b.py",
+   "size": 3904
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_process_nanonets-ocr.py",
+   "size": 4117
+  },
+  {
+   "path": "MDPBench\\scripts\\batch_process_qwen3-vl-instruct.py",
+   "size": 5717
+  },
+  {
+   "path": "MDPBench\\scripts\\ppstructurev3.py",
+   "size": 7285
+  },
+  {
+   "path": "MDPBench\\task\\__init__.py",
+   "size": 328
+  },
+  {
+   "path": "MDPBench\\task\\detection_eval.py",
+   "size": 395
+  },
+  {
+   "path": "MDPBench\\task\\end2end_run_eval.py",
+   "size": 5802
+  },
+  {
+   "path": "MDPBench\\task\\recognition_eval.py",
+   "size": 2133
+  },
+  {
+   "path": "MDPBench\\tools\\calculate_scores.py",
+   "size": 12279
+  },
+  {
+   "path": "MDPBench\\tools\\download_dataset.py",
+   "size": 6791
+  },
+  {
+   "path": "MDPBench\\tools\\generate_result_tables.ipynb",
+   "size": 66479
+  },
+  {
+   "path": "MDPBench\\tools\\summary_table.csv",
+   "size": 439
+  },
+  {
+   "path": "MDPBench\\tools\\summary_table.md",
+   "size": 1559
+  },
+  {
+   "path": "MDPBench\\utils\\data_preprocess.py",
+   "size": 18592
+  },
+  {
+   "path": "MDPBench\\utils\\extract.py",
+   "size": 23000
+  },
+  {
+   "path": "MDPBench\\utils\\match.py",
+   "size": 13341
+  },
+  {
+   "path": "MDPBench\\utils\\match_full.py",
+   "size": 15395
+  },
+  {
+   "path": "MDPBench\\utils\\match_quick.py",
+   "size": 50247
+  },
+  {
+   "path": "MDPBench\\utils\\ocr_utils.py",
+   "size": 7079
+  },
+  {
+   "path": "MDPBench\\utils\\read_files.py",
+   "size": 540
+  },
+  {
+   "path": "MDPBench\\utils\\table_utils.py",
+   "size": 8420
+  }
+ ]
+}

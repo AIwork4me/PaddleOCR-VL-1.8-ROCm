@@ -53,7 +53,12 @@ CDM > 0.85 (raw 0-1 scale). Reference PaddleOCR-VL-1.6 local results: text
 
 - Public split 2,720 pages (17 languages, 680 digital + 2,040 photographed),
   GT 69.6 MB, images 7.1 GB, official code MIT.
-- Status: **not started**; data/code provisioning in progress.
+- Status: **data + official code provisioned and verified (2026-12-03)** -
+  2,723/2,723 files sha256 OK (7.52 GB), 17 languages x 160 pages, 680 digital /
+  2,040 photographed; official code at commit 5770b5c; non-CDM evaluator smoke
+  passed on a demo subset with the existing OmniDocBench venv; CDM path still
+  needs Node.js/xeCJK/Source Han Sans/scikit-image (or port the working
+  OmniDocBench CDM modules). See `benchmarks/mdpbench/`.
 - No PaddleOCR-VL-1.8 entry exists on the public leaderboard (PaddleOCR-VL-1.6
   Overall 78.9) -> this work will produce a new baseline, not a reproduction of
   a published official score.

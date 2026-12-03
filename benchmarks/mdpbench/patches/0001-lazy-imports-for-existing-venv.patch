@@ -1,0 +1,41 @@
+diff --git a/MDPBench/dataset/detection_dataset.py b/MDPBench/dataset/detection_dataset.py
+--- a/MDPBench/dataset/detection_dataset.py
++++ b/MDPBench/dataset/detection_dataset.py
+@@ -1,4 +1,6 @@
+-from mmeval import COCODetection
++# [mdpbench-prep] mmeval is only needed by the detection_dataset path; import
++# it lazily so the end2end scoring workflow runs without the optional mmeval
++# package installed.
+ import json
+ import os
+ import numpy as np
+@@ -28,6 +30,7 @@
+         }
+         # print(self.samples)
+         
++        from mmeval import COCODetection  # [mdpbench-prep] lazy, detection path only
+         meta={'CLASSES':tuple(label_classes)}
+         self.coco_det_metric = COCODetection(dataset_meta=meta, metric=['bbox'], classwise=True)
+ 
+diff --git a/MDPBench/metrics/cal_metric.py b/MDPBench/metrics/cal_metric.py
+--- a/MDPBench/metrics/cal_metric.py
++++ b/MDPBench/metrics/cal_metric.py
+@@ -13,7 +13,8 @@
+ import pdb
+ import copy
+ import pandas as pd
+-from .cdm_metric import CDM
++# [mdpbench-prep] CDM is imported lazily inside the CDM worker: cdm_metric pulls
++# in scikit-image, which is only required when a config enables the CDM metric.
+ from concurrent.futures import ProcessPoolExecutor, as_completed
+ import os
+ 
+@@ -225,6 +226,8 @@
+     
+ def _process_single_cdm_sample(args):
+     """Worker function to process a single CDM sample"""
++    from .cdm_metric import CDM  # [mdpbench-prep] lazy import: CDM needs scikit-image
++
+     idx, sample, output_root, group_info = args
+     
+     # Create a new CDM instance for this worker to avoid thread safety issues

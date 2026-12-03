@@ -1,0 +1,166 @@
+{
+ "repo_id": "Delores-Lin/MDPBench",
+ "repo_commit": "252df132fe1b418dbd5830515ef4b5a06fa7164f",
+ "license": "apache-2.0",
+ "pages": 2720,
+ "images": 2720,
+ "image_bytes": 7451755082,
+ "total_files": 2723,
+ "total_bytes": 7524743214,
+ "languages": {
+  "Arabic": 160,
+  "Dutch": 160,
+  "French": 160,
+  "German": 160,
+  "Hindi": 160,
+  "Indonesian": 160,
+  "Italian": 160,
+  "Japanese": 160,
+  "Korean": 160,
+  "Portuguese": 160,
+  "Russian": 160,
+  "Spanish": 160,
+  "Thai": 160,
+  "Traditional-Chinese": 160,
+  "Vietnamese": 160,
+  "english": 160,
+  "simplified_chinese": 160
+ },
+ "language_count": 17,
+ "digit_pages": 680,
+ "photo_pages": 2040,
+ "per_language_digit_photo": {
+  "Arabic": {
+   "digit": 40,
+   "photo": 120
+  },
+  "Dutch": {
+   "digit": 40,
+   "photo": 120
+  },
+  "French": {
+   "digit": 40,
+   "photo": 120
+  },
+  "German": {
+   "digit": 40,
+   "photo": 120
+  },
+  "Hindi": {
+   "digit": 40,
+   "photo": 120
+  },
+  "Indonesian": {
+   "digit": 40,
+   "photo": 120
+  },
+  "Italian": {
+   "digit": 40,
+   "photo": 120
+  },
+  "Japanese": {
+   "digit": 40,
+   "photo": 120
+  },
+  "Korean": {
+   "digit": 40,
+   "photo": 120
+  },
+  "Portuguese": {
+   "digit": 40,
+   "photo": 120
+  },
+  "Russian": {
+   "digit": 40,
+   "photo": 120
+  },
+  "Spanish": {
+   "digit": 40,
+   "photo": 120
+  },
+  "Thai": {
+   "digit": 40,
+   "photo": 120
+  },
+  "Traditional-Chinese": {
+   "digit": 40,
+   "photo": 120
+  },
+  "Vietnamese": {
+   "digit": 40,
+   "photo": 120
+  },
+  "english": {
+   "digit": 40,
+   "photo": 120
+  },
+  "simplified_chinese": {
+   "digit": 40,
+   "photo": 120
+  }
+ },
+ "page_attribute_keys": {
+  "language": 2720,
+  "data_source": 320,
+  "layout": 320,
+  "special_issue": 320
+ },
+ "layout_element_categories": {
+  "text_block": 40880,
+  "title": 9064,
+  "figure": 5740,
+  "header": 3312,
+  "footer": 2848,
+  "figure_caption": 1640,
+  "table": 1104,
+  "equation_isolated": 820,
+  "table_caption": 616,
+  "text_mask": 312,
+  "page_number": 240,
+  "abandon": 180,
+  "equation_caption": 128,
+  "table_footnote": 124,
+  "figure_footnote": 64,
+  "page_footnote": 44,
+  "equation_explanation": 12,
+  "table_mask": 4
+ },
+ "pages_with_category": {
+  "text_block": 2604,
+  "title": 1968,
+  "footer": 1724,
+  "header": 1720,
+  "figure": 1504,
+  "figure_caption": 736,
+  "table": 616,
+  "table_caption": 328,
+  "page_number": 236,
+  "equation_isolated": 204,
+  "abandon": 108,
+  "text_mask": 64,
+  "table_footnote": 56,
+  "equation_caption": 44,
+  "figure_footnote": 40,
+  "page_footnote": 40,
+  "equation_explanation": 8,
+  "table_mask": 4
+ },
+ "layout_elements_total": 67132,
+ "root_files": [
+  {
+   "path": "MDPBench_public.json",
+   "size": 72958585,
+   "sha256": "9b5f0f233917f5ab6c83c55dd526f66c930414254079097477d2ec5572e450f3"
+  },
+  {
+   "path": "README.md",
+   "size": 28233,
+   "sha256": "924e8feb729fea7eccce8296ad5502345dd44dc2868a4c944efcbfdda8075af5"
+  },
+  {
+   "path": "eval.yaml",
+   "size": 1314,
+   "sha256": "539139db6e7953b7cb3e09b5d211430b1131da71b20cb5421e506b4672c482ab"
+  }
+ ]
+}

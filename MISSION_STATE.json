@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T10:28:00+08:00",
+  "updated_at": "2026-12-03T10:46:00+08:00",
   "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
   "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
   "stages": {
@@ -122,14 +122,9 @@
       "status": "running",
       "job_id": "pwsh-9707aec822634326",
       "started_at": "2026-12-03T10:11:35+08:00",
-      "out_dir": "predictions/vl18_rocm_full_1651"
-    },
-    {
-      "name": "mdpbench-provisioning",
-      "status": "running",
-      "data_dir": "C:/Users/AMD/Desktop/paddleocr/mdpbench",
-      "downloaded_bytes": 7734971350,
-      "files": 3049
+      "out_dir": "predictions/vl18_rocm_full_1651",
+      "observed_pages_at_10342026": 40,
+      "observed_rate_pages_per_min": 1.8
     }
   ],
   "blockers": [
@@ -138,10 +133,38 @@
     "Full run wall clock is content-dependent (20-48 h range); watchdog mitigates long-tail stalls but could drop pages that exceed the 20-minute stall budget."
   ],
   "next_actions": [
-    "Monitor full-1651 run; on completion build exact GT manifest and score all four metrics with Windows native CDM.",
+    "Monitor full-1651 run; on completion run scripts/finalize-full-run.ps1 (GT manifest, four-metric score, verify, evidence).",
     "Mark/retry any watchdog-failed pages and record them explicitly.",
-    "Finish MDPBench provisioning (official code + deps) and run the PaddleOCR-VL-1.8 baseline.",
+    "Run PaddleOCR-VL-1.8 inference over the 2,720 MDPBench pages (separate run), then non-CDM evaluation; integrate CDM afterwards.",
     "130-page stratified sample + CPU-vs-GPU quality comparison (VL08 next layer).",
     "Commit evidence and update docs/BENCHMARKS.md with the full-set result; keep the repo private until publication authorization."
-  ]
+  ],
+  "mdpbench": {
+    "status": "DATA_AND_CODE_READY_EVALUATION_NOT_RUN",
+    "data": {
+      "files": 2723,
+      "bytes": 7524743214,
+      "sha256_verified": "2723/2723",
+      "dataset_commit": "252df132fe1b418dbd5830515ef4b5a06fa7164f",
+      "pages": 2720,
+      "languages": 17,
+      "digital": 680,
+      "photographed": 2040
+    },
+    "code": {
+      "repo": "Yuliang-Liu/MultimodalOCR",
+      "commit": "5770b5c93855027207b3d6511f11d108853a18c3",
+      "files": 235
+    },
+    "evaluator": {
+      "non_cdm_smoke": "PASS (6-page demo subset, existing venv + lazy-import patch)",
+      "cdm_dependencies_missing": [
+        "Node.js",
+        "xeCJK",
+        "Source Han Sans SC",
+        "scikit-image"
+      ]
+    },
+    "next": "run PaddleOCR-VL-1.8 inference over 2,720 MDPBench pages after the OmniDocBench full run, then evaluate (prefer OmniDocBench CDM modules)"
+  }
 }
