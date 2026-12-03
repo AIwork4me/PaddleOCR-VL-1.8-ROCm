@@ -133,25 +133,31 @@ if (-not $MergeOnly) {
     }
 }
 
-# ---- merge attempts into OutDir -------------------------------------------------
+# ---- merge attempts into OutDir (cache ledgers once; O(n) not O(n^2)) ----
 $attemptDirs = @(Get-AttemptDirs)
+$attemptPageMaps = @()
+$attemptMdStems = @{}
+foreach ($d in $attemptDirs) {
+    $map = Read-LedgerPages $d
+    $attemptPageMaps += ,@($d, $map)
+    $stems = @{}
+    foreach ($mf in @(Get-ChildItem $d -File -Filter '*.md' -ErrorAction SilentlyContinue)) { $stems[$mf.BaseName] = $true }
+    $attemptMdStems[$d] = $stems
+}
 $pagesOut = [ordered]@{}
 $failedOut = @()
 foreach ($p in $allPages) {
     $stem = [System.IO.Path]::GetFileNameWithoutExtension($p)
     $found = $null
-    $info = $null
-    foreach ($d in $attemptDirs) {
-        $md = Join-Path $d ($stem + '.md')
-        if (Test-Path $md) { $found = $d; break }
-    }
+    foreach ($d in $attemptDirs) { if ($attemptMdStems[$d].ContainsKey($stem)) { $found = $d; break } }
     if ($found) {
         if ($found -ne $OutDir) { Copy-Item (Join-Path $found ($stem + '.md')) (Join-Path $OutDir ($stem + '.md')) -Force }
-        foreach ($d in $attemptDirs) {
-            $pages = Read-LedgerPages $d
-            if ($pages.ContainsKey($p)) { $info = $pages[$p]; $attemptDirOfPage = $d; break }
+        $info = $null
+        $attemptDirOfPage = $null
+        foreach ($pair in $attemptPageMaps) {
+            if ($pair[1].ContainsKey($p)) { $info = $pair[1][$p]; $attemptDirOfPage = $pair[0]; break }
         }
-        $pagesOut[$p] = [ordered]@{ status = 'ok'; seconds = $(if ($info) { $info.seconds } else { $null }); source = "attempt"; attempt_dir = $attemptDirOfPage }
+        $pagesOut[$p] = [ordered]@{ status = 'ok'; seconds = $(if ($info) { $info.seconds } else { $null }); source = 'attempt'; attempt_dir = $attemptDirOfPage }
     } else {
         $pagesOut[$p] = [ordered]@{ status = 'failed: watchdog'; seconds = $null; source = 'fresh' }
         $failedOut += $p

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T11:08:00+08:00",
+  "updated_at": "2026-12-04T06:05:00+08:00",
   "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
   "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
   "stages": {
@@ -98,23 +98,36 @@
           "simplified_chinese": 62,
           "mixed_and_other": 10
         },
-        "status": "selection fixed pre-inference; inference pending until the 1651-page run releases the GPU",
+        "status": "INFERENCE_RUNNING (job pwsh-2e592ec4eea64d6f)",
         "output_dir_eval_repo": "outputs/vl18/VL08-strat130/selection"
       },
       "next": "run 130-page inference after full 1651 completes, then CPU-vs-GPU quality comparison"
     },
     "VL09_full_1651": {
-      "status": "IN_PROGRESS",
-      "run": {
-        "out_dir": "predictions/vl18_rocm_full_1651",
-        "page_list": "tmp/vl18-full-pages.txt",
-        "watchdog_job": "pwsh-9707aec822634326",
+      "status": "INFERENCE_DONE_SCORING_IN_PROGRESS",
+      "inference": {
+        "selected_pages": 1651,
+        "md_files": 1651,
+        "ok": 1651,
+        "empty_predictions": 3,
+        "empty_gt_correct": 2,
+        "genuine_empty_failures": 1,
+        "failed_page": "notes_f7f010b78016aeebd76e56d9283eb67f_5.png",
         "started_at": "2026-12-03T10:11:35+08:00",
-        "stall_minutes": 20,
-        "max_new_tokens": 0,
-        "observed_throughput_pages_per_min": 1.5,
-        "estimated_hours": "17-40"
-      }
+        "finished_at": "2026-12-04T05:54:12+08:00",
+        "wall_hours": 19.7,
+        "mean_seconds_per_page": 42.7,
+        "mode": "GPU_HYBRID",
+        "fingerprint": "5f466fc15c8fa8c8d024d57b3cd7509a80d4cd5079c1b2b5b222b37d3f2230f7",
+        "watchdog_attempts": 2,
+        "watchdog_note": "attempt1 stopped at page 1631; attempt2 completed the remaining 20/21 pages; PowerShell watchdog O(n^2) merge was fixed after this run and the merge was applied by a Python rescue merge (all 1651 md, ledger and schema-v2 stats rebuilt; 1 genuine empty prediction remains for retry)"
+      },
+      "scoring": {
+        "status": "RUNNING",
+        "finalize_job": "pwsh-672b6299714c4e54",
+        "evidence_dir": "outputs/vl18/VL09"
+      },
+      "next": "retry the single empty notes page after scoring; if successful re-run scoring, otherwise report as 1 failed page (coverage 0.99939 > 0.998)"
     },
     "VL10_official_score_alignment": {
       "status": "NOT_RUN",

@@ -57,7 +57,7 @@ function Invoke-Step([string] $name, [string] $workdir, [scriptblock] $block) {
         } finally { Pop-Location }
     } catch {
         Write-Host ("ERROR: " + $_.Exception.Message) -ForegroundColor Red
-        Set-Content -LiteralPath $log -Value ($_.Exception.Message) -Encoding UTF8 -Append
+        Add-Content -LiteralPath $log -Value ($_.Exception.Message) -Encoding UTF8
         $code = 1
     }
     $script:results[$name] = $code
@@ -71,7 +71,7 @@ Invoke-Step -name "01-hash-prediction-tree" -workdir $EvalRepo -block {
     & $python "scripts\hash_prediction_tree.py" --manifest $manifest --pred-dir $PredictionDir --out (Join-Path $EvidenceDir "prediction-tree.json")
 }
 Invoke-Step -name "02-validate-predictions" -workdir $EvalRepo -block {
-    & $python "scripts\validate_predictions.py" --img-dir $images --pred-dir $PredictionDir --min-coverage $MinCoverage
+    & $python "scripts\validate_predictions.py" --manifest $manifest --pred-dir $PredictionDir --min-coverage $MinCoverage
 }
 Invoke-Step -name "03-score-cdm" -workdir $EvalRepo -block {
     & powershell -ExecutionPolicy Bypass -File "eval-infra\03-scoring\score.ps1" -Config $Config -PredictionDir $PredictionDir

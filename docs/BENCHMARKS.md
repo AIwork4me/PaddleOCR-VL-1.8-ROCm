@@ -26,7 +26,7 @@ not leaderboard claims.
 |---|---|---|---|---|---|
 | smoke-10 (PPT-only, existing) | 10 | **0.000554** | **0.0** | n/a (0 samples) | n/a (0 samples) |
 | **representative-10 (four metrics, PASS)** | 10 | **0.007012** | **0.149708** | **96.98** (0.9698 raw) | **99.77** (0.9977 raw) |
-| full 1,651 | 1,651 | not run | not run | not run | not run |
+| full 1,651 (inference done, scoring) | 1,651 | pending | pending | pending | pending |
 
 Representative-10 details: official default config (`max_new_tokens=0`), GPU_HYBRID
 strictly proven, 10/10 PASS with zero timeouts/errors, wall clock 895 s
@@ -76,3 +76,19 @@ CDM > 0.85 (raw 0-1 scale). Reference PaddleOCR-VL-1.6 local results: text
   text/formula/table task scores x100, with digital/photo/language breakdowns),
   so cross-benchmark numbers are not directly comparable.
 - See `benchmarks/mdpbench/README.md`.
+
+### Full 1,651-page inference (2026-12-04)
+
+- Completed: **1,651/1,651 Markdown predictions** (GPU_HYBRID, official default
+  config, 19.7 h wall, mean 42.7 s/page, fingerprint 5f466fc15c8f).
+- 3 empty predictions: 2 are **correct empty-GT pages** (colorful textbook
+  figure pages); 1 (`notes_f7f010b78016aeebd76e56d9283eb67f_5`) is a genuine
+  empty output and is pending retry / will be reported as the single failed
+  page (coverage 0.99939 > 0.998 gate).
+- Watchdog: attempt 1 stopped after page 1631 (process exit); attempt 2
+  completed the remaining pages. The PowerShell watchdog's merge loop was
+  O(n^2) and did not finish, so the two attempts were merged deterministically
+  by a Python rescue merge (all 1,651 md + ledger + schema-v2 `_run_stats.json`
+  rebuilt, 0 missing). The watchdog merge loop is fixed in
+  `scripts/run-adapter-with-watchdog.ps1` for future runs.
+- Full four-metric scoring is running (Windows native CDM, full denominator).
