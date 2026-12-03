@@ -66,6 +66,15 @@ accept it for genuinely empty-GT pages.
 - Source: PaddleX `develop_zjy` @ d4536289 + two local patches; PaddleOCR
   `feat/paddleocr-vl-1.8` @ 6d014128fa. See `locks/SOURCE_LOCK.json`.
 
+## Reference and qualification helpers
+
+- `configs/PaddleOCR-VL-1.8.cpu_reference.yaml` runs the same official pipeline
+  with both models on CPU (Transformers engine, float32) for GPU-vs-CPU parity
+  checks: `run_adapter.py --template PaddleOCR-VL-1.8.cpu_reference.yaml --mode CPU_REFERENCE`.
+- `scripts/run-six-task-probe.ps1` (repository root) runs the six region tasks
+  (OCR / table / formula / chart / spotting / seal) through `vlm_probe.py` and
+  records per-task text, tokens, latency and device placement (VL04 evidence).
+
 ## Status / limitations
 
 - 10-page PPT smoke: 10/10 PASS, reproducible byte-for-byte; scored text
