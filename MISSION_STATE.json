@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T10:46:00+08:00",
+  "updated_at": "2026-12-03T11:00:00+08:00",
   "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
   "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
   "stages": {
@@ -73,10 +73,11 @@
       ]
     },
     "VL08_smoke_stratified": {
-      "status": "PASS_SMOKE",
+      "status": "PASS_SMOKE; STRATIFIED_SAMPLE_SELECTED",
       "evidence": [
         "evidence/vl08-rep10/",
-        "docs/vl08-representative-smoke-2026-12-03.md"
+        "docs/vl08-representative-smoke-2026-12-03.md",
+        "benchmarks/omnidocbench/strat130-2026-12-03/selection.json"
       ],
       "metrics": {
         "text_edit_dist": 0.0070116559,
@@ -85,7 +86,22 @@
         "formula_cdm": 0.9977037037,
         "overall_notebook": 98.6826174323
       },
-      "next": "130-page stratified + CPU/GPU quality comparison"
+      "stratified_130": {
+        "selected_pages": 130,
+        "pages_sha256": "see selection.json",
+        "composition": {
+          "equation_hard": 14,
+          "layout_hard": 13,
+          "table_hard": 13,
+          "v1_5": 90,
+          "english": 58,
+          "simplified_chinese": 62,
+          "mixed_and_other": 10
+        },
+        "status": "selection fixed pre-inference; inference pending until the 1651-page run releases the GPU",
+        "output_dir_eval_repo": "outputs/vl18/VL08-strat130/selection"
+      },
+      "next": "run 130-page inference after full 1651 completes, then CPU-vs-GPU quality comparison"
     },
     "VL09_full_1651": {
       "status": "IN_PROGRESS",
@@ -165,6 +181,12 @@
         "scikit-image"
       ]
     },
-    "next": "run PaddleOCR-VL-1.8 inference over 2,720 MDPBench pages after the OmniDocBench full run, then evaluate (prefer OmniDocBench CDM modules)"
+    "next": "run PaddleOCR-VL-1.8 inference over 2,720 MDPBench pages after the OmniDocBench full run, then evaluate (prefer OmniDocBench CDM modules)",
+    "evaluation_readiness": {
+      "status": "IN_PROGRESS (subagent mdpbench-eval, task-6)",
+      "plan": "dedicated venv .venv-mdpbench; non-CDM re-validation on official demo predictions; CDM via adapted OmniDocBench patched modules (preferred) or portable Node/xeCJK/SourceHanSans",
+      "inference_launcher": "scripts/run-mdpbench-inference.ps1 (watchdog over 2,720 fixed pages; run after OmniDocBench full run)",
+      "page_list": "mdpbench/manifests/mdpbench-pages.txt (2,720 lines, BOM-free)"
+    }
   }
 }

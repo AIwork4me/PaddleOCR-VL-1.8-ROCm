@@ -33,6 +33,14 @@ VL00-VL12 plan.
 - **MDPBench provisioning is DONE** (2026-12-03): 2,723/2,723 files sha256
   verified (7.52 GB), official code at commit 5770b5c, non-CDM evaluator smoke
   passed; CDM dependency gaps documented. See `benchmarks/mdpbench/`.
+- **130-page stratified OmniDocBench sample is fixed pre-inference** (2026-12-03):
+  14 equation_hard + 13 layout_hard + 13 table_hard + 90 v1.5 pages;
+  58 English / 62 Simplified Chinese / 10 mixed+trad+other; seed and per-stratum
+  SHA-256 recorded in `benchmarks/omnidocbench/strat130-2026-12-03/`. Inference
+  is queued behind the 1,651-page run (single GPU).
+- **MDPBench evaluation environment** is being prepared in an isolated venv
+  (non-CDM re-validation + CDM path decision); the 2,720-page MDPBench
+  inference can be launched later with `scripts/run-mdpbench-inference.ps1`.
 - Mission state is tracked in the repository root `MISSION_STATE.json`.
 
 When the full run finishes, `scripts/finalize-full-run.ps1` performs the whole
