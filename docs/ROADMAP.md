@@ -20,6 +20,18 @@ VL00-VL12 plan.
 | VL11 performance & stability | PARTIAL | baseline documented in docs/PERFORMANCE.md; batching is currently inert; long-run stability pending |
 | VL12 clean-room reproduction / audit / RC | NOT_RUN | docs, negative tests, evidence pack, release gate |
 
+## In flight (2026-12-03)
+
+- **Full 1,651-page inference** running in the background
+  (`predictions/vl18_rocm_full_1651`, watchdog job `pwsh-9707aec822634326`,
+  started 10:11 local, official defaults, 20-minute stall watchdog). Observed
+  early throughput about 1.5 pages/min -> estimated 17-40 h. Source page list:
+  `tmp/vl18-full-pages.txt`; per-attempt logs live in the run directory.
+- **MDPBench provisioning**: 7.73 GB / 3,049 files downloaded into
+  `C:/Users/AMD/Desktop/paddleocr/mdpbench/data` (public images + GT), official
+  evaluation code and dependency audit in progress.
+- Mission state is tracked in the repository root `MISSION_STATE.json`.
+
 ## Immediate plan
 
 1. P0: commit everything; finalize model/source locks; add hard per-page timeout;

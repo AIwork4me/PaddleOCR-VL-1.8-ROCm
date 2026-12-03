@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-03T10:28:00+08:00",
+  "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
+  "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
+  "stages": {
+    "VL00_contract_freeze": {
+      "status": "PARTIAL",
+      "evidence": [
+        "locks/SOURCE_LOCK.json",
+        "locks/MODEL_LOCK.json"
+      ],
+      "missing": [
+        "upstream-lock integration",
+        "PUBLICATION_POLICY"
+      ]
+    },
+    "VL01_rocm_environment": {
+      "status": "GO",
+      "evidence": [
+        "evidence/vl01/torch-ops.json",
+        "evidence/vl01/verify-rocm-2026-12-03.json",
+        "scripts/verify-rocm.ps1"
+      ]
+    },
+    "VL02_official_cpu_reference": {
+      "status": "PARTIAL",
+      "evidence": [
+        "outputs/vl18/VL02/cpu-paddle-demo (eval repo)"
+      ],
+      "missing": [
+        "fixed sample matrix",
+        "transformers CPU reference"
+      ]
+    },
+    "VL03_layout_v4_gpu": {
+      "status": "NO_GO",
+      "note": "layout on Paddle CPU; GPU layout routes not attempted"
+    },
+    "VL04_vlm_rocm": {
+      "status": "PARTIAL",
+      "evidence": [
+        "evidence/vl04/*",
+        "evidence/vl08-rep10/inference/backend-proof.json"
+      ],
+      "missing": [
+        "six-task matrix",
+        "KV cache/profiler",
+        "long generation analysis"
+      ]
+    },
+    "VL05_official_pipeline": {
+      "status": "PARTIAL",
+      "evidence": [
+        "evidence/vl05/backend_proof.vl05-hybrid-demo.json",
+        "evidence/vl08-rep10/inference/backend-proof.json"
+      ],
+      "note": "GPU_HYBRID only; GPU_FULL_CORE unavailable on Windows"
+    },
+    "VL06_feature_completeness": {
+      "status": "NOT_RUN"
+    },
+    "VL07_adapter_profile": {
+      "status": "PARTIAL",
+      "evidence": [
+        "adapters/paddleocr-vl-1.8/",
+        "configs/omnidocbench/",
+        "profiles/omnidocbench/"
+      ],
+      "missing": [
+        "reproduce.ps1 native-CDM dispatch",
+        "upstream profile registration"
+      ]
+    },
+    "VL08_smoke_stratified": {
+      "status": "PASS_SMOKE",
+      "evidence": [
+        "evidence/vl08-rep10/",
+        "docs/vl08-representative-smoke-2026-12-03.md"
+      ],
+      "metrics": {
+        "text_edit_dist": 0.0070116559,
+        "reading_order_edit_dist": 0.1497076023,
+        "table_teds": 0.9697864752,
+        "formula_cdm": 0.9977037037,
+        "overall_notebook": 98.6826174323
+      },
+      "next": "130-page stratified + CPU/GPU quality comparison"
+    },
+    "VL09_full_1651": {
+      "status": "IN_PROGRESS",
+      "run": {
+        "out_dir": "predictions/vl18_rocm_full_1651",
+        "page_list": "tmp/vl18-full-pages.txt",
+        "watchdog_job": "pwsh-9707aec822634326",
+        "started_at": "2026-12-03T10:11:35+08:00",
+        "stall_minutes": 20,
+        "max_new_tokens": 0,
+        "observed_throughput_pages_per_min": 1.5,
+        "estimated_hours": "17-40"
+      }
+    },
+    "VL10_official_score_alignment": {
+      "status": "NOT_RUN",
+      "note": "no public PaddleOCR-VL-1.8 OmniDocBench/MDPBench score exists"
+    },
+    "VL11_performance_stability": {
+      "status": "PARTIAL",
+      "evidence": [
+        "docs/PERFORMANCE.md",
+        "scripts/run-adapter-with-watchdog.ps1"
+      ],
+      "note": "watchdog validated with fake-adapter stall scenario; batching inert (PaddleX forces batch=1)"
+    },
+    "VL12_clean_room_audit_rc": {
+      "status": "NOT_RUN"
+    }
+  },
+  "current_jobs": [
+    {
+      "name": "full-1651-inference",
+      "status": "running",
+      "job_id": "pwsh-9707aec822634326",
+      "started_at": "2026-12-03T10:11:35+08:00",
+      "out_dir": "predictions/vl18_rocm_full_1651"
+    },
+    {
+      "name": "mdpbench-provisioning",
+      "status": "running",
+      "data_dir": "C:/Users/AMD/Desktop/paddleocr/mdpbench",
+      "downloaded_bytes": 7734971350,
+      "files": 3049
+    }
+  ],
+  "blockers": [
+    "No public official PaddleOCR-VL-1.8 benchmark score; cannot align to an official number (VL10 remains PENDING).",
+    "Layout model cannot run on GPU on Windows (no Paddle ROCm build); GPU_FULL_CORE not achievable.",
+    "Full run wall clock is content-dependent (20-48 h range); watchdog mitigates long-tail stalls but could drop pages that exceed the 20-minute stall budget."
+  ],
+  "next_actions": [
+    "Monitor full-1651 run; on completion build exact GT manifest and score all four metrics with Windows native CDM.",
+    "Mark/retry any watchdog-failed pages and record them explicitly.",
+    "Finish MDPBench provisioning (official code + deps) and run the PaddleOCR-VL-1.8 baseline.",
+    "130-page stratified sample + CPU-vs-GPU quality comparison (VL08 next layer).",
+    "Commit evidence and update docs/BENCHMARKS.md with the full-set result; keep the repo private until publication authorization."
+  ]
+}
