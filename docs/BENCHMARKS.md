@@ -14,9 +14,11 @@ not leaderboard claims.
   ImageMagick 7 and the TeX Live bundled Ghostscript 10.08 are installed. A
   real CDM smoke gives F1=1.0 for identical ASCII and CJK formulas, F1=0.875
   for a near-miss formula, and color renders (96/129 colors, not grayscale).
-- Remaining infrastructure gap: TeX Live/ImageMagick are not on PATH;
-  `scripts/enable-cdm-path.ps1` fixes this. WSL is not installed, so the WSL
-  CDM path is unavailable and the native Windows CDM path is used.
+- The former infrastructure gap (TeX Live/ImageMagick not on PATH) was
+  **resolved on 2026-12-03**: `scripts/enable-cdm-path.ps1` added both
+  directories to the User PATH and `verify-windows.ps1` now exits 0 with
+  identical-formula CDM F1=1.0 (evidence/cdm/). WSL is not installed, so the
+  native Windows CDM path is used.
 
 ### Results so far
 

@@ -1,0 +1,136 @@
+{
+  "python": "3.12.10",
+  "python_executable": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "env": {
+    "HSA_OVERRIDE_GFX_VERSION": null,
+    "HIP_VISIBLE_DEVICES": null,
+    "ROCR_VISIBLE_DEVICES": null,
+    "CUDA_VISIBLE_DEVICES": null,
+    "HIP_PATH": null,
+    "ROCM_PATH": null,
+    "HIP_PLATFORM": null,
+    "TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL": null
+  },
+  "distributions": {
+    "torch": {
+      "version": "2.9.1+rocm7.2.1",
+      "editable": false,
+      "direct_url": "file:///C:/Users/AMD/Desktop/paddleocr/wheelhouse-rocm-7.2.1/torch-2.9.1+rocm7.2.1-cp312-cp312-win_amd64.whl"
+    },
+    "torchvision": {
+      "version": "0.24.1+rocm7.2.1",
+      "editable": false,
+      "direct_url": "file:///C:/Users/AMD/Desktop/paddleocr/wheelhouse-rocm-7.2.1/torchvision-0.24.1+rocm7.2.1-cp312-cp312-win_amd64.whl"
+    },
+    "transformers": {
+      "version": "5.21.1",
+      "editable": false,
+      "direct_url": null
+    },
+    "paddlepaddle": {
+      "version": "3.3.1",
+      "editable": false,
+      "direct_url": null
+    },
+    "paddlex": {
+      "version": "3.8.0+gd45362897",
+      "editable": true,
+      "direct_url": "file:///C:/Users/AMD/Desktop/paddleocr/vl18-src/PaddleX"
+    },
+    "paddleocr": {
+      "version": "3.8.0+g6d014128f",
+      "editable": true,
+      "direct_url": "file:///C:/Users/AMD/Desktop/paddleocr/vl18-src/PaddleOCR"
+    },
+    "rocm-sdk-core": {
+      "version": "7.2.1",
+      "editable": false,
+      "direct_url": "file:///C:/Users/AMD/Desktop/paddleocr/wheelhouse-rocm-7.2.1/rocm_sdk_core-7.2.1-py3-none-win_amd64.whl"
+    },
+    "rocm-sdk-libraries-custom": {
+      "version": "7.2.1",
+      "editable": false,
+      "direct_url": "file:///C:/Users/AMD/Desktop/paddleocr/wheelhouse-rocm-7.2.1/rocm_sdk_libraries_custom-7.2.1-py3-none-win_amd64.whl"
+    }
+  },
+  "torch_version": "2.9.1+rocm7.2.1",
+  "torch_hip": "7.2.53211-158bd99533",
+  "torch_cuda": null,
+  "cuda_is_available": true,
+  "device": {
+    "name": "AMD Radeon(TM) 8060S Graphics",
+    "gcn_arch": "gfx1151",
+    "total_memory": 96062799872,
+    "multi_processor_count": 20,
+    "major": 11,
+    "minor": 5
+  },
+  "bf16_matmul": {
+    "max_abs_err": 0.24971771240234375,
+    "finite": true,
+    "out_device": "cuda:0"
+  },
+  "max_memory_allocated": 35127296,
+  "imports": {
+    "paddle": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Lib\\site-packages\\paddle\\__init__.py",
+    "paddlex": "C:\\Users\\AMD\\Desktop\\paddleocr\\vl18-src\\PaddleX\\paddlex\\__init__.py",
+    "paddleocr": "C:\\Users\\AMD\\Desktop\\paddleocr\\vl18-src\\PaddleOCR\\paddleocr\\__init__.py",
+    "transformers": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Lib\\site-packages\\transformers\\__init__.py"
+  },
+  "checks": [
+    {
+      "check": "torch_import",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "torch_is_rocm",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "cuda_api_available",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "gfx1151",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "hsa_override_empty",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "bf16_matmul_gpu",
+      "pass": true,
+      "detail": {
+        "max_abs_err": 0.24971771240234375
+      }
+    },
+    {
+      "check": "import_paddle",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "import_paddlex",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "import_paddleocr",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "import_transformers",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "verdict": "PASS"
+}

@@ -23,7 +23,7 @@ VL00-VL12 plan.
 ## Immediate plan
 
 1. P0: commit everything; finalize model/source locks; add hard per-page timeout;
-   enable CDM PATH and make `verify-windows.ps1` pass.
+   CDM PATH + `verify-windows.ps1` PASS (DONE 2026-12-03); wire evidence SHAs.
 2. P1: representative 10-page four-metric smoke -> record in BENCHMARKS.md;
    then 130-page stratified sample with CPU-vs-GPU quality comparison and
    throughput baseline (max_new_tokens / batching / resolution experiments).

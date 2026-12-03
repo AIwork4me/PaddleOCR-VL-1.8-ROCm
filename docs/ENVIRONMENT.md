@@ -64,6 +64,25 @@ defects:
    the same process had 28 numerically-correct GPU ops and a 544 MiB GPU
    allocation.
 
+## Verified gates (2026-12-03)
+
+```
+powershell -ExecutionPolicy Bypass -File scripts\verify-rocm.ps1 -VenvPath <venv>
+  -> VERIFY OK: GFX1151_PHYSICAL_ROCM runtime is available.
+     (torch ROCm + gfx1151 + bf16 GPU op + uv pip check + HSA empty at 3 scopes)
+
+powershell -ExecutionPolicy Bypass -File eval-infra\02-cdm-environment\verify-windows.ps1
+  -> VERIFY OK: Windows native CDM environment functional.
+     (kpsewhich/magick on PATH, TeX Live bundled Ghostscript found, identical-formula CDM F1=1.0)
+```
+
+Evidence: `evidence/vl01/verify-rocm-2026-12-03.json`,
+`evidence/cdm/verify-windows-2026-12-03.log`.
+
+The CDM tool directories were added to the **User PATH** with
+`scripts/enable-cdm-path.ps1` (reversible; new processes inherit it, so a
+long-lived parent shell may need the script's `-SessionOnly` mode).
+
 ## Known limitations
 
 - SDPA: only the MATH backend is available on this Windows ROCm build;

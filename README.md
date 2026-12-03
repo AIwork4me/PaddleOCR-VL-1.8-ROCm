@@ -18,7 +18,7 @@ OmniDocBench v1.6 and MDPBench evaluation glue.
 | VLM on GPU | **GO** (608 params `cuda:0` bf16) | same + `evidence/vl04/` |
 | Layout model on GPU | not available (Paddle CPU only on Windows) | GPU_HYBRID declared and enforced |
 | 10-page PPT smoke | **10/10 PASS**, byte-reproducible | `evidence/vl08/` |
-| OmniDocBench v1.6 dataset + Windows native CDM | **READY** (CDM only needs PATH) | `docs/BENCHMARKS.md` |
+| OmniDocBench v1.6 dataset + Windows native CDM | **READY - CDM gate PASS** | `evidence/cdm/verify-windows-2026-12-03.log` |
 | Representative 10-page four-metric smoke | **IN PROGRESS** | `docs/BENCHMARKS.md` |
 | Full 1,651-page OmniDocBench | not started (throughput work first) | `docs/PERFORMANCE.md` |
 | MDPBench | provisioning in progress | `benchmarks/mdpbench/README.md` |

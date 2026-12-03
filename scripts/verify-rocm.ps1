@@ -34,14 +34,23 @@ if ($OutFile) {
 }
 Check ($LASTEXITCODE -eq 0) "check_runtime.py verdict PASS (torch ROCm + gfx1151 + bf16 GPU op + imports)"
 
-$uv = Get-Command uv -ErrorAction SilentlyContinue
-if (-not $uv) {
+$uvExe = $null
+$uvCmd = Get-Command uv -ErrorAction SilentlyContinue
+if ($uvCmd) { $uvExe = $uvCmd.Source }
+if (-not $uvExe) {
     $known = Join-Path $env:LOCALAPPDATA "Microsoft\WinGet\Links\uv.exe"
-    if (Test-Path $known) { $uv = Get-Item $known }
+    if (Test-Path $known) { $uvExe = $known }
 }
-if ($uv) {
-    $check = & $uv.Source pip check --python $python 2>&1 | Out-String
-    Check ($LASTEXITCODE -eq 0) "uv pip check (dependency compatibility)"
+if ($uvExe) {
+    $previous = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
+    try {
+        $check = & $uvExe pip check --python $python 2>&1 | Out-String
+        $uvExit = $LASTEXITCODE
+    } finally {
+        $ErrorActionPreference = $previous
+    }
+    Check ($uvExit -eq 0) "uv pip check (dependency compatibility)"
 } else {
     Write-Host "WARN: uv not found; skipping uv pip check" -ForegroundColor Yellow
 }
