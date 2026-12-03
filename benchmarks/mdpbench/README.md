@@ -57,3 +57,29 @@ Full provisioning report: [`PROVISIONING.md`](PROVISIONING.md). Machine-readable
 download/verify reports). Working data/code lives outside this repository at
 `C:/Users/AMD/Desktop/paddleocr/mdpbench` (7.5 GB, not committed). Nothing here
 claims an MDPBench score yet; a separate 2,720-page inference run is required.
+## Evaluation readiness (2026-12-03): READY, inference pending
+
+An isolated evaluation environment and an official-flow evaluation wrapper are
+now in this directory, so a PaddleOCR-VL-1.8 MDPBench run can be scored as soon
+as its 2,720-page predictions exist.
+
+| Item | Result |
+|---|---|
+| Isolated venv | `mdpbench/.venv-mdpbench`, Python 3.11.18, 148 packages, `uv pip check` clean (freeze in `eval_manifests/venv_mdpbench_freeze.txt`) |
+| non-CDM re-validation | official demo predictions + 6-page GT subset: **Overall All 86.2 / Digit. 94.1 / Photo. 84.6** (bit-identical to the earlier smoke) |
+| CDM route | adapted **OmniDocBench patched CDM modules** (vendored under `vendor/omnidocbench_cdm`, Apache-2.0 + attribution): pdflatex + CJK(gkai) + ImageMagick 7 + TeX Live bundled Ghostscript; **no Node.js / xeCJK / Source Han Sans needed** |
+| CDM validation (4 real public GT formulas) | en_same 1.000, en_near 0.833, zh_cjk_same 1.000, zh_near 0.947 (4/4 PASS); grouped CDM All 0.9450 / Digit. 0.9735 / Photo. 0.9165 |
+| Runner | `run_eval.ps1 -Mode nocdm|cdm|full` (PYTHONUTF8 + CDM env checks, coverage check, result-dir isolation, run summary; fails on all-zero CDM) |
+| Configs | `configs/eval_nocdm.yaml.template`, `eval_cdm.yaml.template`, `eval_full.yaml.template` |
+| Manual | `README_EVAL.md` (commands, metrics semantics, pitfalls, full-run checklist) |
+
+Caveat: the Windows-native CDM renderer (pdflatex + CJK gkai + pure-Python
+tokenizer) is not bit-identical to the official leaderboard CDM stack
+(xelatex + xeCJK + Source Han Sans + Node), so formula scores are reported as
+`Windows-native CDM backend` rather than as leaderboard-comparable values. The
+OmniDocBench CDM integration test above shows same-formula F1=1.0 and
+near-miss <1, i.e. the metric is discriminative, not saturated.
+
+Next: after the OmniDocBench 1,651-page run releases the GPU, run
+`scripts/run-mdpbench-inference.ps1` (2,720 pages, watchdog) and then
+`run_eval.ps1 -Mode full` on the prediction directory.

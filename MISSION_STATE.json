@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T11:00:00+08:00",
+  "updated_at": "2026-12-03T11:08:00+08:00",
   "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
   "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
   "stages": {
@@ -183,10 +183,27 @@
     },
     "next": "run PaddleOCR-VL-1.8 inference over 2,720 MDPBench pages after the OmniDocBench full run, then evaluate (prefer OmniDocBench CDM modules)",
     "evaluation_readiness": {
-      "status": "IN_PROGRESS (subagent mdpbench-eval, task-6)",
-      "plan": "dedicated venv .venv-mdpbench; non-CDM re-validation on official demo predictions; CDM via adapted OmniDocBench patched modules (preferred) or portable Node/xeCJK/SourceHanSans",
-      "inference_launcher": "scripts/run-mdpbench-inference.ps1 (watchdog over 2,720 fixed pages; run after OmniDocBench full run)",
-      "page_list": "mdpbench/manifests/mdpbench-pages.txt (2,720 lines, BOM-free)"
+      "status": "READY",
+      "venv": "mdpbench/.venv-mdpbench (Python 3.11.18, 148 packages, uv pip check clean)",
+      "non_cdm_revalidation": {
+        "overall_all": 86.2,
+        "digit": 94.1,
+        "photo": 84.6,
+        "note": "bit-identical to earlier smoke"
+      },
+      "cdm_route": "vendored OmniDocBench patched CDM modules (no Node/xeCJK/SourceHanSans)",
+      "cdm_validation_4samples": {
+        "en_same": 1,
+        "en_near": 0.833,
+        "zh_cjk_same": 1,
+        "zh_near": 0.947,
+        "grouped_all": 0.945,
+        "grouped_digit": 0.9735,
+        "grouped_photo": 0.9165
+      },
+      "caveat": "Windows-native CDM backend not bit-comparable to official xelatex leaderboard stack",
+      "runner": "benchmarks/mdpbench/run_eval.ps1 -Mode nocdm|cdm|full",
+      "next": "run 2,720-page inference after OmniDocBench full run, then run_eval.ps1 -Mode full"
     }
   }
 }

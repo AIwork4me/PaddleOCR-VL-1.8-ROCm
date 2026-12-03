@@ -1,0 +1,15 @@
+# MDPBench CDM-only template (formula CDM; used for CDM validation runs).
+# Used by run_eval.ps1 -Mode cdm.  CDM needs the Windows-native bridge:
+#   python apply_cdm_patch.py
+end2end_eval:
+  metrics:
+    display_formula:
+      metric:
+        - CDM
+  dataset:
+    dataset_name: end2end_dataset
+    ground_truth:
+      data_path: '__GT_PATH__'
+    prediction:
+      data_path: '__PRED_DIR__'
+    match_method: quick_match

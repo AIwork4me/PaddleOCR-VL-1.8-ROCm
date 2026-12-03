@@ -1,0 +1,230 @@
+{
+  "generated_at": "2026-12-03T03:02:19.675546+00:00",
+  "task": "task-6: MDPBench evaluation environment and CDM path ready",
+  "root": "C:\\Users\\AMD\\Desktop\\paddleocr\\mdpbench",
+  "scope_note": "All artifacts are under mdpbench/; omnidocbench-amd-windows and PaddleOCR-VL-1.8-ROCm were not modified.",
+  "mdpbench_code": {
+    "repo": "Yuliang-Liu/MultimodalOCR",
+    "commit_sha": "5770b5c93855027207b3d6511f11d108853a18c3",
+    "commit_date": "2026-11-17T03:45:24Z",
+    "local_dir": "C:\\Users\\AMD\\Desktop\\paddleocr\\mdpbench\\code\\MultimodalOCR-5770b5c",
+    "file_count": 235
+  },
+  "patches": {
+    "lazy_imports_0001": {
+      "script": "apply_code_patches.py",
+      "applied": true
+    },
+    "windows_cdm_bridge_0002": {
+      "installer": "apply_cdm_patch.py",
+      "installer_sha256": "b75f2703397a81a6688341dd0ca0db8f15bedc5ea75c8e292f2daa08ef5d2a76",
+      "bridge_template": "cdm_support\\cdm_metric_bridge.py",
+      "bridge_sha256": "b3b8226389e461c7bd6f4e811b7a0d167422c20a43d7cbc40b937d4590966699",
+      "target": "code\\MultimodalOCR-5770b5c\\MDPBench\\metrics\\cdm_metric.py",
+      "target_sha256": "b3b8226389e461c7bd6f4e811b7a0d167422c20a43d7cbc40b937d4590966699",
+      "bridge_installed": true,
+      "worker_patch_installed": true,
+      "upstream_backup": "patches\\backup\\cdm_metric.orig.py"
+    }
+  },
+  "venv": {
+    "path": "C:\\Users\\AMD\\Desktop\\paddleocr\\mdpbench\\.venv-mdpbench\\Scripts\\python.exe",
+    "python_version": "Python 3.11.18",
+    "uv_version": "uv 0.13.12 (093e301bd 2026-12-01 x86_64-pc-windows-msvc)",
+    "package_count": 148,
+    "key_packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.0.5",
+      "scipy": "1.17.1",
+      "scikit-image": "0.26.0",
+      "Pillow": "12.1.1",
+      "lxml": "6.0.2",
+      "matplotlib": "3.11.1",
+      "PyYAML": "6.0.3",
+      "python-Levenshtein": "0.27.3",
+      "apted": "1.0.3",
+      "beautifulsoup4": "4.15.0",
+      "evaluate": "0.4.6",
+      "datasets": "5.2.0",
+      "pyarrow": "26.0.1",
+      "mmeval": "0.2.1",
+      "func-timeout": "4.3.5",
+      "tabulate": "0.9.0",
+      "tqdm": "4.67.1",
+      "loguru": "0.7.3",
+      "pylatexenc": "2.10",
+      "opencv-python-headless": "4.9.0.80",
+      "notebook": "7.6.5"
+    },
+    "pip_check_ok": true,
+    "freeze_file": "manifests\\venv_mdpbench_freeze.txt",
+    "freeze_sha256": "28b176fe4888abd46f6782333874b08eac9504010d6896c0fa047a30dc181287",
+    "deviations_from_official_requirements": {
+      "numpy": "2.4.6 (official pin <2.0.0; relaxed)",
+      "pandas": "3.0.5 (official pin ==2.0.3; relaxed)",
+      "matplotlib": "3.11.1 (official pin ==3.7.5; relaxed)",
+      "reason": "evaluate 0.4.6 -> datasets 5.2.0 -> pyarrow 26.0.1 requires NumPy >= 2; pyarrow 26 cannot import under numpy 1.26. The relaxed stack is the same one validated by the earlier 6-page non-CDM smoke run.",
+      "note": "opencv-python-headless 4.9.0.80 (official pin) is retained; cv2 does not import under NumPy 2 but is not used by the scoring path."
+    }
+  },
+  "cdm": {
+    "route": "a: reuse the patched OmniDocBench CDM modules (pdflatex + CJK/gkai; no Node.js / xeCJK / Source Han Sans)",
+    "vendor_dir": "vendor\\omnidocbench_cdm",
+    "vendor_files": {
+      "vendor\\omnidocbench_cdm\\__init__.py": "68e811584856d6e8f76e85cd5334553e7e7e34726c6d3ae680161f1f2d7476f5",
+      "vendor\\omnidocbench_cdm\\cdm.py": "f58dff04a5338900b515d8d27d7ca3315cf8bfeb5bbe802793d2306886d674cf",
+      "vendor\\omnidocbench_cdm\\modules\\__init__.py": "63d22e91037e0cb52adf79c2e3ed5bebaa07313679e907acc4fcc9e2715b421b",
+      "vendor\\omnidocbench_cdm\\modules\\latex2bbox_color.py": "da74f1114d8cc0c7722bda8251f356112ffff04a984e78ca11c8f76e2a513ba8",
+      "vendor\\omnidocbench_cdm\\modules\\latex_processor.py": "ceb5318df00229f6fcd98d7b22f5be4cc093d2210be8fab1276a9cb0d4a3a7d1",
+      "vendor\\omnidocbench_cdm\\modules\\latex_render_percentage.py": "9e78b22b6b0c62930636fdf30257fc59acf8ec4ea98864f4e4620b8cf034b091",
+      "vendor\\omnidocbench_cdm\\modules\\ransac.py": "400f77bca2a97a83025e43cdfb86ad728a93727cb580a35552a0646ccca4e71d",
+      "vendor\\omnidocbench_cdm\\modules\\texlive_env.py": "3aa2898041bea949ae0c0e930cdedfcd57bf30448d3a5c778640ba19ac38fd33",
+      "vendor\\omnidocbench_cdm\\modules\\tokenize_latex\\__init__.py": "af3ff1ca2c42bca219001d075160cda4f25854e2b0d5800761683fa95223ebd4",
+      "vendor\\omnidocbench_cdm\\modules\\tokenize_latex\\katex_nodes.py": "d26ed5c3f073139462396bf9e37199ba50e022e6136ca1dd7cc62ddb3da96e7d",
+      "vendor\\omnidocbench_cdm\\modules\\tokenize_latex\\katex_renderer.py": "3bbc7ba6f7625e5369e9e0cb165309aa3c11e5909613d4b0b6ef9885a00c8756",
+      "vendor\\omnidocbench_cdm\\modules\\tokenize_latex\\options.py": "16bfbb267391896fe52b2a7373016f1a23d8fe27ef8c1f4b1a8953cee2c1b74e",
+      "vendor\\omnidocbench_cdm\\modules\\tokenize_latex\\parse_guard.py": "7bae7409f4276351ded6609e67f7d51db93a31865d037fc179ff0354b7c13e8d",
+      "vendor\\omnidocbench_cdm\\modules\\tokenize_latex\\preprocess_formula.py": "6bf5d115a42a7edc3a9130dc99d159d76a8cef9403872a60b6efaf559daa8911",
+      "vendor\\omnidocbench_cdm\\modules\\tokenize_latex\\preprocess_tabular.py": "de5f8066a4203746466f9cc6b21941ac1a7303f86b0f43fc2caf8a1102191ee5",
+      "vendor\\omnidocbench_cdm\\modules\\tokenize_latex\\pylatexenc_to_katex.py": "359e0d69063c9f6791e8a0a908209bf69ec6545a618a3076837bed896b3072e4",
+      "vendor\\omnidocbench_cdm\\modules\\tokenize_latex\\pylatexenc_tokenizer.py": "be342c7536703f00e8c37803cad4eff58d843c3c0803202f0ec539cd19ed026f",
+      "vendor\\omnidocbench_cdm\\modules\\tokenize_latex\\tokenize_latex.py": "991d79dd676420b660325942029deeb03cd4feb045d52ad52b1ef1b79c6d28a4",
+      "vendor\\omnidocbench_cdm\\modules\\visual_matcher.py": "93034b1b428a6af3a0ad6670e412846998d941578bd0ce6fbb729bf34102d5de"
+    },
+    "attribution": "vendor\\ATTRIBUTION.md",
+    "license": "vendor\\LICENSE",
+    "source": {
+      "checkout": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\eval-infra\\01-omnidocbench\\OmniDocBench",
+      "commit": "c3e100b386d59b4ba1497786fb99b75220947c40",
+      "windows_patch": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\patches\\omnidocbench\\windows-cdm.patch",
+      "windows_patch_sha256": "e3f4b6ac5918f1400a2f7b993d94b79e19f305efc3e0e05fe3119b558cad1f41"
+    },
+    "runtime_dependencies": {
+      "texlive": "C:\\Users\\AMD\\texlive\\2026 (pdflatex + CJK/gkai; CJK.sty via kpsewhich)",
+      "ghostscript": "C:\\Users\\AMD\\texlive\\2026\\tlpkg\\tlgs\\bin (used by ImageMagick through build_tex_env PATH + GS_LIB)",
+      "imagemagick": "C:\\Users\\AMD\\Desktop\\paddleocr\\cdm-tools\\imagemagick (magick 7)",
+      "env": {
+        "CDM_TEXLIVE_ROOT": "C:\\Users\\AMD\\texlive\\2026",
+        "CDM_TEXLIVE_BIN": "C:\\Users\\AMD\\texlive\\2026\\bin\\windows",
+        "CDM_CJK_FONT": "gkai",
+        "MDPBENCH_CDM_WORKERS": "8 (default; Windows spawn friendly)"
+      }
+    },
+    "direct_module_test": {
+      "log": "logs\\eval_ready\\cdm\\direct_module_cdm_test.log",
+      "cases": []
+    }
+  },
+  "non_cdm_verification": {
+    "dataset": "6 demo pages (4 x ar_newspaper_21, 2 x fr_magazine_25) from MDPBench demo GT/预测; GT re-extracted from data/MDPBench_public.json",
+    "expected_prior_smoke": {
+      "overall_all": "86.2",
+      "overall_digit": "94.1",
+      "overall_photo": "84.6"
+    },
+    "observed": {
+      "overall_all": "86.2",
+      "overall_digit": "94.1",
+      "overall_photo": "84.6"
+    },
+    "match": true,
+    "run_folder": "logs\\eval_ready\\runs\\nocdm_6page_final",
+    "run_summary": "logs\\eval_ready\\runs\\nocdm_6page_final\\run_summary.json",
+    "pdf_validation_log": "logs\\eval_ready\\runs\\nocdm_6page_final\\pdf_validation.log",
+    "calculate_scores_log": "logs\\eval_ready\\runs\\nocdm_6page_final\\calculate_scores.log",
+    "metric_result": "logs\\eval_ready\\runs\\nocdm_6page_final\\preds_result\\preds_result_metric_result.json",
+    "metric_result_subset": {
+      "text_block": {
+        "Edit_dist": {
+          "ALL_page_avg": 0.12078942781434017,
+          "edit_whole": 0.16016952993971262
+        }
+      },
+      "reading_order": {
+        "Edit_dist": {
+          "ALL_page_avg": 0.2035876001393243,
+          "edit_whole": 0.20469798657718122
+        }
+      }
+    },
+    "per_language": {
+      "FR": 91.7,
+      "AR": 83.4
+    }
+  },
+  "cdm_validation": {
+    "description": "4 real MDPBench equations (2 identical -> F1~1, 2 one-token mutations -> F1<1), run through the official pdf_validation.py CDM path",
+    "set_dir": "logs\\eval_ready\\cdm",
+    "ground_truth": "logs\\eval_ready\\cdm\\gt_cdm_mini.json",
+    "case_metadata": "logs\\eval_ready\\cdm\\case_metadata.json",
+    "run_folder": "logs\\eval_ready\\runs\\cdm_4sample_final",
+    "run_summary": "logs\\eval_ready\\runs\\cdm_4sample_final\\run_summary.json",
+    "pass": true,
+    "failures": [],
+    "cases": [
+      {
+        "case_id": "en_same",
+        "image_path": "en_paper_11.jpg",
+        "expect": "same",
+        "observed_f1": 1.0
+      },
+      {
+        "case_id": "en_near",
+        "image_path": "en_paper_11_indoor_light_down.JPEG",
+        "expect": "near",
+        "observed_f1": 0.833
+      },
+      {
+        "case_id": "zh_cjk_same",
+        "image_path": "zh_textbook_30_indoor_light_oblique.JPEG",
+        "expect": "same",
+        "observed_f1": 1.0
+      },
+      {
+        "case_id": "zh_near",
+        "image_path": "zh_exampaper_33.jpg",
+        "expect": "near",
+        "observed_f1": 0.947
+      }
+    ],
+    "group_cdm": {
+      "all": 0.9450000000000001,
+      "digit": 0.9735,
+      "photo": 0.9165
+    },
+    "metric_result": "logs\\eval_ready\\runs\\cdm_4sample_final\\preds_cdm_result\\preds_cdm_result_metric_result.json"
+  },
+  "full_mode_smoke": {
+    "run_folder": "logs\\eval_ready\\runs\\full_4sample_final",
+    "overall_all": "94.5",
+    "overall_digit": "97.4",
+    "overall_photo": "91.6",
+    "cdm_all": "0.9450000000000001",
+    "note": "official full four-metric config on the 4-sample CDM set (no text/table elements in that set); proves the full template path executes."
+  },
+  "artifacts": {
+    "run_eval.ps1": "6f6f90bcaaaf9689484e6911bbc59a89555276bdc82a643c88facc4c2a12ca28",
+    "apply_cdm_patch.py": "b75f2703397a81a6688341dd0ca0db8f15bedc5ea75c8e292f2daa08ef5d2a76",
+    "cdm_support\\cdm_metric_bridge.py": "b3b8226389e461c7bd6f4e811b7a0d167422c20a43d7cbc40b937d4590966699",
+    "configs\\eval_nocdm.yaml.template": "ca948a96e2dc1cac14d340a393ce1170ba78ac88c4172d00e17ad294aabad0c6",
+    "configs\\eval_cdm.yaml.template": "4d8a1ef1120220a3a017c431d5fecde9c6bee16af5ebbe533af7a1b8b7c25e78",
+    "configs\\eval_full.yaml.template": "69cb6771c08d53eccc721712afeadb54f01c7b66486f64bc77398c7bbb72e633",
+    "tools\\build_cdm_validation_set.py": "5527170fc8d7ceb93d3645d5f82314ed12e50bd713dbdf288c6488d3af58c73f",
+    "tools\\check_cdm_validation.py": "d69da75d4f9e7e76eaf7aa1af00cb776eed6a3447061e93e99846e157c69f1b3",
+    "tools\\collect_venv_manifest.py": "7ef975ef4d9c9115fb6352736bde98c4b2b7a3cda5b117017ab20ae5970a5acc",
+    "manifests\\venv_mdpbench_freeze.txt": "28b176fe4888abd46f6782333874b08eac9504010d6896c0fa047a30dc181287",
+    "manifests\\venv_mdpbench_key_versions.json": "fc98507b73b2492e05f093b6ead61ec338077f34f64492bb00a6dcd9d3f58e02",
+    "logs\\eval_ready\\cdm\\gt_cdm_mini.json": "854a40a824565b3a51e05cb196ce058a19dfdd7a021a72ea7e2103e99b8629ea",
+    "logs\\eval_ready\\cdm\\case_metadata.json": "701559dcb8fd49897531b3eb840ddf3c94f51e8b7206f20f0bee974f135e9316",
+    "logs\\eval_ready\\cdm\\config_cdm_mini.yaml": "53acfa8edf2f60947b3755a7243ff5422955bb96c8e8c26e527048cb9f3b99a7"
+  },
+  "reproduce_commands": [
+    "mdpbench\\.venv-mdpbench\\Scripts\\python.exe apply_code_patches.py",
+    "mdpbench\\.venv-mdpbench\\Scripts\\python.exe apply_cdm_patch.py --check",
+    "powershell -ExecutionPolicy Bypass -File run_eval.ps1 -PredDir logs\\eval_ready\\nocdm\\preds -GtPath logs\\eval_ready\\nocdm\\gt_mini.json -Mode nocdm -RunName nocdm_6page_final",
+    "powershell -ExecutionPolicy Bypass -File run_eval.ps1 -PredDir logs\\eval_ready\\cdm\\preds_cdm -GtPath logs\\eval_ready\\cdm\\gt_cdm_mini.json -Mode cdm -RunName cdm_4sample_final",
+    "mdpbench\\.venv-mdpbench\\Scripts\\python.exe tools\\build_cdm_validation_set.py",
+    "mdpbench\\.venv-mdpbench\\Scripts\\python.exe tools\\check_cdm_validation.py --result-folder logs\\eval_ready\\runs\\cdm_4sample_final\\preds_cdm_result",
+    "mdpbench\\.venv-mdpbench\\Scripts\\python.exe tools\\collect_venv_manifest.py"
+  ]
+}

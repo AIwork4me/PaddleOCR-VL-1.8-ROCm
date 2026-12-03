@@ -62,6 +62,16 @@ CDM > 0.85 (raw 0-1 scale). Reference PaddleOCR-VL-1.6 local results: text
 - No PaddleOCR-VL-1.8 entry exists on the public leaderboard (PaddleOCR-VL-1.6
   Overall 78.9) -> this work will produce a new baseline, not a reproduction of
   a published official score.
+- **Evaluation environment is READY**: isolated Python 3.11 venv (148 packages),
+  non-CDM re-validation matches the official demo smoke exactly (Overall All
+  86.2 / Digit. 94.1 / Photo. 84.6), and CDM is integrated by adapting the
+  already-working OmniDocBench patched CDM modules (no Node.js/xeCJK needed).
+  Four real-formula CDM validation: en_same 1.000 / en_near 0.833 /
+  zh_cjk_same 1.000 / zh_near 0.947 (grouped All 0.9450). Caveat: formula
+  scores use a Windows-native CDM backend and are not bit-comparable with the
+  official leaderboard's xelatex stack; report with that qualifier.
+- Remaining: run the 2,720-page inference (queued after OmniDocBench full run),
+  then `benchmarks/mdpbench/run_eval.ps1 -Mode full`.
 - Metric aggregation differs from OmniDocBench (page-level mean of available
   text/formula/table task scores x100, with digital/photo/language breakdowns),
   so cross-benchmark numbers are not directly comparable.
