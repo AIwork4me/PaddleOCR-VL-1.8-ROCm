@@ -1,0 +1,52 @@
+# Benchmark status
+
+Updated 2026-12-03. No official PaddleOCR-VL-1.8 benchmark score has been
+published by the model owner; the numbers below are local engineering evidence,
+not leaderboard claims.
+
+## OmniDocBench v1.6
+
+### Infrastructure (ready)
+
+- Dataset: 1,651 images / 1,446,322,066 B, tree SHA-256 `11edca7c...`; GT
+  manifest SHA-256 `a45cd84b...`; `eval-infra/01-omnidocbench/verify.ps1` exit 0.
+- Windows-native CDM: patch fully applied (2 files / 7 hunks); TeX Live 2026,
+  ImageMagick 7 and the TeX Live bundled Ghostscript 10.08 are installed. A
+  real CDM smoke gives F1=1.0 for identical ASCII and CJK formulas, F1=0.875
+  for a near-miss formula, and color renders (96/129 colors, not grayscale).
+- Remaining infrastructure gap: TeX Live/ImageMagick are not on PATH;
+  `scripts/enable-cdm-path.ps1` fixes this. WSL is not installed, so the WSL
+  CDM path is unavailable and the native Windows CDM path is used.
+
+### Results so far
+
+| Run | Pages | text Edit-dist | reading-order Edit-dist | TEDS | CDM |
+|---|---|---|---|---|---|
+| smoke-10 (PPT-only, existing) | 10 | **0.000554** | **0.0** | n/a (0 samples) | n/a (0 samples) |
+| representative 10-page smoke (four metrics) | 10 | in progress | in progress | in progress | in progress |
+| full 1,651 | 1,651 | not run | not run | not run | not run |
+
+The PPT-only smoke is reproducible byte-for-byte (fingerprint
+`522d0f75cd19...`), but its page set is the first 10 filenames sorted
+alphabetically (all PPT2PDF / English / single-column / v1.5) and therefore
+contains no formula or table GT. It proves plumbing, not quality.
+
+### Targets for the representative / full runs
+
+Same acceptance thresholds as the repo's validated PaddleOCR-VL-1.6 baseline:
+text Edit-dist < 0.10, reading-order Edit-dist < 0.20, TEDS > 0.85,
+CDM > 0.85 (raw 0-1 scale). Reference PaddleOCR-VL-1.6 local results: text
+0.035251, RO 0.129328, TEDS 0.929792, CDM 0.965605 (full 1,651, 2026-08-06).
+
+## MDPBench
+
+- Public split 2,720 pages (17 languages, 680 digital + 2,040 photographed),
+  GT 69.6 MB, images 7.1 GB, official code MIT.
+- Status: **not started**; data/code provisioning in progress.
+- No PaddleOCR-VL-1.8 entry exists on the public leaderboard (PaddleOCR-VL-1.6
+  Overall 78.9) -> this work will produce a new baseline, not a reproduction of
+  a published official score.
+- Metric aggregation differs from OmniDocBench (page-level mean of available
+  text/formula/table task scores x100, with digital/photo/language breakdowns),
+  so cross-benchmark numbers are not directly comparable.
+- See `benchmarks/mdpbench/README.md`.

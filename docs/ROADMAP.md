@@ -1,0 +1,34 @@
+# Roadmap and mission status
+
+Mission: PaddleOCR-VL-1.8 Day-0 enablement on Windows + Radeon 8060S and full
+OmniDocBench v1.6 / MDPBench evaluation. Stage IDs follow the mission's
+VL00-VL12 plan.
+
+| Stage | Status (2026-12-03) | Next action |
+|---|---|---|
+| VL00 source/model/benchmark contract freeze | PARTIAL | finalize SOURCE_LOCK (done here), MODEL_LOCK hashes (done here), upstream-lock integration, MISSION_STATE |
+| VL01 Windows ROCm clean environment | GO (with gaps) | setup/verify/collect scripts now provided here; wire evidence SHAs |
+| VL02 official CPU reference pipeline | PARTIAL | fixed sample set, Transformers CPU reference, stage evidence |
+| VL03 PP-DocLayoutV4 GPU enablement | NO_GO (not started) | Transformers+ROCm / ONNX AMDGPU EP evaluation, warp capability verdict |
+| VL04 VLM ROCm enablement | PARTIAL | six-task matrix, KV cache, profiler, EOS/truncation, long generation |
+| VL05 official pipeline integration | PARTIAL | GPU_FULL_CORE unavailable; CLI/PDF/Word/entry points |
+| VL06 feature completeness | NOT_RUN | feature qualification matrix |
+| VL07 adapter & profile engineering | PARTIAL | adapter manifest/scripts done here; reproduce.ps1 native-CDM dispatch + profile integration |
+| VL08 smoke & stratified qualification | IN PROGRESS | representative 10-page four-metric smoke; then 130-page stratified quality/CPU-vs-GPU |
+| VL09 full 1,651-page evaluation | NOT_RUN | optimize throughput + hard timeouts, then full inference/scoring/evidence |
+| VL10 official score alignment / root cause | NOT_RUN | official VL-1.8 score not published; local baseline + gap analysis |
+| VL11 performance & stability | PARTIAL | baseline documented in docs/PERFORMANCE.md; batching is currently inert; long-run stability pending |
+| VL12 clean-room reproduction / audit / RC | NOT_RUN | docs, negative tests, evidence pack, release gate |
+
+## Immediate plan
+
+1. P0: commit everything; finalize model/source locks; add hard per-page timeout;
+   enable CDM PATH and make `verify-windows.ps1` pass.
+2. P1: representative 10-page four-metric smoke -> record in BENCHMARKS.md;
+   then 130-page stratified sample with CPU-vs-GPU quality comparison and
+   throughput baseline (max_new_tokens / batching / resolution experiments).
+3. P2: full 1,651-page inference (20-48 h) + full CDM/TEDS scoring + provenance
+   and evidence pack; compare with PaddleOCR-VL-1.6 local reference.
+4. P3: MDPBench provisioning, evaluation integration and VL-1.8 baseline.
+5. P4: documentation, negative tests, independent audit, release candidate;
+   publication only after model-owner authorization.

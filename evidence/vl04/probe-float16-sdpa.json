@@ -1,0 +1,45 @@
+{
+  "model_dir": "C:/Users/AMD/Desktop/paddleocr/vl18-models/PaddleOCR-VL-1.8_infer",
+  "model_class": "transformers.models.paddleocr_vl.modeling_paddleocr_vl.PaddleOCRVLForConditionalGeneration",
+  "torch": "2.9.1+rocm7.2.1",
+  "hip": "7.2.53211-158bd99533",
+  "device_arg": "cuda:0",
+  "device_name": "AMD Radeon(TM) 8060S Graphics",
+  "dtype": "float16",
+  "attn_implementation": "sdpa",
+  "config_attn_implementation": "sdpa",
+  "param_device_dtype_counts": {
+    "cuda:0|torch.float16": 608
+  },
+  "load_s": 3.4108126999344677,
+  "runs": [
+    {
+      "image": "C:/Users/AMD/Desktop/paddleocr/vl18-samples/paddleocr_vl_demo.png",
+      "task": "ocr",
+      "seconds": 77.61664610006846,
+      "prompt_tokens": 1234,
+      "new_tokens": 128,
+      "tokens_per_s": 1.649130778402535,
+      "hit_max_new_tokens": true,
+      "output_device": "cuda:0",
+      "pixel_values_device": "cuda:0",
+      "text": "助力双方交往 搭建友谊桥梁\n\n本报记者 沈小晓 任彦 黄培昭\n\n身着中国传统民族服装的厄立特里亚青年依次登台表演中国民族舞、现代舞、扇子舞等，曼妙的舞姿赢得现场观众阵阵掌声。这是日前厄立特里亚高等教育与研究院孔子学院（以下简称“厄特孔院”）举办“喜迎新年”中国歌舞比赛的场景。\n\n中国和厄立特里亚传统友谊深厚。近年来，在高质量共建“一带一路”框架下，中厄两国人文交流不断深化，互利合作的民意基础",
+      "repeat": 0
+    },
+    {
+      "image": "C:/Users/AMD/Desktop/paddleocr/vl18-samples/paddleocr_vl_demo.png",
+      "task": "ocr",
+      "seconds": 7.983373699942604,
+      "prompt_tokens": 1234,
+      "new_tokens": 128,
+      "tokens_per_s": 16.033321852504567,
+      "hit_max_new_tokens": true,
+      "output_device": "cuda:0",
+      "pixel_values_device": "cuda:0",
+      "text": "助力双方交往 搭建友谊桥梁\n\n本报记者 沈小晓 任彦 黄培昭\n\n身着中国传统民族服装的厄立特里亚青年依次登台表演中国民族舞、现代舞、扇子舞等，曼妙的舞姿赢得现场观众阵阵掌声。这是日前厄立特里亚高等教育与研究院孔子学院（以下简称“厄特孔院”）举办“喜迎新年”中国歌舞比赛的场景。\n\n中国和厄立特里亚传统友谊深厚。近年来，在高质量共建“一带一路”框架下，中厄两国人文交流不断深化，互利合作的民意基础",
+      "repeat": 1
+    }
+  ],
+  "max_memory_allocated": 5540914688,
+  "max_memory_reserved": 5670699008
+}

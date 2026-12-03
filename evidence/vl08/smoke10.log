@@ -1,0 +1,33 @@
+﻿Creating model: ('PP-DocLayoutV4', 'C:/Users/AMD/Desktop/paddleocr/vl18-models/PP-DocLayoutV4_infer', None)
+��Ϣ: ���ṩ��ģʽ�޷��ҵ��ļ���
+C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\.venv-vl18-rocm\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Creating model: ('PaddleOCR-VL-1.8-0.9B', 'C:/Users/AMD/Desktop/paddleocr/vl18-models/PaddleOCR-VL-1.8_infer', 'transformers')
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights:   1%|          | 7/608 [00:00<00:15, 39.10it/s]Loading weights:   2%|▏         | 11/608 [00:00<00:17, 33.79it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 1464.01it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[vl18] mode=GPU_HYBRID pages=10 init=9.2s fingerprint=522d0f75cd19
+C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\.venv-vl18-rocm\Lib\site-packages\transformers\integrations\sdpa_attention.py:174: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at C:\b\pytorch\aten\src\ATen\native\transformers\hip\sdp_utils.cpp:310.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+C:\Users\AMD\Desktop\paddleocr\omnidocbench-amd-windows\.venv-vl18-rocm\Lib\site-packages\transformers\integrations\sdpa_attention.py:174: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at C:\b\pytorch\aten\src\ATen\native\transformers\hip\sdp_utils.cpp:361.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+[vl18] 1/10 PPT_1001115_eng_page_003.png PASS 92.9s
+[vl18] 2/10 PPT_1001115_eng_page_005.png PASS 88.1s
+[vl18] 3/10 PPT_1001115_eng_page_011.png PASS 98.0s
+[vl18] 4/10 PPT_1001115_eng_page_015.png PASS 50.5s
+[vl18] 5/10 PPT_11.2013EvaluatingTraineeteacherproficiency_page_010.png PASS 95.2s
+[vl18] 6/10 PPT_11.2013EvaluatingTraineeteacherproficiency_page_029.png PASS 60.4s
+[vl18] 7/10 PPT_13 fallacies LALT2012_page_001.png PASS 65.1s
+[vl18] 8/10 PPT_13 fallacies LALT2012_page_009.png PASS 66.6s
+[vl18] 9/10 PPT_13 fallacies LALT2012_page_010.png PASS 104.1s
+[vl18] 10/10 PPT_1637904769_page_001.png PASS 74.0s
+{
+  "selected_pages": 10,
+  "ok": 10,
+  "fail": 0,
+  "newly_processed": 10,
+  "skipped_existing": 0
+}
+

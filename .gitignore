@@ -1,0 +1,33 @@
+# Python / venvs
+.venv*/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Machine-local runtime state
+.env.local
+logs/
+runtime/evidence/
+tmp/
+
+# Model weights and archives (never committed)
+models/
+*.safetensors
+*.pdiparams
+*.tar
+*.tar.gz
+*.7z
+*.whl
+*.gguf
+
+# Datasets and predictions
+data/
+datasets/
+predictions/
+outputs/
+benchmark-results/
+
+# Windows / editor
+Thumbs.db
+.DS_Store
+.vscode/

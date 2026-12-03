@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "engine": "paddleocr-vl-1.8-official",
+  "selected_pages": 10,
+  "count": 10,
+  "ok": 10,
+  "fail": 0,
+  "newly_processed": 10,
+  "skipped_existing": 0,
+  "pages": {
+    "PPT_1001115_eng_page_003.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 92.93,
+      "source": "fresh"
+    },
+    "PPT_1001115_eng_page_005.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 88.064,
+      "source": "fresh"
+    },
+    "PPT_1001115_eng_page_011.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 97.995,
+      "source": "fresh"
+    },
+    "PPT_1001115_eng_page_015.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 50.511,
+      "source": "fresh"
+    },
+    "PPT_11.2013EvaluatingTraineeteacherproficiency_page_010.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 95.229,
+      "source": "fresh"
+    },
+    "PPT_11.2013EvaluatingTraineeteacherproficiency_page_029.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 60.444,
+      "source": "fresh"
+    },
+    "PPT_13 fallacies LALT2012_page_001.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 65.057,
+      "source": "fresh"
+    },
+    "PPT_13 fallacies LALT2012_page_009.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 66.637,
+      "source": "fresh"
+    },
+    "PPT_13 fallacies LALT2012_page_010.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 104.149,
+      "source": "fresh"
+    },
+    "PPT_1637904769_page_001.png": {
+      "status": "ok",
+      "vl18_status": "PASS",
+      "seconds": 73.997,
+      "source": "fresh"
+    }
+  },
+  "failed_pages": [],
+  "invocations": [
+    {
+      "started_at": "2026-12-02T17:17:00",
+      "init_s": 9.21605239994824,
+      "observed_mode": "GPU_HYBRID",
+      "newly_processed": 10,
+      "skipped_existing": 0,
+      "failed": 0,
+      "ended_at": "2026-12-02T17:30:15"
+    }
+  ],
+  "fingerprint": "522d0f75cd194d5d3193d89d57af74eab9be680f666556299e136c1b22ab0373"
+}

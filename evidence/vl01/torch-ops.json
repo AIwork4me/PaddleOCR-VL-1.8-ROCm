@@ -1,0 +1,383 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch_version": "2.9.1+rocm7.2.1",
+  "torch_file": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Lib\\site-packages\\torch\\__init__.py",
+  "torch_version_hip": "7.2.53211-158bd99533",
+  "torch_version_cuda": null,
+  "cuda_is_available": true,
+  "device_count": 1,
+  "env_HSA_OVERRIDE_GFX_VERSION": null,
+  "ops": [
+    {
+      "op": "matmul",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.18531,
+      "out_device": "cuda:0",
+      "max_abs_err": 7.2479248046875e-05,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "matmul",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "seconds": 0.178191,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.0408477783203125,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "matmul",
+      "dtype": "torch.bfloat16",
+      "device": "cuda:0",
+      "seconds": 0.127048,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.316986083984375,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "conv2d",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.069562,
+      "out_device": "cuda:0",
+      "max_abs_err": 3.0517578125e-05,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "conv2d",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "seconds": 0.010485,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.07546806335449219,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "conv2d",
+      "dtype": "torch.bfloat16",
+      "device": "cuda:0",
+      "seconds": 0.012336,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.19298171997070312,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "softmax",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.125115,
+      "out_device": "cuda:0",
+      "max_abs_err": 3.725290298461914e-09,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "softmax",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "seconds": 0.00059,
+      "out_device": "cuda:0",
+      "max_abs_err": 2.0507723093032837e-05,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "softmax",
+      "dtype": "torch.bfloat16",
+      "device": "cuda:0",
+      "seconds": 0.000386,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.00013467296957969666,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "layer_norm",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.04758,
+      "out_device": "cuda:0",
+      "max_abs_err": 1.9073486328125e-06,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "layer_norm",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "seconds": 0.002616,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.0074062347412109375,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "layer_norm",
+      "dtype": "torch.bfloat16",
+      "device": "cuda:0",
+      "seconds": 0.002872,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.06287193298339844,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "rms_norm",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.39773,
+      "out_device": "cuda:0",
+      "max_abs_err": 1.9073486328125e-06,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "rms_norm",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "seconds": 0.003974,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.007354736328125,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "rms_norm",
+      "dtype": "torch.bfloat16",
+      "device": "cuda:0",
+      "seconds": 0.004218,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.06406307220458984,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "attention_manual",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.106453,
+      "out_device": "cuda:0",
+      "max_abs_err": 4.76837158203125e-07,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "attention_manual",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "seconds": 0.100804,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.0009165108203887939,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "attention_manual",
+      "dtype": "torch.bfloat16",
+      "device": "cuda:0",
+      "seconds": 0.081,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.00926518440246582,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "gather_scatter_add",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.102529,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.0,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "interpolate_bilinear",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.048416,
+      "out_device": "cuda:0",
+      "max_abs_err": 1.633167266845703e-05,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "interpolate_bilinear",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "seconds": 0.001251,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.0018687248229980469,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "grid_sample",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.045133,
+      "out_device": "cuda:0",
+      "max_abs_err": 2.384185791015625e-07,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "dynamic_shapes_matmul",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.142625,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.0009765625,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "torchvision_nms",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.567944,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.0,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "alloc_512MiB",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.03272,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.0,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "sdpa_MATH",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "seconds": 0.186178,
+      "out_device": "cuda:0",
+      "max_abs_err": 5.960464477539062e-07,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "sdpa_MATH",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "seconds": 0.005133,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.0013196468353271484,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "sdpa_MATH",
+      "dtype": "torch.bfloat16",
+      "device": "cuda:0",
+      "seconds": 0.004254,
+      "out_device": "cuda:0",
+      "max_abs_err": 0.009889110922813416,
+      "finite": true,
+      "pass": true
+    },
+    {
+      "op": "sdpa_EFFICIENT_ATTENTION",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "pass": false,
+      "error": "RuntimeError('No available kernel. Aborting execution.')"
+    },
+    {
+      "op": "sdpa_EFFICIENT_ATTENTION",
+      "dtype": "torch.bfloat16",
+      "device": "cuda:0",
+      "pass": false,
+      "error": "RuntimeError('No available kernel. Aborting execution.')"
+    },
+    {
+      "op": "sdpa_FLASH_ATTENTION",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "pass": false,
+      "error": "RuntimeError('No available kernel. Aborting execution.')"
+    },
+    {
+      "op": "sdpa_FLASH_ATTENTION",
+      "dtype": "torch.bfloat16",
+      "device": "cuda:0",
+      "pass": false,
+      "error": "RuntimeError('No available kernel. Aborting execution.')"
+    }
+  ],
+  "device": {
+    "name": "AMD Radeon(TM) 8060S Graphics",
+    "gcnArchName": "gfx1151",
+    "total_memory": 96062799872,
+    "multi_processor_count": 20,
+    "major": 11,
+    "minor": 5,
+    "uuid": "30303030-3031-3935-3030-303030303030"
+  },
+  "mem_get_info": {
+    "free": 95894831104,
+    "total": 96062799872
+  },
+  "torchvision_version": "0.24.1+rocm7.2.1",
+  "torchvision_file": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Lib\\site-packages\\torchvision\\__init__.py",
+  "sdpa_backends": {
+    "MATH[torch.float32]": true,
+    "MATH[torch.float16]": true,
+    "MATH[torch.bfloat16]": true,
+    "EFFICIENT_ATTENTION[torch.float16]": false,
+    "EFFICIENT_ATTENTION[torch.bfloat16]": false,
+    "FLASH_ATTENTION[torch.float16]": false,
+    "FLASH_ATTENTION[torch.bfloat16]": false
+  },
+  "loaded_hip_modules": [
+    {
+      "path": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Lib\\site-packages\\_rocm_sdk_core\\bin\\amd_comgr0702.dll",
+      "bytes": 110059008
+    },
+    {
+      "path": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Lib\\site-packages\\_rocm_sdk_core\\bin\\amdhip64_7.dll",
+      "bytes": 14823424
+    },
+    {
+      "path": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Lib\\site-packages\\_rocm_sdk_core\\bin\\hiprtc0702.dll",
+      "bytes": 1899008
+    },
+    {
+      "path": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Lib\\site-packages\\_rocm_sdk_libraries_custom\\bin\\hipblas.dll",
+      "bytes": 795648
+    },
+    {
+      "path": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Lib\\site-packages\\_rocm_sdk_libraries_custom\\bin\\rocblas.dll",
+      "bytes": 32820224
+    },
+    {
+      "path": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Lib\\site-packages\\_rocm_sdk_libraries_custom\\bin\\libhipblaslt.dll",
+      "bytes": 6122496
+    },
+    {
+      "path": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Lib\\site-packages\\_rocm_sdk_libraries_custom\\bin\\MIOpen.dll",
+      "bytes": 490892288
+    },
+    {
+      "path": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\.venv-vl18-rocm\\Lib\\site-packages\\_rocm_sdk_core\\bin\\rocm-openblas.dll",
+      "bytes": 11456000
+    }
+  ],
+  "max_memory_allocated": 570430464,
+  "failures": [],
+  "verdict": "GFX1151_PHYSICAL_ROCM_GO"
+}

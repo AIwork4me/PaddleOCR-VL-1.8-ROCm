@@ -1,0 +1,17 @@
+PaddleOCR-VL-1.8-ROCm -- Windows/ROCm enablement and benchmark integration for PaddleOCR-VL-1.8
+
+PUBLICATION STATUS: PRE-RELEASE / PRIVATE.
+PaddleOCR-VL-1.8 source, weights and documentation are pre-release materials.
+This repository is kept PRIVATE until the model owner authorizes public release.
+Model weights are NOT redistributed here. No published benchmark claims are made
+from this repository without the evidence pack referenced in docs/.
+
+Third-party components referenced (not vendored, except small patch files):
+- PaddleX (Apache-2.0), branch develop_zjy, commit d45362897373712a0beb7e2b764ee73d9c3863cc
+- PaddleOCR (Apache-2.0), branch feat/paddleocr-vl-1.8, commit 6d014128fa9f5bfd446e2e1e06b770eb257da1b0
+- OmniDocBench (Apache-2.0), opendatalab/OmniDocBench
+- MDPBench (MIT code, Apache-2.0 data), Yuliang-Liu/MultimodalOCR, Delores-Lin/MDPBench
+- PyTorch ROCm 7.2.1 Windows wheels (TheRock/ROCm), redistributed only via official channels
+
+The patch files under patches/paddlex/ are minimal source modifications derived from the
+Apache-2.0 PaddleX source; they are provided for reproducibility of the local evaluation only.

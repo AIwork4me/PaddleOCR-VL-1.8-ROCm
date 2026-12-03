@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "model_family": "PaddleOCR-VL-1.8",
+  "status": "PRE_RELEASE_LOCAL_ONLY",
+  "publication_policy": "PRIVATE_REPO_ONLY_UNTIL_MODEL_OWNER_AUTHORIZES_PUBLIC_RELEASE",
+  "note": "Archives are fetched from the official PaddleX BOS host referenced by the pre-release PaddleX branch. Bytes and Content-MD5 come from the server HEAD; SHA-256 was recorded from the first verified download (2026-12-02) and must be re-verified on every new machine.",
+  "archives": {
+    "paddleocr_vl_1_8": {
+      "file": "PaddleOCR-VL-1.8_infer.tar",
+      "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PaddleOCR-VL-1.8_infer.tar",
+      "bytes": 1930455040,
+      "content_md5_b64": "TmJGkHmklP7vaRL9SCwNHg==",
+      "sha256": "d005ad7aa332788b8d0b8ca9bba3a65d026f0a201abb8caf95f6a3dd2abea7b3",
+      "extract_dir": "PaddleOCR-VL-1.8_infer"
+    },
+    "pp_doclayout_v4": {
+      "file": "PP-DocLayoutV4_infer.tar",
+      "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-DocLayoutV4_infer.tar",
+      "bytes": 136847360,
+      "content_md5_b64": "1Vh+quzOUIX3b2BJTB6tyA==",
+      "sha256": "77ecec9d38126535936f73892fffd9dcc1c0a90ed86d8d1288c24c9017670618",
+      "extract_dir": "PP-DocLayoutV4_infer"
+    },
+    "doc_postprocess_models": {
+      "file": "PaddleOCR-VL-1.8-doc-postprocess-models.tar.gz",
+      "url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/PaddleX3.0/doc_postprocess/PaddleOCR-VL-1.8-doc-postprocess-models.tar.gz",
+      "bytes": 14150560,
+      "content_md5_b64": "61LHwww0DKswsQj5Zfaa9w==",
+      "sha256": "ee04367b724cae6bff928ea6cedcfd2516931132942646aaf336be004b182192",
+      "extract_dir": "PaddleOCR-VL-1.8-doc-postprocess-models"
+    }
+  }
+}

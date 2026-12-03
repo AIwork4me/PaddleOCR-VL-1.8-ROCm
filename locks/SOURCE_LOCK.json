@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-03T09:55:00+08:00",
+  "machine": "AMD Ryzen AI MAX+ PRO 395 / Radeon 8060S (gfx1151) / Windows 11 26200.9974",
+  "status": "PRE_RELEASE_LOCAL_ONLY",
+  "repositories": {
+    "PaddleX": {
+      "url": "https://github.com/scyyh11/PaddleX.git",
+      "branch": "develop_zjy",
+      "commit": "d45362897373712a0beb7e2b764ee73d9c3863cc",
+      "install": "editable",
+      "local_patches": [
+        {
+          "file": "patches/paddlex/0001-per-module-device-pin.patch",
+          "sha256": "e92d7027ea874cb5240edf779c1c393070755c704d96217cd91ecf54913101e9",
+          "files": [
+            "paddlex/inference/pipelines/base.py"
+          ]
+        },
+        {
+          "file": "patches/paddlex/0002-batched-prompt-left-padding.patch",
+          "sha256": "4fddd82958d0e981c7a1c812d1aed61fa8316729561cbcf54657011104de10c2",
+          "files": [
+            "paddlex/inference/models/doc_vlm/predictor.py"
+          ]
+        }
+      ]
+    },
+    "PaddleOCR": {
+      "url": "https://github.com/scyyh11/PaddleOCR.git",
+      "branch": "feat/paddleocr-vl-1.8",
+      "commit": "6d014128fa9f5bfd446e2e1e06b770eb257da1b0",
+      "install": "editable",
+      "local_patches": []
+    }
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "torch": "2.9.1+rocm7.2.1",
+    "torch_hip": "7.2.53211-158bd99533",
+    "torchvision": "0.24.1+rocm7.2.1",
+    "rocm_sdk": "7.2.1",
+    "paddlepaddle": "3.3.1 (CPU build)",
+    "paddlex": "3.8.0+gd45362897",
+    "paddleocr": "3.8.0+g6d014128f",
+    "transformers": "5.21.1"
+  },
+  "wheels": {
+    "wheelhouse": "wheelhouse-rocm-7.2.1/ (TheRock ROCm 7.2.1 Windows wheels, obtained from official AMD/TheRock release channel)",
+    "torch_wheel": "torch-2.9.1+rocm7.2.1-cp312-cp312-win_amd64.whl",
+    "torchvision_wheel": "torchvision-0.24.1+rocm7.2.1-cp312-cp312-win_amd64.whl",
+    "rocm_sdk_core": "rocm_sdk_core-7.2.1-py3-none-win_amd64.whl",
+    "rocm_sdk_libraries_custom": "rocm_sdk_libraries_custom-7.2.1-py3-none-win_amd64.whl",
+    "rocm_sdist": "rocm-7.2.1.tar.gz"
+  },
+  "datasets": {
+    "OmniDocBench_v1_6": {
+      "manifest_sha256": "a45cd84b04ad8b793e775089640e6b681209abea33ead54c1828ddca35fae496",
+      "image_tree_sha256": "11edca7c05b5e87cba3ac2b2a32765f944d79bb876924d3098104be44d70f0a6",
+      "files": 1651,
+      "bytes": 1446322066
+    },
+    "MDPBench_public_2026_03": {
+      "status": "NOT_PROVISIONED_LOCALLY_AT_2026-12-03",
+      "dataset": "HuggingFace Delores-Lin/MDPBench (apache-2.0, gated=False)",
+      "pages": 2720,
+      "languages": 17
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# OmniDocBench v1.6 fixed representative 10-page smoke with CDM for
+# PaddleOCR-VL-1.8 (Windows native CDM; no WSL).
+# Page set must be selected BEFORE inference and recorded with the run.
+# GT subset is generated with scripts/build_prediction_subset.py from the
+# prediction dir (page set is fixed by --page-list during inference).
+end2end_eval:
+  metrics:
+    text_block:      { metric: [Edit_dist] }
+    display_formula: { metric: [Edit_dist, CDM], cdm_workers: 2 }
+    table:           { metric: [TEDS, Edit_dist], teds_workers: 2 }
+    reading_order:   { metric: [Edit_dist] }
+  dataset:
+    dataset_name: end2end_dataset
+    ground_truth: { data_path: <REPO_ROOT>/eval-infra/01-omnidocbench/data/OmniDocBench_vl18_smoke_rep10.json }
+    prediction:   { data_path: <REPO_ROOT>/predictions/vl18_rocm_smoke_rep10 }
+    match_method: quick_match
+    match_workers: 1

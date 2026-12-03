@@ -1,0 +1,26 @@
+{
+  "contract_version": 1,
+  "name": "paddleocr-vl-1.8",
+  "maturity": "experimental",
+  "supported_platforms": [
+    "windows"
+  ],
+  "python_runtime_policy": "3.12 (isolated ROCm venv .venv-vl18-rocm; evaluation venv stays 3.11)",
+  "lifecycle": {
+    "install_deps": "adapters/paddleocr-vl-1.8/setup.ps1",
+    "inference_entrypoint": "adapters/paddleocr-vl-1.8/run_adapter.py",
+    "verify_script": "adapters/paddleocr-vl-1.8/verify.ps1",
+    "backend_proof_capable": true,
+    "resume_support": true
+  },
+  "output_contract": {
+    "markdown_per_page": true,
+    "utf8": true,
+    "stats_file": "_run_stats.json",
+    "atomic_writes": true
+  },
+  "required_env_vars": [
+    "VL18_MODELS_ROOT"
+  ],
+  "human_intervention_gates": []
+}

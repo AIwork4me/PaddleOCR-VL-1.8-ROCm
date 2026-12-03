@@ -1,0 +1,96 @@
+{
+    "text_block": {
+        "all": {
+            "Edit_dist": {
+                "ALL_page_avg": 0.000554016620498615,
+                "edit_whole": 0.0005561735261401557,
+                "edit_sample_avg": 0.0001512744875576734
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.000554016620498615,
+                "None": 0.000554016620498615,
+                "data_source: PPT2PDF": 0.000554016620498615,
+                "language: english": 0.000554016620498615,
+                "layout: single_column": 0.000554016620498615,
+                "subset: v1.5": 0.000554016620498615
+            }
+        }
+    },
+    "display_formula": {
+        "all": {
+            "Edit_dist": {
+                "ALL_page_avg": "NaN"
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {}
+    },
+    "table": {
+        "all": {
+            "TEDS": {},
+            "TEDS_structure_only": {},
+            "Edit_dist": {
+                "ALL_page_avg": "NaN"
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {},
+        "metric_debug": {
+            "TEDS": {
+                "stage": "TEDS",
+                "workers": 1,
+                "timeout_sec": 120.0,
+                "sample_count": 0,
+                "timeout_case_count": 0,
+                "timeout_cases": [],
+                "error_case_count": 0,
+                "error_cases": []
+            }
+        }
+    },
+    "reading_order": {
+        "all": {
+            "Edit_dist": {
+                "ALL_page_avg": 0.0,
+                "edit_whole": 0.0,
+                "edit_sample_avg": 0.0
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.0,
+                "None": 0.0,
+                "data_source: PPT2PDF": 0.0,
+                "language: english": 0.0,
+                "layout: single_column": 0.0,
+                "subset: v1.5": 0.0
+            }
+        }
+    },
+    "match_debug": {
+        "workers": 1,
+        "page_count": 10,
+        "quick_match_truncated_timeout_sec": 300,
+        "match_timeout_sec": 420,
+        "text_match_fallback_pages": {
+            "quick_match_timeout": [],
+            "page_timeout": []
+        },
+        "text_match_fallback_counts": {
+            "quick_match_timeout": 0,
+            "page_timeout": 0
+        }
+    }
+}

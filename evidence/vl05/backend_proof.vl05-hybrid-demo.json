@@ -1,0 +1,38 @@
+{
+  "layout": {
+    "present": true,
+    "class": "paddlex.inference.models.layout_analysis.predictor.LayoutAnalysisRunnerPredictor",
+    "model_name": "PP-DocLayoutV4",
+    "model_dir": "C:\\Users\\AMD\\Desktop\\paddleocr\\vl18-models\\PP-DocLayoutV4_infer",
+    "device": "cpu",
+    "engine_config": {
+      "device_type": "cpu",
+      "cpu_threads": 10,
+      "enable_cinn": false,
+      "mkldnn_cache_capacity": 10
+    },
+    "runner_class": "PaddleStaticRunner"
+  },
+  "vlm": {
+    "present": true,
+    "class": "paddlex.inference.models.doc_vlm.predictor.DocVLMTransformersPredictor",
+    "model_name": "PaddleOCR-VL-1.8-0.9B",
+    "model_dir": "C:\\Users\\AMD\\Desktop\\paddleocr\\vl18-models\\PaddleOCR-VL-1.8_infer",
+    "device": "gpu:0",
+    "engine_config": {
+      "dtype": "bfloat16",
+      "device_type": "gpu",
+      "device_id": 0,
+      "attn_implementation": "sdpa"
+    },
+    "infer_class": "transformers.models.paddleocr_vl.modeling_paddleocr_vl.PaddleOCRVLForConditionalGeneration",
+    "param_device_dtype_counts": {
+      "cuda:0|torch.bfloat16": 608
+    },
+    "torch_hip": "7.2.53211-158bd99533",
+    "gpu_name": "AMD Radeon(TM) 8060S Graphics",
+    "gpu_arch": "gfx1151"
+  },
+  "doc_postprocess_device": "cpu",
+  "observed_mode": "GPU_HYBRID"
+}

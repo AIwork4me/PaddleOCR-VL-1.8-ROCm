@@ -1,0 +1,66 @@
+{
+  "pages": 10,
+  "tree_sha256": "f6c670eb6ab7f05306374db0b22ae5c9d989595ca79aa1a200ca66f4b70714b7",
+  "entries": [
+    {
+      "image": "PPT_1001115_eng_page_003.png",
+      "stem": "PPT_1001115_eng_page_003",
+      "bytes": 139454,
+      "sha256": "6b91b8be02fd82b9ad9e52310644bed7af1e6cce12e18cb1b58fc1d5b70975d1"
+    },
+    {
+      "image": "PPT_1001115_eng_page_005.png",
+      "stem": "PPT_1001115_eng_page_005",
+      "bytes": 159864,
+      "sha256": "efc8a57ad3f1e250cf61b6740fabbe76ccf583f39b4baa97111b2a005e68974b"
+    },
+    {
+      "image": "PPT_1001115_eng_page_011.png",
+      "stem": "PPT_1001115_eng_page_011",
+      "bytes": 167716,
+      "sha256": "6269f3a6041f09e4d69029d21a8e52a45bcab7b1d2762b4f088729fa13fdb867"
+    },
+    {
+      "image": "PPT_1001115_eng_page_015.png",
+      "stem": "PPT_1001115_eng_page_015",
+      "bytes": 805791,
+      "sha256": "454b83bfc3c82073e282d1767361ed7eea88aa6ac7312cb42d4c671f0a9c9909"
+    },
+    {
+      "image": "PPT_11.2013EvaluatingTraineeteacherproficiency_page_010.png",
+      "stem": "PPT_11.2013EvaluatingTraineeteacherproficiency_page_010",
+      "bytes": 157230,
+      "sha256": "eec974d0546dcb2aaeb0d441c0131c68eb01cc0611a2e87febe638dcc2c081e3"
+    },
+    {
+      "image": "PPT_11.2013EvaluatingTraineeteacherproficiency_page_029.png",
+      "stem": "PPT_11.2013EvaluatingTraineeteacherproficiency_page_029",
+      "bytes": 114328,
+      "sha256": "dbeaf73292b948b705881254a85a853c7bf740ac80b849dc97417e9bd85dcff2"
+    },
+    {
+      "image": "PPT_13 fallacies LALT2012_page_001.png",
+      "stem": "PPT_13 fallacies LALT2012_page_001",
+      "bytes": 746231,
+      "sha256": "8d8818a721a0542c0c851e0a284f2b1c26748ecbed9f9209d031803823b4d4d4"
+    },
+    {
+      "image": "PPT_13 fallacies LALT2012_page_009.png",
+      "stem": "PPT_13 fallacies LALT2012_page_009",
+      "bytes": 757602,
+      "sha256": "5f925ad0d1c7c0505a933816677b4bce1ab88e90666df7f44258996850d8b957"
+    },
+    {
+      "image": "PPT_13 fallacies LALT2012_page_010.png",
+      "stem": "PPT_13 fallacies LALT2012_page_010",
+      "bytes": 1417362,
+      "sha256": "82fbcd4e5fdfe42ce877c7f1ea6fff9e6e91798e51dcc75475c72717b136559a"
+    },
+    {
+      "image": "PPT_1637904769_page_001.png",
+      "stem": "PPT_1637904769_page_001",
+      "bytes": 234339,
+      "sha256": "c983b0280fbc674dfccbd4741b67e73460ca134264cacc9a9075f7e23a68a9c0"
+    }
+  ]
+}

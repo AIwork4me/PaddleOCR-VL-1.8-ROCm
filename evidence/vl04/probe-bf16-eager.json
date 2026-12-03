@@ -1,0 +1,32 @@
+{
+  "model_dir": "C:/Users/AMD/Desktop/paddleocr/vl18-models/PaddleOCR-VL-1.8_infer",
+  "model_class": "transformers.models.paddleocr_vl.modeling_paddleocr_vl.PaddleOCRVLForConditionalGeneration",
+  "torch": "2.9.1+rocm7.2.1",
+  "hip": "7.2.53211-158bd99533",
+  "device_arg": "cuda:0",
+  "device_name": "AMD Radeon(TM) 8060S Graphics",
+  "dtype": "bfloat16",
+  "attn_implementation": "eager",
+  "config_attn_implementation": "eager",
+  "param_device_dtype_counts": {
+    "cuda:0|torch.bfloat16": 608
+  },
+  "load_s": 3.10097899986431,
+  "runs": [
+    {
+      "image": "C:/Users/AMD/Desktop/paddleocr/vl18-samples/paddleocr_vl_demo.png",
+      "task": "ocr",
+      "seconds": 86.71915410016663,
+      "prompt_tokens": 1234,
+      "new_tokens": 512,
+      "tokens_per_s": 5.904116631587579,
+      "hit_max_new_tokens": true,
+      "output_device": "cuda:0",
+      "pixel_values_device": "cuda:0",
+      "text": "助力双方交往 搭建友谊桥梁\n\n本报记者 沈小晓 任彦 黄培昭\n\n身着中国传统民族服装的厄立特里亚青年依次登台表演中国民族舞、现代舞、扇子舞等，曼妙的舞姿赢得现场观众阵阵掌声。这是日前厄立特里亚高等教育与研究院孔子学院（以下简称“厄特孔院”）举办“喜迎新年”中国歌舞比赛的场景。\n\n中国和厄立特里亚传统友谊深厚。近年来，在高质量共建“一带一路”框架下，中厄两国人文交流不断深化，互利合作的民意基础日益深厚。\n\n“学好中文，我们的未来不是梦”\n\n“鲜花曾告诉我你怎样走过，大地知道你心中的每一个角落……”厄立特里亚阿斯马拉大学综合楼二层，一阵优美的歌声在走廊里回响。循着熟悉的旋律轻轻推开一间教室的门，学生们正跟着老师学唱中文歌曲《同一首歌》。\n\n这是厄特孔院阿斯马拉大学教学点的一节中文歌曲课。为了让学生们更好地理解歌词，老师尤斯拉·穆罕默德萨尔·侯赛因逐字翻译和解释歌词。随着伴奏声响起，学生们边唱边随着节拍摇动身体，现场气氛热烈。\n\n“这是中文歌曲初级班，共有32人。学生大部分来自首都阿斯马拉的中小学，年龄最小的仅有6岁。”尤斯拉告诉记者。\n\n尤斯拉今年23岁，是厄立特里亚一所公立学校的艺术老师。她12岁开始在厄特孔院学习中文，在2017年第十届“汉语桥”世界中学生中文比赛中获得厄立特里亚赛区第一名，并同伴代表厄立特里亚前往中国参加决赛，获得团体优胜奖。2022年起，尤斯拉开始在厄特孔院兼职教授中文歌曲，每周末两个课时。“中国文化博大精深，我希望我的学生们能够通过中文歌曲更好地理解中国文化。”她说。\n\n“姐姐，你想去中国吗？”“非常想！我想去看故宫、爬长城。”尤斯拉的学生中有一对能歌善舞的姐妹，姐姐露娅今年15岁，妹妹莉娅14岁，两人都已在厄特孔院学习多年，中文说得格外流利。\n\n露娅对记者说：“这些年来，怀着对中文和中国文化的热爱，我们姐妹俩始终相互鼓励，",
+      "repeat": 0
+    }
+  ],
+  "max_memory_allocated": 5829679616,
+  "max_memory_reserved": 6826229760
+}
