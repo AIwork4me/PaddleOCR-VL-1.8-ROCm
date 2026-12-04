@@ -178,10 +178,12 @@ $stats = [ordered]@{
     watchdog = [ordered]@{ stall_minutes = $StallMinutes; max_new_tokens = $MaxNewTokens; attempts = $attempts.Count; failed_pages = $failedOut }
 }
 $statsPath = Join-Path $OutDir '_run_stats.json'
-Set-Content -LiteralPath $statsPath -Value ($stats | ConvertTo-Json -Depth 8) -Encoding UTF8
+$utf8NoBom2 = New-Object System.Text.UTF8Encoding($false)
+[System.IO.File]::WriteAllText($statsPath, ($stats | ConvertTo-Json -Depth 8), $utf8NoBom2)
 $evDir = ($OutDir.TrimEnd('\') + '__evidence')
 New-Item -ItemType Directory -Force -Path $evDir | Out-Null
-Set-Content -LiteralPath (Join-Path $evDir 'watchdog-summary.json') -Value (([ordered]@{ attempts = $attempts; failed_pages = $failedOut; stall_minutes = $StallMinutes; max_new_tokens = $MaxNewTokens } | ConvertTo-Json -Depth 8)) -Encoding UTF8
+$summaryPath = Join-Path $evDir 'watchdog-summary.json'
+[System.IO.File]::WriteAllText($summaryPath, ([ordered]@{ attempts = $attempts; failed_pages = $failedOut; stall_minutes = $StallMinutes; max_new_tokens = $MaxNewTokens } | ConvertTo-Json -Depth 8), $utf8NoBom2)
 Write-Host ""
 Write-Host ("Merged {0}/{1} pages into {2}; failed={3}" -f ($allPages.Count - $failedOut.Count), $allPages.Count, $OutDir, $failedOut.Count) -ForegroundColor Green
 if ($failedOut.Count -gt 0) { Write-Host ("Failed pages: " + ($failedOut -join ', ')) -ForegroundColor Yellow; exit 2 }

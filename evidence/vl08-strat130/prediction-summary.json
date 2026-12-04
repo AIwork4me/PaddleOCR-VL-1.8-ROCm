@@ -1,0 +1,18 @@
+{
+  "expected": 130,
+  "manifest_unique_stems": 130,
+  "markdown_files": 130,
+  "valid": 130,
+  "empty_gt_valid": 0,
+  "missing": [],
+  "invalid": [],
+  "unexpected": [],
+  "failed_pages": [],
+  "known_allowed_failures": [],
+  "unknown_failures": [],
+  "recovered_known_failures": [],
+  "coverage": 1.0,
+  "selected_pages": 130,
+  "prediction_tree_sha256": "7141c1bb6fc5771f03cdcaa6921d540885d17f46be8e08c63984af8fe2afcb8a",
+  "verdict": "pass"
+}

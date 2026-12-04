@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:45:00+08:00",
+  "updated_at": "2026-12-04T09:18:00+08:00",
   "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
   "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
   "stages": {
@@ -87,19 +87,19 @@
         "overall_notebook": 98.6826174323
       },
       "stratified_130": {
-        "selected_pages": 130,
-        "pages_sha256": "see selection.json",
-        "composition": {
-          "equation_hard": 14,
-          "layout_hard": 13,
-          "table_hard": 13,
-          "v1_5": 90,
-          "english": 58,
-          "simplified_chinese": 62,
-          "mixed_and_other": 10
+        "status": "PASS",
+        "pages": 130,
+        "valid": 130,
+        "failed": 0,
+        "metrics": {
+          "text_edit_dist": 0.0432413127712736,
+          "reading_order_edit_dist": 0.165834063026771,
+          "table_teds": 0.970616340133044,
+          "display_formula_cdm": 0.987062992125984
         },
-        "status": "INFERENCE_RUNNING (job pwsh-2e592ec4eea64d6f)",
-        "output_dir_eval_repo": "outputs/vl18/VL08-strat130/selection"
+        "thresholds_pass": true,
+        "evidence": "evidence/vl08-strat130/",
+        "note": "hard-subset enriched sample; not a full-set quality estimate"
       },
       "next": "run 130-page inference after full 1651 completes, then CPU-vs-GPU quality comparison"
     },
