@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T16:10:00+08:00",
+  "updated_at": "2026-12-04T22:35:00+08:00",
   "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
   "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
   "stages": {
@@ -242,13 +242,17 @@
       "next": "run 2,720-page inference after OmniDocBench full run, then run_eval.ps1 -Mode full"
     },
     "inference": {
-      "status": "RUNNING_OPTIMIZED",
-      "pages_done_at_1608": 649,
+      "status": "RUNNING",
+      "pages_done": 1217,
       "pages_total": 2720,
-      "scheduling": "single process, page list ordered by image file size ascending (smallest first; ultra-heavy 15-43MB pages last), watchdog stall 8 min",
-      "observed_rate_last_9min": "4 pages/min (small images)",
-      "eta": "~9-24 hours depending on image-size mix",
-      "note": "parallel 2-4 processes were slower due to GPU contention; single process is fastest"
+      "languages_complete": [
+        "en",
+        "zh"
+      ],
+      "rate_pages_per_min": 1.5,
+      "eta_hours": "15-17",
+      "scheduling": "single process; digital pages first, then photographed pages by image size ascending; 6-min stall watchdog; 17-page blocklist for pathological long-generation pages",
+      "record": "benchmarks/mdpbench/INFERENCE_RUN_2026-12-04.md"
     },
     "partial_evaluation": {
       "status": "PREPARED",
