@@ -63,7 +63,7 @@ function Read-LedgerPages([string] $dir) {
 function Get-AttemptDirs {
     $dirs = @()
     if (Test-Path $OutDir) { $dirs += $OutDir }
-    $dirs += @(Get-ChildItem $OutDir -Directory -Filter 'attempt*' -ErrorAction SilentlyContinue | Sort-Object Name | ForEach-Object { $_.FullName })
+    $dirs += @(Get-ChildItem $OutDir -Directory -Filter 'attempt*' -ErrorAction SilentlyContinue | Where-Object { $_.Name -notlike '*__*' } | Sort-Object Name | ForEach-Object { $_.FullName })
     return $dirs
 }
 
@@ -79,7 +79,7 @@ if (-not $MergeOnly) {
         foreach ($k in $pages.Keys) { $existingStems[[System.IO.Path]::GetFileNameWithoutExtension($k)] = $true }
     }
     $remaining = @($allPages | Where-Object { -not $existingStems.ContainsKey([System.IO.Path]::GetFileNameWithoutExtension($_)) })
-    $usedNumbers = @(Get-ChildItem $OutDir -Directory -Filter "attempt*" -ErrorAction SilentlyContinue | ForEach-Object { [int]($_.Name -replace "attempt", "") })
+    $usedNumbers = @(Get-ChildItem $OutDir -Directory -Filter "attempt*" -ErrorAction SilentlyContinue | Where-Object { $_.Name -notlike "*__*" } | ForEach-Object { [int]($_.Name -replace "attempt", "") })
     $attemptIndex = 1
     if ($usedNumbers.Count -gt 0) { $attemptIndex = ($usedNumbers | Measure-Object -Maximum).Maximum + 1 }
     elseif ($remaining.Count -lt $allPages.Count) { $attemptIndex = 2 }
