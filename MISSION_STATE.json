@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:18:00+08:00",
+  "updated_at": "2026-12-04T16:10:00+08:00",
   "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
   "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
   "stages": {
@@ -240,6 +240,26 @@
       "caveat": "Windows-native CDM backend not bit-comparable to official xelatex leaderboard stack",
       "runner": "benchmarks/mdpbench/run_eval.ps1 -Mode nocdm|cdm|full",
       "next": "run 2,720-page inference after OmniDocBench full run, then run_eval.ps1 -Mode full"
+    },
+    "inference": {
+      "status": "RUNNING_OPTIMIZED",
+      "pages_done_at_1608": 649,
+      "pages_total": 2720,
+      "scheduling": "single process, page list ordered by image file size ascending (smallest first; ultra-heavy 15-43MB pages last), watchdog stall 8 min",
+      "observed_rate_last_9min": "4 pages/min (small images)",
+      "eta": "~9-24 hours depending on image-size mix",
+      "note": "parallel 2-4 processes were slower due to GPU contention; single process is fastest"
+    },
+    "partial_evaluation": {
+      "status": "PREPARED",
+      "helper": "benchmarks/mdpbench/tools/build_prediction_subset.py",
+      "runner": "scripts/finalize-mdpbench.ps1",
+      "plan": "if full coverage is not reached, merge completed predictions, build the exact GT subset, run the official evaluator (full mode incl. CDM) and report coverage explicitly",
+      "last_subset_test": {
+        "predictions": 608,
+        "coverage": 0.2235,
+        "languages": 17
+      }
     }
   }
 }
