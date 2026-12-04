@@ -15,8 +15,8 @@ VL00-VL12 plan.
 | VL06 feature completeness | NOT_RUN | feature qualification matrix |
 | VL07 adapter & profile engineering | PARTIAL | adapter manifest/scripts done here; reproduce.ps1 native-CDM dispatch + profile integration |
 | VL08 smoke & stratified qualification | **PASS (rep-10 four-metric)** | next: 130-page stratified sample + CPU-vs-GPU quality comparison |
-| VL09 full 1,651-page evaluation | NOT_RUN | optimize throughput + hard timeouts, then full inference/scoring/evidence |
-| VL10 official score alignment / root cause | NOT_RUN | official VL-1.8 score not published; local baseline + gap analysis |
+| VL09 full 1,651-page evaluation | **PASS (local baseline)** | text 0.0297 / RO 0.1161 / TEDS 95.95 / CDM 98.31; 1650/1651 valid (1 known failure); see docs/VL09_FULL1651_BENCHMARK_2026-12-04.md |
+| VL10 official score alignment / root cause | **PARTIAL (PENDING official)** | official VL-1.8 no published score; local baseline beats VL-1.6 on all four metrics (+delta table in report) |
 | VL11 performance & stability | PARTIAL | baseline documented in docs/PERFORMANCE.md; batching is currently inert; long-run stability pending |
 | VL12 clean-room reproduction / audit / RC | NOT_RUN | docs, negative tests, evidence pack, release gate |
 

@@ -20,7 +20,7 @@ OmniDocBench v1.6 and MDPBench evaluation glue.
 | 10-page PPT smoke | **10/10 PASS**, byte-reproducible | `evidence/vl08/` |
 | OmniDocBench v1.6 dataset + Windows native CDM | **READY - CDM gate PASS** | `evidence/cdm/verify-windows-2026-12-03.log` |
 | Representative 10-page four-metric smoke | **PASS** - text 0.0070 / RO 0.1497 / TEDS 96.98 / CDM 99.77 | `docs/vl08-representative-smoke-2026-12-03.md` |
-| Full 1,651-page OmniDocBench | not started (throughput work first) | `docs/PERFORMANCE.md` |
+| Full 1,651-page OmniDocBench | **PASS** - text 0.0297 / RO 0.1161 / TEDS 95.95 / CDM 98.31 | `docs/VL09_FULL1651_BENCHMARK_2026-12-04.md` |
 | MDPBench | provisioning in progress | `benchmarks/mdpbench/README.md` |
 
 Detailed stage-by-stage mission status: `docs/ROADMAP.md`. Latest progress review:

@@ -26,7 +26,7 @@ not leaderboard claims.
 |---|---|---|---|---|---|
 | smoke-10 (PPT-only, existing) | 10 | **0.000554** | **0.0** | n/a (0 samples) | n/a (0 samples) |
 | **representative-10 (four metrics, PASS)** | 10 | **0.007012** | **0.149708** | **96.98** (0.9698 raw) | **99.77** (0.9977 raw) |
-| full 1,651 (inference done, scoring) | 1,651 | pending | pending | pending | pending |
+| **full 1,651 (PASS)** | 1,651 | **0.029693** | **0.116099** | **95.9490** | **98.3123** |
 
 Representative-10 details: official default config (`max_new_tokens=0`), GPU_HYBRID
 strictly proven, 10/10 PASS with zero timeouts/errors, wall clock 895 s
@@ -91,4 +91,22 @@ CDM > 0.85 (raw 0-1 scale). Reference PaddleOCR-VL-1.6 local results: text
   by a Python rescue merge (all 1,651 md + ledger + schema-v2 `_run_stats.json`
   rebuilt, 0 missing). The watchdog merge loop is fixed in
   `scripts/run-adapter-with-watchdog.ps1` for future runs.
-- Full four-metric scoring is running (Windows native CDM, full denominator).
+- Full four-metric scoring is **done** (Windows native CDM, full denominator).
+
+**Full OmniDocBench v1.6 result (1,651-page denominator):**
+
+| Metric | Raw | Reported | Threshold | Verdict | Denominator |
+|---|---:|---:|---|---|---:|
+| Text Edit-distance | 0.029693 | 2.9693 | < 0.10 | PASS | 1557 |
+| Reading-order Edit-distance | 0.116099 | 11.6099 | < 0.20 | PASS | 1638 |
+| Table TEDS | 0.959490 | 95.9490 | > 85 | PASS | 458 |
+| Formula CDM | 0.983123 | 98.3123 | > 85 | PASS | 313 pages / 2352 samples |
+
+Strict prediction gate: valid 1650/1651, failed 1 (known allowed:
+`notes_f7f010b78016aeebd76e56d9283eb67f_5`, model returned empty for non-empty
+GT), unknown failures 0, coverage 0.9994 >= 0.998 -> PASS. Compared with the
+repo's validated PaddleOCR-VL-1.6 full-set reference (text 0.035251 / RO
+0.129328 / TEDS 92.9792 / CDM 96.5605), PaddleOCR-VL-1.8 improves all four
+metrics on the same machine and harness. Full report:
+`docs/VL09_FULL1651_BENCHMARK_2026-12-04.md`; evidence:
+`evidence/vl09-full1651/`.

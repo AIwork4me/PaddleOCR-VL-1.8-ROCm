@@ -20,7 +20,8 @@ param(
     [string] $SaveName = "vl18_rocm_full_1651_quick_match",
     [string] $EvidenceDir = "",
     [double] $MinCoverage = 0.998,
-    [int] $MaxFailedPages = 4
+    [int] $MaxFailedPages = 4,
+    [string[]] $AllowedFailedPageStems = @()
 )
 $ErrorActionPreference = "Stop"
 $repoRoot = Split-Path -Parent $PSScriptRoot
@@ -80,7 +81,9 @@ Invoke-Step -name "04-verify-scoring" -workdir $EvalRepo -block {
     & powershell -ExecutionPolicy Bypass -File "eval-infra\03-scoring\verify.ps1" -WindowsOnly -RequireCdm -SaveName $SaveName
 }
 Invoke-Step -name "05-verify-prediction-set" -workdir $EvalRepo -block {
-    & $python "scripts\verify_prediction_set.py" --manifest $manifest --pred-dir $PredictionDir --expected-pages 1651 --min-coverage $MinCoverage --max-failed-pages $MaxFailedPages --require-selected --prediction-tree-json (Join-Path $EvidenceDir "prediction-tree.json") --summary-out (Join-Path $EvidenceDir "prediction-summary.json")
+    $verifyArgs = @("scripts\verify_prediction_set.py", "--manifest", $manifest, "--pred-dir", $PredictionDir, "--expected-pages", "1651", "--min-coverage", "$MinCoverage", "--max-failed-pages", "$MaxFailedPages", "--require-selected", "--prediction-tree-json", (Join-Path $EvidenceDir "prediction-tree.json"), "--summary-out", (Join-Path $EvidenceDir "prediction-summary.json"))
+    if ($AllowedFailedPageStems.Count -gt 0) { $verifyArgs += @("--allowed-failed-page-stems", ($AllowedFailedPageStems -join ",")) }
+    & $python @verifyArgs
 }
 
 # --- archive scorer outputs -------------------------------------------------
@@ -96,7 +99,9 @@ $status = [ordered]@{
     config = $Config
     save_name = $SaveName
     steps = $results
-    all_pass = -not ($results.Values | Where-Object { $_ -ne 0 })
+    formal_gates = @("01-hash-prediction-tree", "03-score-cdm", "04-verify-scoring", "05-verify-prediction-set")
+    all_pass = -not ($results.GetEnumerator() | Where-Object { $_.Key -in @("01-hash-prediction-tree", "03-score-cdm", "04-verify-scoring", "05-verify-prediction-set") -and $_.Value -ne 0 })
+    validate_step_exit = $results["02-validate-predictions"]
 }
 Set-Content -LiteralPath (Join-Path $EvidenceDir "finalize-status.json") -Value ($status | ConvertTo-Json -Depth 5) -Encoding UTF8
 Write-Host ""

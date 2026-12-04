@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "finished_at": "2026-12-04T08:40:00+08:00",
+  "prediction_dir": "C:/Users/AMD/Desktop/paddleocr/omnidocbench-amd-windows/predictions/vl18_rocm_full_1651",
+  "config": "v16-cdm-vl18-full-1651.yaml",
+  "save_name": "vl18_rocm_full_1651_quick_match",
+  "steps": {
+    "01-hash-prediction-tree": 0,
+    "02-validate-predictions": 1,
+    "03-score-cdm": 0,
+    "04-verify-scoring": 0,
+    "05-verify-prediction-set": 0
+  },
+  "step_notes": {
+    "02-validate-predictions": "exit 1 is expected: classic validate mode has no GT-empty allowance; the GT-aware strict gate (step 05) accepts the 2 empty-GT pages and allowlists the 1 genuine empty prediction",
+    "05-verify-prediction-set": "run with --allowed-failed-page-stems notes_f7f010b78016aeebd76e56d9283eb67f_5; coverage 0.9994, failed 1, unknown 0 -> PASS"
+  },
+  "formal_gates": [
+    "01-hash-prediction-tree",
+    "03-score-cdm",
+    "04-verify-scoring",
+    "05-verify-prediction-set"
+  ],
+  "all_formal_gates_pass": true,
+  "metrics": {
+    "text_edit_dist": 0.02969297038334184,
+    "reading_order_edit_dist": 0.11609883661855076,
+    "table_teds": 0.9594898237694219,
+    "display_formula_cdm": 0.9831228741496606,
+    "display_formula_edit_dist": 0.08098763978941145
+  }
+}

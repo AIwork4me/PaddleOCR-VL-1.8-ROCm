@@ -1,0 +1,24 @@
+{
+  "expected": 1651,
+  "manifest_unique_stems": 1651,
+  "markdown_files": 1651,
+  "valid": 1650,
+  "empty_gt_valid": 2,
+  "missing": [],
+  "invalid": [
+    "notes_f7f010b78016aeebd76e56d9283eb67f_5.md (empty, GT non-empty)"
+  ],
+  "unexpected": [],
+  "failed_pages": [
+    "notes_f7f010b78016aeebd76e56d9283eb67f_5"
+  ],
+  "known_allowed_failures": [
+    "notes_f7f010b78016aeebd76e56d9283eb67f_5"
+  ],
+  "unknown_failures": [],
+  "recovered_known_failures": [],
+  "coverage": 0.999394,
+  "selected_pages": 1651,
+  "prediction_tree_sha256": "aeaaee5fcdf6720a94b741daaec54a58c8762ef9ed5deb78685f4fefc1158467",
+  "verdict": "pass"
+}
