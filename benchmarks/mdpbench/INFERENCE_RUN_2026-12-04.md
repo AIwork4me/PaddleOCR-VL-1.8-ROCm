@@ -1,6 +1,6 @@
 # MDPBench 2,720-page adaptation and inference run (2026-12-04)
 
-Status: **in progress** (this file is updated as the run advances).
+Status: **stopped at 2,546/2,720 pages (93.6% coverage)** on 2026-12-05 17:15; official evaluation completed at 17:48 (see docs/VL09_MDPBENCH_BENCHMARK_2026-12-05.md).
 
 ## Goal
 
@@ -57,9 +57,10 @@ zh-CHT    36/160
 TOTAL 1217 / 2720
 ```
 
-At the time of writing: 1,217/2,720 pages have predictions; en and zh are
-complete (160/160 each); the remaining languages are partially complete.
-Estimated remaining wall time: ~15-17 h.
+Final: 2,546/2,720 pages (93.6%) evaluated; 174 photographed pages were skipped
+as pathological (3-minute no-progress stall, default token budget). Official
+result: overall 91.3 (digit 93.5 / photo 90.6), text 93.23, formula 81.88,
+TEDS 72.76, CDM 90.60. en and zh complete; all 17 languages represented.
 
 ## Scoring plan
 

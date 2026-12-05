@@ -1,0 +1,40 @@
+{
+  "gt_total_pages": 2720,
+  "prediction_files": 2546,
+  "subset_pages": 2546,
+  "coverage": 0.936029,
+  "subset_sha256": "4c143eca298968f23cf614f97c3c719ef8f40d636bac35c42035321fbc240132",
+  "languages": {
+    "Arabic": 159,
+    "Dutch": 149,
+    "French": 133,
+    "German": 157,
+    "Hindi": 158,
+    "Indonesian": 153,
+    "Italian": 160,
+    "Japanese": 150,
+    "Korean": 156,
+    "Portuguese": 158,
+    "Russian": 134,
+    "Spanish": 160,
+    "Thai": 145,
+    "Traditional-Chinese": 152,
+    "Vietnamese": 102,
+    "english": 160,
+    "simplified_chinese": 160
+  },
+  "prediction_dirs": [
+    "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720",
+    "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partA",
+    "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partA__evidence",
+    "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partB",
+    "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partB__evidence",
+    "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partC",
+    "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partC__evidence",
+    "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partD",
+    "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partD__evidence",
+    "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720__evidence"
+  ],
+  "merged_prediction_dir": "C:\\Users\\AMD\\Desktop\\paddleocr\\mdpbench\\logs\\eval_ready\\partial\\preds",
+  "gt_subset_path": "C:\\Users\\AMD\\Desktop\\paddleocr\\mdpbench\\logs\\eval_ready\\partial\\gt_subset.json"
+}

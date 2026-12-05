@@ -1,0 +1,4002 @@
+{
+    "hi_magazine_0_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9538359788359788,
+        "TEDS_structure_only": 1.0
+    },
+    "hi_magazine_0_[0]": {
+        "TEDS": 0.9921296296296296,
+        "TEDS_structure_only": 1.0
+    },
+    "hi_magazine_0_indoor_light_top_bend-in_crease_shadow_[0]": {
+        "TEDS": 0.8811342592592593,
+        "TEDS_structure_only": 1.0
+    },
+    "hi_magazine_0_outdoor_light_top_crease_shadow_[0]": {
+        "TEDS": 0.9494708994708995,
+        "TEDS_structure_only": 1.0
+    },
+    "hi_magazine_48_indoor_light_top_bend-out_shadow_[0]": {
+        "TEDS": 0.974650208942537,
+        "TEDS_structure_only": 1.0
+    },
+    "hi_magazine_48_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "hi_magazine_48_indoor_light_shadow_top_wrinkle_[0]": {
+        "TEDS": 0.9880635943116491,
+        "TEDS_structure_only": 1.0
+    },
+    "hi_magazine_48_outdoor_light_shadow_top_wrinkle_[0]": {
+        "TEDS": 0.9793221010813603,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_textbook_19_outdoor_light_shadow_top_crease_bend-in_[0]": {
+        "TEDS": 0.7488636363636364,
+        "TEDS_structure_only": 0.8
+    },
+    "ko_textbook_19_indoor_light_top_crease_hold_[0]": {
+        "TEDS": 0.7488636363636364,
+        "TEDS_structure_only": 0.8
+    },
+    "ko_textbook_19_indoor_light_top_crease_bend-out_[0]": {
+        "TEDS": 0.7488636363636364,
+        "TEDS_structure_only": 0.8
+    },
+    "ko_textbook_19_[0]": {
+        "TEDS": 0.9146005509641874,
+        "TEDS_structure_only": 0.9696969696969697
+    },
+    "th_book_38_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.9890741740966501,
+        "TEDS_structure_only": 1.0
+    },
+    "th_book_38_outdoor_light_top_wrinkle_shadow_bend-in_[0]": {
+        "TEDS": 0.9883245049129854,
+        "TEDS_structure_only": 1.0
+    },
+    "th_book_38_[0]": {
+        "TEDS": 0.9895619789746989,
+        "TEDS_structure_only": 1.0
+    },
+    "th_book_38_indoor_light_top_wrinkle_shadow_[0]": {
+        "TEDS": 0.9891579385706585,
+        "TEDS_structure_only": 1.0
+    },
+    "de_book_12_indoor_light_right_bend-out_[0]": {
+        "TEDS": 0.9270830292414732,
+        "TEDS_structure_only": 0.9870967741935484
+    },
+    "de_book_12_indoor_light_right_bend-out_[1]": {
+        "TEDS": 0.17850053688364553,
+        "TEDS_structure_only": 0.2093023255813954
+    },
+    "de_book_12_indoor_light_right_[0]": {
+        "TEDS": 0.9662008742891096,
+        "TEDS_structure_only": 1.0
+    },
+    "de_book_12_indoor_light_right_[1]": {
+        "TEDS": 0.17454312298498664,
+        "TEDS_structure_only": 0.2093023255813954
+    },
+    "de_book_12_outdoor_light_top_[0]": {
+        "TEDS": 0.9338273577741734,
+        "TEDS_structure_only": 1.0
+    },
+    "de_book_12_outdoor_light_top_[1]": {
+        "TEDS": 0.20535759644418128,
+        "TEDS_structure_only": 0.2325581395348837
+    },
+    "de_book_12_[0]": {
+        "TEDS": 0.9456180094415388,
+        "TEDS_structure_only": 1.0
+    },
+    "de_book_12_[1]": {
+        "TEDS": 0.8822398890234744,
+        "TEDS_structure_only": 0.9069767441860466
+    },
+    "de_book_13_indoor_light_right_crease_[0]": {
+        "TEDS": 0.8658549071278493,
+        "TEDS_structure_only": 0.9333333333333333
+    },
+    "de_book_13_indoor_light_right_crease_[1]": {
+        "TEDS": 0.5275092035870499,
+        "TEDS_structure_only": 0.6097560975609756
+    },
+    "de_book_13_outdoor_light_shadow_right_crease_[0]": {
+        "TEDS": 0.847804311889754,
+        "TEDS_structure_only": 0.9333333333333333
+    },
+    "de_book_13_outdoor_light_shadow_right_crease_[1]": {
+        "TEDS": 0.4838042178443285,
+        "TEDS_structure_only": 0.5121951219512195
+    },
+    "de_book_13_indoor_light_right_bend-in_[0]": {
+        "TEDS": 0.8861555663700408,
+        "TEDS_structure_only": 0.9333333333333333
+    },
+    "de_book_13_indoor_light_right_bend-in_[1]": {
+        "TEDS": 0.6429854228622157,
+        "TEDS_structure_only": 0.7073170731707317
+    },
+    "de_book_13_[0]": {
+        "TEDS": 0.8561376452230873,
+        "TEDS_structure_only": 0.9333333333333333
+    },
+    "de_book_13_[1]": {
+        "TEDS": 0.6502139020741893,
+        "TEDS_structure_only": 0.7073170731707317
+    },
+    "de_magazine_8_outdoor_light_top_bend-out_[0]": {
+        "TEDS": 0.9924242424242424,
+        "TEDS_structure_only": 1.0
+    },
+    "de_magazine_8_indoor_light_left_bend-out_[0]": {
+        "TEDS": 0.8571428571428572,
+        "TEDS_structure_only": 0.8571428571428572
+    },
+    "de_magazine_8_indoor_light_left_hold_[0]": {
+        "TEDS": 0.796969696969697,
+        "TEDS_structure_only": 0.8
+    },
+    "de_magazine_8_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "de_magazine_9_indoor_light_right_[0]": {
+        "TEDS": 0.7754499691484985,
+        "TEDS_structure_only": 0.8384615384615385
+    },
+    "de_magazine_9_indoor_light_right_hold_[0]": {
+        "TEDS": 0.7188038794391713,
+        "TEDS_structure_only": 0.7611940298507462
+    },
+    "de_magazine_9_outdoor_light_left_bend-in_[0]": {
+        "TEDS": 0.5408575360511441,
+        "TEDS_structure_only": 0.8835616438356164
+    },
+    "de_magazine_9_[0]": {
+        "TEDS": 0.8118621770827322,
+        "TEDS_structure_only": 0.8153846153846154
+    },
+    "de_newspaper_15_outdoor_light_left_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "de_newspaper_15_indoor_light_top_bend-in_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "de_newspaper_15_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "de_newspaper_15_indoor_light_top_bend-out_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "de_textbook_2_indoor_light_top_crease_[0]": {
+        "TEDS": 0.9979202397767016,
+        "TEDS_structure_only": 1.0
+    },
+    "de_textbook_2_outdoor_light_left_crease_[0]": {
+        "TEDS": 0.8572528622246136,
+        "TEDS_structure_only": 0.8888888888888888
+    },
+    "de_textbook_2_indoor_light_top_crease_hold_[0]": {
+        "TEDS": 0.9979202397767016,
+        "TEDS_structure_only": 1.0
+    },
+    "de_textbook_2_[0]": {
+        "TEDS": 0.9979202397767016,
+        "TEDS_structure_only": 1.0
+    },
+    "de_textbook_4_indoor_light_top_crease_bend-in_shadow_[0]": {
+        "TEDS": 0.9565217391304348,
+        "TEDS_structure_only": 0.9565217391304348
+    },
+    "de_textbook_4_indoor_light_top_crease_shadow_[0]": {
+        "TEDS": 0.9565217391304348,
+        "TEDS_structure_only": 0.9565217391304348
+    },
+    "de_textbook_4_outdoor_light_top_hold_shadow_[0]": {
+        "TEDS": 0.9503105590062112,
+        "TEDS_structure_only": 0.9565217391304348
+    },
+    "de_textbook_4_[0]": {
+        "TEDS": 0.9565217391304348,
+        "TEDS_structure_only": 0.9565217391304348
+    },
+    "en_paper_13_[0]": {
+        "TEDS": 0.8376780626780627,
+        "TEDS_structure_only": 0.8653846153846154
+    },
+    "en_paper_13_[1]": {
+        "TEDS": 0.8578853046594982,
+        "TEDS_structure_only": 0.8709677419354839
+    },
+    "en_paper_13_[2]": {
+        "TEDS": 0.9875522138680033,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_13_outdoor_underexposure_flashlight-on_top_wrinkle_[0]": {
+        "TEDS": 0.9806561996779388,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_13_outdoor_underexposure_flashlight-on_top_wrinkle_[1]": {
+        "TEDS": 0.9836382113821138,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_13_outdoor_underexposure_flashlight-on_top_wrinkle_[2]": {
+        "TEDS": 0.9875522138680033,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_13_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.5837745561742939,
+        "TEDS_structure_only": 0.6811594202898551
+    },
+    "en_paper_13_indoor_light_top_bend-in_[1]": {
+        "TEDS": 0.9782107120521755,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_13_indoor_light_top_bend-in_[2]": {
+        "TEDS": 0.9808596583032674,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_13_indoor_irregular-light_top_wrinkle_[0]": {
+        "TEDS": 0.9823671497584541,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_13_indoor_irregular-light_top_wrinkle_[1]": {
+        "TEDS": 0.9782107120521755,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_13_indoor_irregular-light_top_wrinkle_[2]": {
+        "TEDS": 0.9808596583032674,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_11_indoor_light_down_[0]": {
+        "TEDS": 0.7467962488639179,
+        "TEDS_structure_only": 0.8571428571428572
+    },
+    "en_paper_11_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9439705031810295,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_11_outdoor_underexposure_flashlight-on_top_bend-in_[0]": {
+        "TEDS": 0.9439705031810295,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_11_[0]": {
+        "TEDS": 0.9439705031810295,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_12_outdoor_underexposure_flashlight-on_top_wrinkle_[0]": {
+        "TEDS": 0.917311661506708,
+        "TEDS_structure_only": 0.9473684210526316
+    },
+    "en_paper_12_indoor_irregular-light_top_[0]": {
+        "TEDS": 0.917311661506708,
+        "TEDS_structure_only": 0.9473684210526316
+    },
+    "en_paper_12_indoor_irregular-light_right_wrinkle_[0]": {
+        "TEDS": 0.8651762324362944,
+        "TEDS_structure_only": 0.9473684210526316
+    },
+    "en_paper_12_[0]": {
+        "TEDS": 0.9451754385964912,
+        "TEDS_structure_only": 0.9473684210526316
+    },
+    "en_paper_37_indoor_irregular-light_top_bend-out_[0]": {
+        "TEDS": 0.7632331844635334,
+        "TEDS_structure_only": 0.87
+    },
+    "en_paper_37_outdoor_underexposure_flashlight-on_top_blur_[0]": {
+        "TEDS": 0.9668134768996561,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_37_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.8094223968853838,
+        "TEDS_structure_only": 0.92
+    },
+    "en_paper_37_[0]": {
+        "TEDS": 0.9264980245638328,
+        "TEDS_structure_only": 0.96
+    },
+    "en_paper_40_indoor_irregular-light_down_bend-in_[0]": {
+        "TEDS": 0.7337423285360514,
+        "TEDS_structure_only": 0.9664429530201343
+    },
+    "en_paper_40_indoor_irregular-light_down_bend-in_[1]": {
+        "TEDS": 0.7751436781609196,
+        "TEDS_structure_only": 0.7931034482758621
+    },
+    "en_paper_40_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.7656322717174644,
+        "TEDS_structure_only": 0.9090909090909091
+    },
+    "en_paper_40_indoor_light_top_wrinkle_[1]": {
+        "TEDS": 0.7588259441707718,
+        "TEDS_structure_only": 0.7931034482758621
+    },
+    "en_paper_40_[0]": {
+        "TEDS": 0.9994252873563219,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_40_[1]": {
+        "TEDS": 0.760922716162927,
+        "TEDS_structure_only": 0.7931034482758621
+    },
+    "en_paper_40_outdoor_underexposure_flashlight-on_top_wrinkle_blur_[0]": {
+        "TEDS": 0.9957471264367816,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_40_outdoor_underexposure_flashlight-on_top_wrinkle_blur_[1]": {
+        "TEDS": 0.7620003023698235,
+        "TEDS_structure_only": 0.7931034482758621
+    },
+    "en_financialpaper_38_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.9620952842780338,
+        "TEDS_structure_only": 1.0
+    },
+    "en_financialpaper_38_indoor_light_top_[0]": {
+        "TEDS": 0.9611733597606037,
+        "TEDS_structure_only": 1.0
+    },
+    "en_financialpaper_38_[0]": {
+        "TEDS": 0.9493923623054489,
+        "TEDS_structure_only": 1.0
+    },
+    "en_financialpaper_38_outdoor_light_top_screen_reflection_[0]": {
+        "TEDS": 0.9611733597606037,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_41_indoor_light_right_[0]": {
+        "TEDS": 0.9948236142349471,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_41_[0]": {
+        "TEDS": 0.9955811899925229,
+        "TEDS_structure_only": 1.0
+    },
+    "en_paper_41_outdoor_underexposure_flashlight-on_down_blur_[0]": {
+        "TEDS": 0.27945875172063095,
+        "TEDS_structure_only": 0.41208791208791207
+    },
+    "en_paper_41_indoor_light_right_crease_[0]": {
+        "TEDS": 0.07279592844464067,
+        "TEDS_structure_only": 0.31543624161073824
+    },
+    "en_newspaper_49_[0]": {
+        "TEDS": 0.9966761901372769,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_[1]": {
+        "TEDS": 0.9889724310776943,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_[2]": {
+        "TEDS": 0.9993197278911564,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_[3]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_[4]": {
+        "TEDS": 0.9982679738562091,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_[5]": {
+        "TEDS": 0.9974092584402182,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_[6]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_[7]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_[8]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_[9]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_[10]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_[11]": {
+        "TEDS": 0.9982638888888888,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_[12]": {
+        "TEDS": 0.9612561399290708,
+        "TEDS_structure_only": 0.993485342019544
+    },
+    "en_newspaper_49_indoor_light_top_blur_[0]": {
+        "TEDS": 0.959259222326373,
+        "TEDS_structure_only": 0.9870967741935484
+    },
+    "en_newspaper_49_indoor_light_top_blur_[1]": {
+        "TEDS": 0.9786903767354895,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_blur_[2]": {
+        "TEDS": 0.9878458049886621,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_blur_[3]": {
+        "TEDS": 0.9955335454019665,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_blur_[4]": {
+        "TEDS": 0.9897282913165266,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_blur_[5]": {
+        "TEDS": 0.9602902108211706,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_blur_[6]": {
+        "TEDS": 0.9947916666666666,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_blur_[7]": {
+        "TEDS": 0.9979166666666667,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_blur_[8]": {
+        "TEDS": 0.9895833333333334,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_blur_[9]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_blur_[10]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_blur_[11]": {
+        "TEDS": 0.9932291666666667,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_blur_[12]": {
+        "TEDS": 0.5314762923081908,
+        "TEDS_structure_only": 0.7934426229508197
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[0]": {
+        "TEDS": 0.8404132608208975,
+        "TEDS_structure_only": 0.8758169934640523
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[1]": {
+        "TEDS": 0.9760535955272798,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[2]": {
+        "TEDS": 0.9912855398569684,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[3]": {
+        "TEDS": 0.9981709080393291,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[4]": {
+        "TEDS": 0.9781647992530346,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[5]": {
+        "TEDS": 0.93848178824959,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[6]": {
+        "TEDS": 0.9099195075757576,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[7]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[8]": {
+        "TEDS": 0.9153846153846154,
+        "TEDS_structure_only": 0.9230769230769231
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[9]": {
+        "TEDS": 0.9796875,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[10]": {
+        "TEDS": 0.9722222222222222,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[11]": {
+        "TEDS": 0.9744791666666667,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_indoor_light_top_wrinkle_bend-in_[12]": {
+        "TEDS": 0.5768706339103838,
+        "TEDS_structure_only": 0.7934426229508197
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[0]": {
+        "TEDS": 0.9788112663900003,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[1]": {
+        "TEDS": 0.9413533834586466,
+        "TEDS_structure_only": 0.9523809523809523
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[2]": {
+        "TEDS": 0.9993197278911564,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[3]": {
+        "TEDS": 0.9982893742292238,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[4]": {
+        "TEDS": 0.9962679738562091,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[5]": {
+        "TEDS": 0.9963298933608531,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[6]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[7]": {
+        "TEDS": 0.9725609756097561,
+        "TEDS_structure_only": 0.975609756097561
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[8]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[9]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[10]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[11]": {
+        "TEDS": 0.9965277777777778,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_49_outdoor_light_top_screen_blur_[12]": {
+        "TEDS": 0.8495102976670907,
+        "TEDS_structure_only": 0.9837662337662337
+    },
+    "en_newspaper_29_outdoor_light_top_screen_blur_[0]": {
+        "TEDS": 0.9817410086397428,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_29_outdoor_light_top_screen_blur_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "en_newspaper_29_outdoor_light_top_screen_blur_[2]": {
+        "TEDS": 0.9657011447334027,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_29_outdoor_light_top_screen_blur_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "en_newspaper_29_outdoor_light_top_screen_blur_[4]": {
+        "TEDS": 0.8823529411764706,
+        "TEDS_structure_only": 0.8823529411764706
+    },
+    "en_newspaper_29_indoor_light_top_crease_blur_[0]": {
+        "TEDS": 0.8952799544571697,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_29_indoor_light_top_crease_blur_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "en_newspaper_29_indoor_light_top_crease_blur_[2]": {
+        "TEDS": 0.8442395011309967,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_29_indoor_light_top_crease_blur_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "en_newspaper_29_indoor_light_top_crease_blur_[4]": {
+        "TEDS": 0.8823529411764706,
+        "TEDS_structure_only": 0.8823529411764706
+    },
+    "en_newspaper_29_[0]": {
+        "TEDS": 0.9940476190476191,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_29_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_29_[2]": {
+        "TEDS": 0.9899373923567472,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_29_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "en_newspaper_29_[4]": {
+        "TEDS": 0.8823529411764706,
+        "TEDS_structure_only": 0.8823529411764706
+    },
+    "en_newspaper_29_indoor_light_top_bend-in_blur_[0]": {
+        "TEDS": 0.9080654343312571,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_29_indoor_light_top_bend-in_blur_[1]": {
+        "TEDS": 0.9464285714285714,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_29_indoor_light_top_bend-in_blur_[2]": {
+        "TEDS": 0.8357880063891794,
+        "TEDS_structure_only": 0.9765395894428153
+    },
+    "en_newspaper_29_indoor_light_top_bend-in_blur_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "en_newspaper_29_indoor_light_top_bend-in_blur_[4]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_28_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_28_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_28_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.8777777777777778,
+        "TEDS_structure_only": 0.9
+    },
+    "en_newspaper_28_indoor_light_top_wrinkle_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_28_indoor_light_left_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_28_indoor_light_left_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_28_outdoor_light_top_crease_bend-in_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_28_outdoor_light_top_crease_bend-in_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_31_indoor_light_down_[0]": {
+        "TEDS": 0.8111245412196499,
+        "TEDS_structure_only": 0.9375
+    },
+    "en_newspaper_31_outdoor_light_top_screen_[0]": {
+        "TEDS": 0.9865712638810465,
+        "TEDS_structure_only": 1.0
+    },
+    "en_newspaper_31_indoor_light_top_bend-in_blur_[0]": {
+        "TEDS": 0.3657379305477131,
+        "TEDS_structure_only": 0.375
+    },
+    "en_newspaper_31_[0]": {
+        "TEDS": 0.9865712638810465,
+        "TEDS_structure_only": 1.0
+    },
+    "en_book_1_indoor_light_top_wrinkle_bend-in_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_book_1_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_book_1_outdoor_underexposure_flashlight-off_top_wrinkle_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_book_1_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_textbook_8_outdoor_irregular-light_oblique_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "en_textbook_8_indoor_light_top_bend-in_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_textbook_8_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_textbook_8_indoor_irregular-light_top_wrinkle_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "en_magazine_20_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.9710692547162593,
+        "TEDS_structure_only": 0.9968102073365231
+    },
+    "en_magazine_20_indoor_light_top_wrinkle_[1]": {
+        "TEDS": 0.9439435336976321,
+        "TEDS_structure_only": 0.9508196721311475
+    },
+    "en_magazine_20_indoor_light_top_wrinkle_[2]": {
+        "TEDS": 0.9789670569082334,
+        "TEDS_structure_only": 1.0
+    },
+    "en_magazine_20_indoor_light_top_wrinkle_[3]": {
+        "TEDS": 0.9861111111111112,
+        "TEDS_structure_only": 1.0
+    },
+    "en_magazine_20_indoor_light_top_wrinkle_[4]": {
+        "TEDS": 0.9625312958646292,
+        "TEDS_structure_only": 0.9696969696969697
+    },
+    "en_magazine_20_[0]": {
+        "TEDS": 0.9666746579284548,
+        "TEDS_structure_only": 1.0
+    },
+    "en_magazine_20_[1]": {
+        "TEDS": 0.9470628415300546,
+        "TEDS_structure_only": 0.9508196721311475
+    },
+    "en_magazine_20_[2]": {
+        "TEDS": 0.9141229141229141,
+        "TEDS_structure_only": 0.9230769230769231
+    },
+    "en_magazine_20_[3]": {
+        "TEDS": 0.9861111111111112,
+        "TEDS_structure_only": 1.0
+    },
+    "en_magazine_20_[4]": {
+        "TEDS": 0.8141400509821562,
+        "TEDS_structure_only": 0.8245614035087719
+    },
+    "en_magazine_20_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9768184762549544,
+        "TEDS_structure_only": 0.9968102073365231
+    },
+    "en_magazine_20_indoor_light_top_bend-in_[1]": {
+        "TEDS": 0.7961300725017189,
+        "TEDS_structure_only": 0.9448818897637795
+    },
+    "en_magazine_20_indoor_light_top_bend-in_[2]": {
+        "TEDS": 0.9749405822935234,
+        "TEDS_structure_only": 1.0
+    },
+    "en_magazine_20_indoor_light_top_bend-in_[3]": {
+        "TEDS": 0.9861111111111112,
+        "TEDS_structure_only": 1.0
+    },
+    "en_magazine_20_indoor_light_top_bend-in_[4]": {
+        "TEDS": 0.6531339031339032,
+        "TEDS_structure_only": 0.6666666666666667
+    },
+    "en_magazine_20_outdoor_light_top_screen_blur_[0]": {
+        "TEDS": 0.9804008665219355,
+        "TEDS_structure_only": 0.9968102073365231
+    },
+    "en_magazine_20_outdoor_light_top_screen_blur_[1]": {
+        "TEDS": 0.9470628415300546,
+        "TEDS_structure_only": 0.9508196721311475
+    },
+    "en_magazine_20_outdoor_light_top_screen_blur_[2]": {
+        "TEDS": 0.9141229141229141,
+        "TEDS_structure_only": 0.9230769230769231
+    },
+    "en_magazine_20_outdoor_light_top_screen_blur_[3]": {
+        "TEDS": 0.9861111111111112,
+        "TEDS_structure_only": 1.0
+    },
+    "en_magazine_20_outdoor_light_top_screen_blur_[4]": {
+        "TEDS": 0.9551020408163265,
+        "TEDS_structure_only": 0.9591836734693877
+    },
+    "en_slide_35_indoor_light_top_[0]": {
+        "TEDS": 0.9244238518042829,
+        "TEDS_structure_only": 1.0
+    },
+    "en_slide_35_outdoor_irregular-light_oblique_[0]": {
+        "TEDS": 0.9244238518042829,
+        "TEDS_structure_only": 1.0
+    },
+    "en_slide_35_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9244238518042829,
+        "TEDS_structure_only": 1.0
+    },
+    "en_slide_35_[0]": {
+        "TEDS": 0.9361517835733875,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_40_[0]": {
+        "TEDS": 0.9976190476190476,
+        "TEDS_structure_only": 0.9976190476190476
+    },
+    "zh_textbook_40_[1]": {
+        "TEDS": 0.9976190476190476,
+        "TEDS_structure_only": 0.9976190476190476
+    },
+    "zh_textbook_40_indoor_light_top_hold_[0]": {
+        "TEDS": 0.9976190476190476,
+        "TEDS_structure_only": 0.9976190476190476
+    },
+    "zh_textbook_40_indoor_light_top_hold_[1]": {
+        "TEDS": 0.9976190476190476,
+        "TEDS_structure_only": 0.9976190476190476
+    },
+    "zh_textbook_40_indoor_light_shadow_top_crease_[0]": {
+        "TEDS": 0.9976190476190476,
+        "TEDS_structure_only": 0.9976190476190476
+    },
+    "zh_textbook_40_indoor_light_shadow_top_crease_[1]": {
+        "TEDS": 0.9976190476190476,
+        "TEDS_structure_only": 0.9976190476190476
+    },
+    "zh_textbook_40_outdoor_light_left_crease_[0]": {
+        "TEDS": 0.9976190476190476,
+        "TEDS_structure_only": 0.9976190476190476
+    },
+    "zh_textbook_40_outdoor_light_left_crease_[1]": {
+        "TEDS": 0.9976190476190476,
+        "TEDS_structure_only": 0.9976190476190476
+    },
+    "zh_book_41_outdoor_light_shadow_right_wrinkle_[0]": {
+        "TEDS": 0.996031746031746,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_book_41_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_book_41_indoor_light_top_bend-in_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_book_41_indoor_light_down_wrinkle_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_42_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9954648526077098,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_42_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_42_indoor_light_top_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_42_outdoor_light_oblique_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_exampaper_35_outdoor_underexposure_flashlight-on_down_wrinkle_bend-in_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_exampaper_35_indoor_light_down_crease_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_exampaper_35_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_exampaper_35_indoor_light_right_wrinkle_bend-in_[0]": {
+        "TEDS": 0.6666666666666667,
+        "TEDS_structure_only": 0.6666666666666667
+    },
+    "zh_exampaper_34_indoor_light_top_bend-in_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_exampaper_34_indoor_light_right_bend-out_crease_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_exampaper_34_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_exampaper_34_outdoor_underexposure_flashlight-on_right_crease_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_exampaper_33_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_exampaper_33_indoor_light_right_wrinkle_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_exampaper_33_outdoor_underexposure_flashlight-on_right_wrinkle_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_exampaper_33_indoor_light_right_bend-out_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_27_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.9589271907654869,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_27_outdoor_light_top_[0]": {
+        "TEDS": 0.7877398485073746,
+        "TEDS_structure_only": 0.8181818181818181
+    },
+    "zh_textbook_27_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9723016451437418,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_27_[0]": {
+        "TEDS": 0.9607189873979226,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_29_indoor_light_left_crease_[0]": {
+        "TEDS": 0.9994282447112636,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_29_indoor_light_left_crease_[1]": {
+        "TEDS": 0.9427374053834394,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_29_indoor_light_oblique_[0]": {
+        "TEDS": 0.9333963261948912,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_29_indoor_light_oblique_[1]": {
+        "TEDS": 0.9103356337083296,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_29_indoor_light_top_screen_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_29_indoor_light_top_screen_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_29_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_textbook_29_[1]": {
+        "TEDS": 0.9674005760191959,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_note_12_indoor_light_top_screen_[0]": {
+        "TEDS": 0.9923941798941799,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_note_12_indoor_light_top_screen_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_note_12_indoor_light_top_screen_[2]": {
+        "TEDS": 0.9921875,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_note_12_[0]": {
+        "TEDS": 0.9953703703703703,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_note_12_[1]": {
+        "TEDS": 0.9981617647058824,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_note_12_[2]": {
+        "TEDS": 0.9921875,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_note_12_indoor_light_oblique_crease_[0]": {
+        "TEDS": 0.9923941798941799,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_note_12_indoor_light_oblique_crease_[1]": {
+        "TEDS": 0.996078431372549,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_note_12_indoor_light_oblique_crease_[2]": {
+        "TEDS": 0.9921875,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_note_12_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9923941798941799,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_note_12_indoor_light_top_bend-in_[1]": {
+        "TEDS": 0.996078431372549,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_note_12_indoor_light_top_bend-in_[2]": {
+        "TEDS": 0.9921875,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_newspaper_15_outdoor_light_top_screen_blur_[0]": {
+        "TEDS": 0.9836977458832805,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_newspaper_15_outdoor_light_top_screen_blur_[1]": {
+        "TEDS": 0.9693292669259571,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_newspaper_15_[0]": {
+        "TEDS": 0.9853632478632479,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_newspaper_15_[1]": {
+        "TEDS": 0.9918082575281991,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_newspaper_15_indoor_light_top_[0]": {
+        "TEDS": 0.8845076628840284,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_newspaper_15_indoor_light_top_[1]": {
+        "TEDS": 0.9163594603995794,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_newspaper_15_indoor_light_top_bend-in_blur_[0]": {
+        "TEDS": 0.750973050068962,
+        "TEDS_structure_only": 0.8888888888888888
+    },
+    "zh_newspaper_15_indoor_light_top_bend-in_blur_[1]": {
+        "TEDS": 0.6330410056162324,
+        "TEDS_structure_only": 0.8571428571428572
+    },
+    "zh_financialpaper_46_[0]": {
+        "TEDS": 0.9851521164021164,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_46_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_46_[2]": {
+        "TEDS": 0.9986772486772487,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_46_indoor_light_top_[0]": {
+        "TEDS": 0.9851521164021164,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_46_indoor_light_top_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_46_indoor_light_top_[2]": {
+        "TEDS": 0.9986772486772487,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_46_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9851521164021164,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_46_indoor_light_top_bend-in_[1]": {
+        "TEDS": 0.8252747252747252,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_46_indoor_light_top_bend-in_[2]": {
+        "TEDS": 0.9986772486772487,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_46_outdoor_underexposure_flashlight-on_right_bend-in_blur_[0]": {
+        "TEDS": 0.9851521164021164,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_46_outdoor_underexposure_flashlight-on_right_bend-in_blur_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_46_outdoor_underexposure_flashlight-on_right_bend-in_blur_[2]": {
+        "TEDS": 0.9986772486772487,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_indoor_light_top_crease_bend-out_[0]": {
+        "TEDS": 0.9818181818181818,
+        "TEDS_structure_only": 0.9818181818181818
+    },
+    "zh_financialpaper_43_indoor_light_top_crease_bend-out_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_indoor_light_top_crease_bend-out_[2]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_indoor_light_top_crease_bend-out_[3]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_indoor_light_top_bend-out_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_indoor_light_top_bend-out_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_indoor_light_top_bend-out_[2]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_indoor_light_top_bend-out_[3]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_outdoor_underexposure_flashlight-on_top_bend-out_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_outdoor_underexposure_flashlight-on_top_bend-out_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_outdoor_underexposure_flashlight-on_top_bend-out_[2]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_outdoor_underexposure_flashlight-on_top_bend-out_[3]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_[2]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_43_[3]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_44_indoor_light_top_wrinkle_bend-in_[0]": {
+        "TEDS": 0.9824561403508771,
+        "TEDS_structure_only": 0.9824561403508771
+    },
+    "zh_financialpaper_44_indoor_light_top_wrinkle_bend-in_[1]": {
+        "TEDS": 0.98989898989899,
+        "TEDS_structure_only": 0.98989898989899
+    },
+    "zh_financialpaper_44_indoor_light_top_wrinkle_bend-in_[2]": {
+        "TEDS": 0.8571428571428572,
+        "TEDS_structure_only": 0.8571428571428572
+    },
+    "zh_financialpaper_44_indoor_light_top_wrinkle_bend-in_[3]": {
+        "TEDS": 0.752311738648948,
+        "TEDS_structure_only": 0.9767441860465116
+    },
+    "zh_financialpaper_44_indoor_light_top_wrinkle_bend-in_[4]": {
+        "TEDS": 0.9767441860465116,
+        "TEDS_structure_only": 0.9767441860465116
+    },
+    "zh_financialpaper_44_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_44_indoor_light_top_wrinkle_[1]": {
+        "TEDS": 0.9861111111111112,
+        "TEDS_structure_only": 0.98989898989899
+    },
+    "zh_financialpaper_44_indoor_light_top_wrinkle_[2]": {
+        "TEDS": 0.8528138528138528,
+        "TEDS_structure_only": 0.8571428571428572
+    },
+    "zh_financialpaper_44_indoor_light_top_wrinkle_[3]": {
+        "TEDS": 0.8138427464008859,
+        "TEDS_structure_only": 0.8372093023255813
+    },
+    "zh_financialpaper_44_indoor_light_top_wrinkle_[4]": {
+        "TEDS": 0.9767441860465116,
+        "TEDS_structure_only": 0.9767441860465116
+    },
+    "zh_financialpaper_44_outdoor_underexposure_flashlight-on_top_wrinkle_[0]": {
+        "TEDS": 0.9824561403508771,
+        "TEDS_structure_only": 0.9824561403508771
+    },
+    "zh_financialpaper_44_outdoor_underexposure_flashlight-on_top_wrinkle_[1]": {
+        "TEDS": 0.9886363636363636,
+        "TEDS_structure_only": 0.98989898989899
+    },
+    "zh_financialpaper_44_outdoor_underexposure_flashlight-on_top_wrinkle_[2]": {
+        "TEDS": 0.8571428571428572,
+        "TEDS_structure_only": 0.8571428571428572
+    },
+    "zh_financialpaper_44_outdoor_underexposure_flashlight-on_top_wrinkle_[3]": {
+        "TEDS": 0.9750830564784053,
+        "TEDS_structure_only": 0.9767441860465116
+    },
+    "zh_financialpaper_44_outdoor_underexposure_flashlight-on_top_wrinkle_[4]": {
+        "TEDS": 0.9767441860465116,
+        "TEDS_structure_only": 0.9767441860465116
+    },
+    "zh_financialpaper_44_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_44_[1]": {
+        "TEDS": 0.98989898989899,
+        "TEDS_structure_only": 0.98989898989899
+    },
+    "zh_financialpaper_44_[2]": {
+        "TEDS": 0.9915454545454545,
+        "TEDS_structure_only": 0.9927272727272727
+    },
+    "zh_financialpaper_44_[3]": {
+        "TEDS": 0.9750830564784053,
+        "TEDS_structure_only": 0.9767441860465116
+    },
+    "zh_financialpaper_44_[4]": {
+        "TEDS": 0.9767441860465116,
+        "TEDS_structure_only": 0.9767441860465116
+    },
+    "zh_financialpaper_48_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_48_outdoor_underexposure_flashlight-on_top_wrinkle_bend-in_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_48_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_48_indoor_light_top_screen_[0]": {
+        "TEDS": 0.9956709956709957,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_7_outdoor_underexposure_flashlight-off_top_crease_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_7_outdoor_underexposure_flashlight-off_top_crease_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_7_indoor_light_top_crease_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_7_indoor_light_top_crease_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_7_indoor_light_shadow_left_crease_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_7_indoor_light_shadow_left_crease_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_7_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_financialpaper_7_[1]": {
+        "TEDS": 0.9944444444444445,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_report_1_indoor_light_oblique_crease_bend-in_blur_[0]": {
+        "TEDS": 0.4595342522974102,
+        "TEDS_structure_only": 0.7894736842105263
+    },
+    "zh_report_1_outdoor_light_oblique_crease_blur_[0]": {
+        "TEDS": 0.948078529657477,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_report_1_[0]": {
+        "TEDS": 0.9487990810359231,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_report_1_indoor_light_top_bend-out_blur_[0]": {
+        "TEDS": 0.9524958228905598,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_other_49_indoor_light_top_crease_[0]": {
+        "TEDS": 0.9802827380952381,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_other_49_[0]": {
+        "TEDS": 0.9780505952380952,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_other_49_indoor_light_top_crease_bend-in_[0]": {
+        "TEDS": 0.9765625,
+        "TEDS_structure_only": 1.0
+    },
+    "zh_other_49_outdoor_light_oblique_crease_[0]": {
+        "TEDS": 0.9588541666666667,
+        "TEDS_structure_only": 1.0
+    },
+    "hi_report_30_outdoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.950900703920501,
+        "TEDS_structure_only": 0.967032967032967
+    },
+    "hi_report_30_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9587868677129561,
+        "TEDS_structure_only": 0.967032967032967
+    },
+    "hi_report_30_indoor_light_top_wrinkle_hold_[0]": {
+        "TEDS": 0.684703761846619,
+        "TEDS_structure_only": 0.7978021978021979
+    },
+    "hi_report_30_[0]": {
+        "TEDS": 0.943586512512601,
+        "TEDS_structure_only": 0.9494505494505494
+    },
+    "hi_report_29_outdoor_light_oblique_crease_[0]": {
+        "TEDS": 0.7967139126626649,
+        "TEDS_structure_only": 0.9538461538461538
+    },
+    "hi_report_29_indoor_light_top_bend-out_[0]": {
+        "TEDS": 0.9656473332547404,
+        "TEDS_structure_only": 0.9912087912087912
+    },
+    "hi_report_29_indoor_light_top_crease_bend-out_[0]": {
+        "TEDS": 0.6681471658162816,
+        "TEDS_structure_only": 0.8395604395604396
+    },
+    "hi_report_29_[0]": {
+        "TEDS": 0.9124023090481777,
+        "TEDS_structure_only": 0.9318681318681319
+    },
+    "hi_report_31_outdoor_light_top_screen_[0]": {
+        "TEDS": 0.9513083473017434,
+        "TEDS_structure_only": 0.9736263736263736
+    },
+    "hi_report_31_[0]": {
+        "TEDS": 0.854843617920541,
+        "TEDS_structure_only": 0.8571428571428572
+    },
+    "hi_report_31_indoor_light_top_[0]": {
+        "TEDS": 0.8715693847351045,
+        "TEDS_structure_only": 0.8791208791208791
+    },
+    "hi_report_31_indoor_light_top_bend-out_[0]": {
+        "TEDS": 0.9578978208623707,
+        "TEDS_structure_only": 0.9736263736263736
+    },
+    "hi_book_37_indoor_light_top_crease_bend-in_[0]": {
+        "TEDS": 0.9283445049574082,
+        "TEDS_structure_only": 1.0
+    },
+    "hi_book_37_[0]": {
+        "TEDS": 0.9265523902620677,
+        "TEDS_structure_only": 1.0
+    },
+    "hi_book_37_outdoor_light_oblique_bend-in_[0]": {
+        "TEDS": 0.909242191500256,
+        "TEDS_structure_only": 1.0
+    },
+    "hi_book_37_indoor_light_left_bend-in_[0]": {
+        "TEDS": 0.9283445049574082,
+        "TEDS_structure_only": 1.0
+    },
+    "de_newspaper_20_[0]": {
+        "TEDS": 0.9418175546601348,
+        "TEDS_structure_only": 1.0
+    },
+    "id_note_42_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.8040728748503086,
+        "TEDS_structure_only": 1.0
+    },
+    "id_note_42_indoor_light_shadow_top_crease_bend-in_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_note_42_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_note_42_outdoor_underexposure_flashlight-off_top_bend-in_wrinkle_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "jp_newspaper_48_outdoor_light_top_hold_[0]": {
+        "TEDS": 0.8989969725263843,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_newspaper_48_outdoor_light_top_hold_[1]": {
+        "TEDS": 0.9130536130536131,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_newspaper_48_outdoor_light_top_hold_[2]": {
+        "TEDS": 0.9799101345384655,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_newspaper_48_indoor_light_top_hold_[0]": {
+        "TEDS": 0.8748620660385367,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_newspaper_48_indoor_light_top_hold_[1]": {
+        "TEDS": 0.922201083230495,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_newspaper_48_indoor_light_top_hold_[2]": {
+        "TEDS": 0.9799101345384655,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_newspaper_48_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_newspaper_48_[1]": {
+        "TEDS": 0.982529480323598,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_newspaper_48_[2]": {
+        "TEDS": 0.9915848527349229,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_textbook_18_indoor_light_top_screen_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_textbook_18_outdoor_light_left_bend-out_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "jp_textbook_18_indoor_light_top_bend-out_blur_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_textbook_18_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_textbook_25_indoor_light_crease_top_hold_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_textbook_25_indoor_light_crease_oblique_[0]": {
+        "TEDS": 0.7941176470588236,
+        "TEDS_structure_only": 0.7941176470588236
+    },
+    "ru_textbook_25_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_textbook_25_outdoor_underexposure_flashlight-off_wrinkle_top_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ar_academicpaper_27_indoor_light_top_crease_bend-out_[0]": {
+        "TEDS": 0.2931299603174604,
+        "TEDS_structure_only": 1.0
+    },
+    "ar_academicpaper_27_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ar_academicpaper_27_outdoor_underexposure_flashlight-on_top_crease_hold_[0]": {
+        "TEDS": 0.29781746031746037,
+        "TEDS_structure_only": 1.0
+    },
+    "ar_academicpaper_27_indoor_light_right_crease_bend-in_[0]": {
+        "TEDS": 0.6341930339775168,
+        "TEDS_structure_only": 1.0
+    },
+    "ar_academicpaper_32_indoor_light_top_crease_[0]": {
+        "TEDS": 0.46770378327898565,
+        "TEDS_structure_only": 1.0
+    },
+    "ar_academicpaper_32_outdoor_underexposure_flashlight-on_left_blur_[0]": {
+        "TEDS": 0.4661725978636664,
+        "TEDS_structure_only": 1.0
+    },
+    "ar_academicpaper_32_indoor_light_top_hold_[0]": {
+        "TEDS": 0.4658637290846481,
+        "TEDS_structure_only": 1.0
+    },
+    "ar_academicpaper_32_[0]": {
+        "TEDS": 0.9922625058631688,
+        "TEDS_structure_only": 1.0
+    },
+    "de_financialreport_28_[0]": {
+        "TEDS": 0.8333333333333334,
+        "TEDS_structure_only": 0.8333333333333334
+    },
+    "de_financialreport_28_outdoor_underexposure_flashlight_on_top_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "de_financialreport_28_indoor_underexposure_flashlight_off_top_bend-out_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "de_financialreport_28_indoor_underexposure_flashlight_off_top_bend-in_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_21_indoor_light_right_shadow_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_21_[0]": {
+        "TEDS": 0.9985019747465822,
+        "TEDS_structure_only": 1.0
+    },
+    "es_financialreport_21_indoor_light_top_shadow_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_21_outdoor_light_right_crease_bend-out_[0]": {
+        "TEDS": 0.17979257818830008,
+        "TEDS_structure_only": 0.18181818181818177
+    },
+    "es_financialreport_24_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.8031746031746032,
+        "TEDS_structure_only": 0.8035714285714286
+    },
+    "es_financialreport_24_outdoor_underexposure_flashlight-off_right_wrinkle_[0]": {
+        "TEDS": 0.8036890064667843,
+        "TEDS_structure_only": 0.8395061728395061
+    },
+    "es_financialreport_24_[0]": {
+        "TEDS": 0.8976645435244162,
+        "TEDS_structure_only": 0.8980891719745223
+    },
+    "es_financialreport_24_indoor_light_top_crease_[0]": {
+        "TEDS": 0.8777777777777778,
+        "TEDS_structure_only": 0.8782051282051282
+    },
+    "es_financialreport_26_indoor_light_top_crease_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_[4]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_[5]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_[6]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_[7]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_[8]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_bend-in_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_bend-in_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_bend-in_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_bend-in_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_bend-in_[4]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_bend-in_[5]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_bend-in_[6]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_bend-in_[7]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_indoor_light_top_crease_bend-in_[8]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_outdoor_light_top_screen_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_outdoor_light_top_screen_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_outdoor_light_top_screen_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_outdoor_light_top_screen_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_outdoor_light_top_screen_[4]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_outdoor_light_top_screen_[5]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_outdoor_light_top_screen_[6]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_outdoor_light_top_screen_[7]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_outdoor_light_top_screen_[8]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_[4]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_[5]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_[6]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_[7]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_26_[8]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_indoor_light_top_wrinkle_bend-out_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_indoor_light_top_wrinkle_bend-out_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_indoor_light_top_wrinkle_bend-out_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_indoor_light_top_wrinkle_bend-out_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_indoor_light_top_wrinkle_bend-out_[4]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_indoor_light_top_wrinkle_bend-out_[5]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_[4]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_[5]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_indoor_light_top_bend-out_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_indoor_light_top_bend-out_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_indoor_light_top_bend-out_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_indoor_light_top_bend-out_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_indoor_light_top_bend-out_[4]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_indoor_light_top_bend-out_[5]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_outdoor_light_right_shadow_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_outdoor_light_right_shadow_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_outdoor_light_right_shadow_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_outdoor_light_right_shadow_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_outdoor_light_right_shadow_[4]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "es_financialreport_27_outdoor_light_right_shadow_[5]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "fr_academicpaper_5_indoor_light_top_crease_oblique_[0]": {
+        "TEDS": 0.9689947807676339,
+        "TEDS_structure_only": 1.0
+    },
+    "fr_academicpaper_5_indoor_light_top_crease_oblique_[1]": {
+        "TEDS": 0.9824801598038264,
+        "TEDS_structure_only": 1.0
+    },
+    "fr_academicpaper_5_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.9669817353335359,
+        "TEDS_structure_only": 1.0
+    },
+    "fr_academicpaper_5_indoor_light_top_wrinkle_[1]": {
+        "TEDS": 0.9815008887436706,
+        "TEDS_structure_only": 1.0
+    },
+    "fr_academicpaper_5_[0]": {
+        "TEDS": 0.9704501236703452,
+        "TEDS_structure_only": 1.0
+    },
+    "fr_academicpaper_5_[1]": {
+        "TEDS": 0.9824880265099276,
+        "TEDS_structure_only": 1.0
+    },
+    "fr_academicpaper_5_outdoor_underexposure_flashlight-off_top_wrinkle_[0]": {
+        "TEDS": 0.9644975028977799,
+        "TEDS_structure_only": 1.0
+    },
+    "fr_academicpaper_5_outdoor_underexposure_flashlight-off_top_wrinkle_[1]": {
+        "TEDS": 0.9790867131619035,
+        "TEDS_structure_only": 1.0
+    },
+    "fr_academicpapers_34_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.9374575708574888,
+        "TEDS_structure_only": 0.9545454545454546
+    },
+    "fr_academicpapers_34_outdoor_light_top_crease_[0]": {
+        "TEDS": 0.9859300496365714,
+        "TEDS_structure_only": 1.0
+    },
+    "fr_academicpapers_34_indoor_light_top_crease _bend-in_[0]": {
+        "TEDS": 0.9380257526756707,
+        "TEDS_structure_only": 0.9545454545454546
+    },
+    "fr_academicpapers_34_[0]": {
+        "TEDS": 0.9859300496365714,
+        "TEDS_structure_only": 1.0
+    },
+    "fr_newspaper_36_outdoor_underexposure_flashlight-on_top_crease_blur_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "fr_newspaper_36_indoor_light_blur_crease_top_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "fr_newspaper_36_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "fr_newspaper_38_indoor_light_blur_right_crease_bend-out_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "fr_newspaper_38_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "fr_newspaper_38_indoor_light_screen_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "fr_newspaper_38_outdoor_underexposure_flashlight-on_top_crease_blur_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "hi_book_10_indoor_light_top_crease_bend-in_blur_[0]": {
+        "TEDS": 0.7989824506310247,
+        "TEDS_structure_only": 0.9189189189189189
+    },
+    "hi_book_10_[0]": {
+        "TEDS": 0.8359981544506538,
+        "TEDS_structure_only": 0.8717948717948718
+    },
+    "hi_book_10_indoor_light_shadow_top_bend-in_crease_[0]": {
+        "TEDS": 0.7747627058474411,
+        "TEDS_structure_only": 0.8717948717948718
+    },
+    "hi_book_10_outdoor_underexposure_flashlight-on_top_bend-in_crease_[0]": {
+        "TEDS": 0.7892647166775265,
+        "TEDS_structure_only": 0.8947368421052632
+    },
+    "id_academicpaper_38_indoor_light_top_crease_shadow_[0]": {
+        "TEDS": 0.9852403122398525,
+        "TEDS_structure_only": 1.0
+    },
+    "id_academicpaper_38_[0]": {
+        "TEDS": 0.9852403122398525,
+        "TEDS_structure_only": 1.0
+    },
+    "id_academicpaper_38_outdoor_light_top_crease_[0]": {
+        "TEDS": 0.9852403122398525,
+        "TEDS_structure_only": 1.0
+    },
+    "id_academicpaper_38_indoor_light_oblique_bend-in_crease_[0]": {
+        "TEDS": 0.9852403122398525,
+        "TEDS_structure_only": 1.0
+    },
+    "id_exampaper_24_indoor_light_top_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "id_exampaper_24_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "id_exampaper_24_indoor_light_shadow_top_bend-in_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "id_exampaper_24_outdoor_light_top_bend-out_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "id_financialreport_10_outdoor_light_oblique_[0]": {
+        "TEDS": 0.8436762416995558,
+        "TEDS_structure_only": 0.8888888888888888
+    },
+    "id_financialreport_10_outdoor_light_oblique_[1]": {
+        "TEDS": 0.9703282206299447,
+        "TEDS_structure_only": 1.0
+    },
+    "id_financialreport_10_[0]": {
+        "TEDS": 0.8501577231810372,
+        "TEDS_structure_only": 0.8888888888888888
+    },
+    "id_financialreport_10_[1]": {
+        "TEDS": 0.9703282206299447,
+        "TEDS_structure_only": 1.0
+    },
+    "id_financialreport_10_indoor_light_top_bend-out_shadow_[0]": {
+        "TEDS": 0.8258521676254817,
+        "TEDS_structure_only": 0.8981481481481481
+    },
+    "id_financialreport_10_indoor_light_top_bend-out_shadow_[1]": {
+        "TEDS": 0.9244818256456188,
+        "TEDS_structure_only": 0.9655172413793104
+    },
+    "id_financialreport_10_indoor_light_top_hold_wrinkle_[0]": {
+        "TEDS": 0.8850044654442802,
+        "TEDS_structure_only": 0.9444444444444444
+    },
+    "id_financialreport_10_indoor_light_top_hold_wrinkle_[1]": {
+        "TEDS": 0.9703282206299447,
+        "TEDS_structure_only": 1.0
+    },
+    "id_financialreport_12_[0]": {
+        "TEDS": 0.9139794504156207,
+        "TEDS_structure_only": 0.9574468085106383
+    },
+    "id_financialreport_12_indoor_light_top_crease_[0]": {
+        "TEDS": 0.8933825237016726,
+        "TEDS_structure_only": 0.9361702127659575
+    },
+    "id_financialreport_12_outdoor_light_top_shadow_crease_[0]": {
+        "TEDS": 0.8981349534363718,
+        "TEDS_structure_only": 0.9361702127659575
+    },
+    "id_financialreport_12_indoor_light_down_crease_[0]": {
+        "TEDS": 0.6285015032629995,
+        "TEDS_structure_only": 0.9113475177304965
+    },
+    "id_financialreport_13_indoor_light_shadow_top_bend-in_[0]": {
+        "TEDS": 0.9883024092489288,
+        "TEDS_structure_only": 1.0
+    },
+    "id_financialreport_13_indoor_light_shadow_top_bend-in_[1]": {
+        "TEDS": 0.9555379471499241,
+        "TEDS_structure_only": 1.0
+    },
+    "id_financialreport_13_[0]": {
+        "TEDS": 0.9893918263400436,
+        "TEDS_structure_only": 1.0
+    },
+    "id_financialreport_13_[1]": {
+        "TEDS": 0.9555379471499241,
+        "TEDS_structure_only": 1.0
+    },
+    "id_financialreport_13_indoor_light_top_bend-out_[0]": {
+        "TEDS": 0.989108860861832,
+        "TEDS_structure_only": 1.0
+    },
+    "id_financialreport_13_indoor_light_top_bend-out_[1]": {
+        "TEDS": 0.9555379471499241,
+        "TEDS_structure_only": 1.0
+    },
+    "id_financialreport_13_outdoor_light_top_bend-out_wrinkle_[0]": {
+        "TEDS": 0.9864878931198965,
+        "TEDS_structure_only": 1.0
+    },
+    "id_financialreport_13_outdoor_light_top_bend-out_wrinkle_[1]": {
+        "TEDS": 0.9555379471499241,
+        "TEDS_structure_only": 1.0
+    },
+    "id_financialreport_14_outdoor_light_shadow_top_wrinkle_blur_[0]": {
+        "TEDS": 0.5448388588840243,
+        "TEDS_structure_only": 0.8225108225108225
+    },
+    "id_financialreport_14_indoor_light_right_wrinkle_[0]": {
+        "TEDS": 0.39701299362203357,
+        "TEDS_structure_only": 0.6753246753246753
+    },
+    "id_financialreport_14_[0]": {
+        "TEDS": 0.8258072785952913,
+        "TEDS_structure_only": 0.8311688311688312
+    },
+    "id_financialreport_14_indoor_light_top_wrinkle_bend-in_shadow_[0]": {
+        "TEDS": 0.6659920623267156,
+        "TEDS_structure_only": 0.7705627705627706
+    },
+    "id_financialreport_15_outdoor_light_left_crease_[0]": {
+        "TEDS": 0.6786507279469057,
+        "TEDS_structure_only": 0.9271255060728745
+    },
+    "id_financialreport_15_[0]": {
+        "TEDS": 0.8366665832052029,
+        "TEDS_structure_only": 0.8502024291497976
+    },
+    "id_financialreport_15_indoor_light_top_bend-in_shadow_[0]": {
+        "TEDS": 0.892212163617804,
+        "TEDS_structure_only": 0.9271255060728745
+    },
+    "id_financialreport_15_indoor_light_top_bend-in_crease_blur_[0]": {
+        "TEDS": 0.6911962406263261,
+        "TEDS_structure_only": 0.9473684210526316
+    },
+    "id_magazine_28_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.14024356181218922,
+        "TEDS_structure_only": 0.25
+    },
+    "id_magazine_28_indoor_light_top_bend-in_[1]": {
+        "TEDS": 0.4157154679270503,
+        "TEDS_structure_only": 0.5555555555555556
+    },
+    "id_magazine_28_indoor_light_top_bend-in_[2]": {
+        "TEDS": 0.44898742325212915,
+        "TEDS_structure_only": 0.6666666666666667
+    },
+    "id_magazine_28_[0]": {
+        "TEDS": 0.18278597021912535,
+        "TEDS_structure_only": 0.2727272727272727
+    },
+    "id_magazine_28_[1]": {
+        "TEDS": 0.4343355157920641,
+        "TEDS_structure_only": 0.5555555555555556
+    },
+    "id_magazine_28_[2]": {
+        "TEDS": 0.9423083853424411,
+        "TEDS_structure_only": 1.0
+    },
+    "id_magazine_28_indoor_light_top_hold_[0]": {
+        "TEDS": 0.12572424151789574,
+        "TEDS_structure_only": 0.2790697674418605
+    },
+    "id_magazine_28_indoor_light_top_hold_[1]": {
+        "TEDS": 0.2801479533363591,
+        "TEDS_structure_only": 0.5
+    },
+    "id_magazine_28_indoor_light_top_hold_[2]": {
+        "TEDS": 0.3900794636616983,
+        "TEDS_structure_only": 0.6666666666666667
+    },
+    "id_newspaper_45_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_newspaper_45_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_newspaper_45_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_newspaper_45_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_newspaper_45_indoor_light_left_shadow_blur_[0]": {
+        "TEDS": 0.8633704836320708,
+        "TEDS_structure_only": 1.0
+    },
+    "id_newspaper_45_indoor_light_left_shadow_blur_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_newspaper_45_indoor_light_left_shadow_blur_[2]": {
+        "TEDS": 0.41987868056515765,
+        "TEDS_structure_only": 0.5238095238095238
+    },
+    "id_newspaper_45_indoor_light_left_shadow_blur_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_newspaper_45_indoor_light_top_screen_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_newspaper_45_indoor_light_top_screen_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_newspaper_45_indoor_light_top_screen_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_newspaper_45_indoor_light_top_screen_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_newspaper_46_outdoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9124670057263559,
+        "TEDS_structure_only": 1.0
+    },
+    "id_newspaper_46_indoor_light_top_screen_[0]": {
+        "TEDS": 0.8912654113876985,
+        "TEDS_structure_only": 0.96
+    },
+    "id_newspaper_46_[0]": {
+        "TEDS": 0.978224068629602,
+        "TEDS_structure_only": 1.0
+    },
+    "id_note_41_outdoor_underexposure_flashlight-off_oblique_wrinkle_[0]": {
+        "TEDS": 0.8719387755102042,
+        "TEDS_structure_only": 1.0
+    },
+    "id_note_41_indoor_light_right_bend-out_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "id_note_41_[0]": {
+        "TEDS": 0.9761904761904762,
+        "TEDS_structure_only": 1.0
+    },
+    "id_note_41_indoor_light_right_bend-in_[0]": {
+        "TEDS": 0.8906219630709427,
+        "TEDS_structure_only": 1.0
+    },
+    "id_textbook_20_outdoor_underexposure_flashlight-off_top_wrinkle_[0]": {
+        "TEDS": 0.9491701692786407,
+        "TEDS_structure_only": 0.9534883720930233
+    },
+    "id_textbook_20_[0]": {
+        "TEDS": 0.9956817971856174,
+        "TEDS_structure_only": 1.0
+    },
+    "id_textbook_20_indoor_light_oblique_wrinkle_[0]": {
+        "TEDS": 0.9491701692786407,
+        "TEDS_structure_only": 0.9534883720930233
+    },
+    "id_textbook_20_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9491701692786407,
+        "TEDS_structure_only": 0.9534883720930233
+    },
+    "it_academicpaper_37_indoor_light_oblique_wrinkle_bend-out_[0]": {
+        "TEDS": 0.9997511199601792,
+        "TEDS_structure_only": 1.0
+    },
+    "it_academicpaper_37_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9987348597975776,
+        "TEDS_structure_only": 1.0
+    },
+    "it_academicpaper_37_outdoor_light_top_bend-in_wrinkle_[0]": {
+        "TEDS": 0.9997511199601792,
+        "TEDS_structure_only": 1.0
+    },
+    "it_academicpaper_37_[0]": {
+        "TEDS": 0.9997511199601792,
+        "TEDS_structure_only": 1.0
+    },
+    "it_financialreport_11_outdoor_light_top_bend-in_wrinkle_blur_[0]": {
+        "TEDS": 0.9936877099377099,
+        "TEDS_structure_only": 1.0
+    },
+    "it_financialreport_11_[0]": {
+        "TEDS": 0.9936877099377099,
+        "TEDS_structure_only": 1.0
+    },
+    "it_financialreport_11_indoor_light_top_bend-out_wrinkle_[0]": {
+        "TEDS": 0.9936877099377099,
+        "TEDS_structure_only": 1.0
+    },
+    "it_financialreport_11_indoor_light_shadow_top_bend-in_[0]": {
+        "TEDS": 0.8128928728928729,
+        "TEDS_structure_only": 0.8175675675675675
+    },
+    "it_financialreport_12_outdoor_light_top_wrinkle_bend-out_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "it_financialreport_12_outdoor_light_top_wrinkle_bend-out_[1]": {
+        "TEDS": 0.5,
+        "TEDS_structure_only": 0.5
+    },
+    "it_financialreport_12_indoor_light_shadow_top_bend-in_[0]": {
+        "TEDS": 0.9361702127659575,
+        "TEDS_structure_only": 0.9361702127659575
+    },
+    "it_financialreport_12_indoor_light_shadow_top_bend-in_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "it_financialreport_12_indoor_light_top_screen_[0]": {
+        "TEDS": 0.9361702127659575,
+        "TEDS_structure_only": 0.9361702127659575
+    },
+    "it_financialreport_12_indoor_light_top_screen_[1]": {
+        "TEDS": 0.9968253968253968,
+        "TEDS_structure_only": 1.0
+    },
+    "it_financialreport_12_[0]": {
+        "TEDS": 0.9361702127659575,
+        "TEDS_structure_only": 0.9361702127659575
+    },
+    "it_financialreport_12_[1]": {
+        "TEDS": 0.9111111111111111,
+        "TEDS_structure_only": 0.9111111111111111
+    },
+    "it_financialreport_13_indoor_light_shadow_top_bend-out_[0]": {
+        "TEDS": 0.8864427934777712,
+        "TEDS_structure_only": 1.0
+    },
+    "it_financialreport_13_[0]": {
+        "TEDS": 0.8952083599593067,
+        "TEDS_structure_only": 1.0
+    },
+    "it_financialreport_13_indoor_light_shadow_top_bend-in_[0]": {
+        "TEDS": 0.8864427934777712,
+        "TEDS_structure_only": 1.0
+    },
+    "it_financialreport_13_outdoor_light_top_crease_bend-in_hold_[0]": {
+        "TEDS": 0.8864427934777712,
+        "TEDS_structure_only": 1.0
+    },
+    "it_newspaper_48_indoor_light_top_bend-out_[0]": {
+        "TEDS": 0.9611075901710576,
+        "TEDS_structure_only": 1.0
+    },
+    "it_newspaper_48_indoor_light_top_bend-out_[1]": {
+        "TEDS": 0.9699800076375318,
+        "TEDS_structure_only": 1.0
+    },
+    "it_newspaper_48_indoor_light_top_screen_[0]": {
+        "TEDS": 0.9891891891891892,
+        "TEDS_structure_only": 1.0
+    },
+    "it_newspaper_48_indoor_light_top_screen_[1]": {
+        "TEDS": 0.9728649762351197,
+        "TEDS_structure_only": 1.0
+    },
+    "it_newspaper_48_outdoor_underexposure_flashlight-on_top_bend-in_[0]": {
+        "TEDS": 0.919989631986536,
+        "TEDS_structure_only": 1.0
+    },
+    "it_newspaper_48_outdoor_underexposure_flashlight-on_top_bend-in_[1]": {
+        "TEDS": 0.970565057008719,
+        "TEDS_structure_only": 1.0
+    },
+    "it_newspaper_48_[0]": {
+        "TEDS": 0.9891891891891892,
+        "TEDS_structure_only": 1.0
+    },
+    "it_newspaper_48_[1]": {
+        "TEDS": 0.9830985915492958,
+        "TEDS_structure_only": 1.0
+    },
+    "it_slide_7_indoor_light_top_shadow_wrinkle_[0]": {
+        "TEDS": 0.9925969371130662,
+        "TEDS_structure_only": 1.0
+    },
+    "it_slide_7_indoor_light_left_wrinkle_bend-in_[0]": {
+        "TEDS": 0.9925969371130662,
+        "TEDS_structure_only": 1.0
+    },
+    "it_slide_7_[0]": {
+        "TEDS": 0.9925969371130662,
+        "TEDS_structure_only": 1.0
+    },
+    "it_slide_7_outdoor_underexposure_flashlight-off_shadow_right_wrinkle_[0]": {
+        "TEDS": 0.9925969371130662,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_academicpaper_36_outdoor_underexposure_flashlight-on_top_crease_blur_[0]": {
+        "TEDS": 0.9490740740740741,
+        "TEDS_structure_only": 0.9583333333333334
+    },
+    "jp_academicpaper_36_indoor_light_top_shadow_bend-in_[0]": {
+        "TEDS": 0.9583333333333334,
+        "TEDS_structure_only": 0.9583333333333334
+    },
+    "jp_academicpaper_36_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_academicpaper_36_indoor_light_top_crease_[0]": {
+        "TEDS": 0.9523809523809523,
+        "TEDS_structure_only": 0.9583333333333334
+    },
+    "jp_financialreport_11_outdoor_underexposure_flashlight-off_top_wrinkle_[0]": {
+        "TEDS": 0.4091111322505532,
+        "TEDS_structure_only": 0.6428571428571428
+    },
+    "jp_financialreport_11_outdoor_underexposure_flashlight-off_top_wrinkle_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "jp_financialreport_11_[0]": {
+        "TEDS": 0.6142120686194737,
+        "TEDS_structure_only": 0.675
+    },
+    "jp_financialreport_11_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "jp_financialreport_11_indoor_light_top_wrinkle_bend-in_[0]": {
+        "TEDS": 0.27846637944963026,
+        "TEDS_structure_only": 0.3375
+    },
+    "jp_financialreport_11_indoor_light_top_wrinkle_bend-in_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "jp_financialreport_11_indoor_light_shadow_top_bend-out_[0]": {
+        "TEDS": 0.7921811415324489,
+        "TEDS_structure_only": 0.863013698630137
+    },
+    "jp_financialreport_11_indoor_light_shadow_top_bend-out_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "jp_financialreport_12_outdoor_light_shadow_top_crease_[0]": {
+        "TEDS": 0.8333528774371437,
+        "TEDS_structure_only": 0.8578199052132701
+    },
+    "jp_financialreport_12_[0]": {
+        "TEDS": 0.7584859268343119,
+        "TEDS_structure_only": 0.7903930131004366
+    },
+    "jp_financialreport_12_indoor_light_right_bend-in_blur_[0]": {
+        "TEDS": 0.6615077329022351,
+        "TEDS_structure_only": 0.7587719298245614
+    },
+    "jp_financialreport_12_indoor_light_right_crease_shadow_[0]": {
+        "TEDS": 0.6931277373520235,
+        "TEDS_structure_only": 0.8
+    },
+    "jp_financialreport_13_indoor_light_top_wrinkle_hold_[0]": {
+        "TEDS": 0.9684607046710947,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_financialreport_13_[0]": {
+        "TEDS": 0.8056130969628363,
+        "TEDS_structure_only": 0.8333333333333334
+    },
+    "jp_financialreport_13_outdoor_light_shadow_left_wrinkle_[0]": {
+        "TEDS": 0.6959401880870721,
+        "TEDS_structure_only": 0.7346938775510203
+    },
+    "jp_financialreport_13_indoor_light_top_bend-in_wrinkle_[0]": {
+        "TEDS": 0.3287671232876712,
+        "TEDS_structure_only": 0.3287671232876712
+    },
+    "jp_financialreport_15_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.45316819451916146,
+        "TEDS_structure_only": 0.5017543859649123
+    },
+    "jp_financialreport_15_[0]": {
+        "TEDS": 0.8156779661016949,
+        "TEDS_structure_only": 0.8192090395480226
+    },
+    "jp_financialreport_15_indoor_light_top_bend-out_[0]": {
+        "TEDS": 0.9591061472351488,
+        "TEDS_structure_only": 0.9887005649717514
+    },
+    "jp_financialreport_15_outdoor_light_left_wrinkle_[0]": {
+        "TEDS": 0.9632841644350665,
+        "TEDS_structure_only": 0.9887005649717514
+    },
+    "jp_magazine_28_indoor_light_top_crease_bend-in_[0]": {
+        "TEDS": 0.7015472855808991,
+        "TEDS_structure_only": 0.7142857142857143
+    },
+    "jp_magazine_28_outdoor_light_top_crease_[0]": {
+        "TEDS": 0.58249966653328,
+        "TEDS_structure_only": 0.5918367346938775
+    },
+    "jp_magazine_28_[0]": {
+        "TEDS": 0.7097505668934241,
+        "TEDS_structure_only": 0.7142857142857143
+    },
+    "jp_magazine_30_indoor_light_left_wrinkle_bend-out_[0]": {
+        "TEDS": 0.8892898190248065,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_magazine_30_outdoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.8932423467278627,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_magazine_30_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "jp_magazine_30_indoor_light_down_wrinkle_[0]": {
+        "TEDS": 0.8530471200761589,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_academicpaper_39_indoor_light_top_wrinkle_bend-in_[0]": {
+        "TEDS": 0.8757676345134235,
+        "TEDS_structure_only": 0.8823529411764706
+    },
+    "ko_academicpaper_39_outdoor_light_top_hold_[0]": {
+        "TEDS": 0.9941406812357836,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_academicpaper_39_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.993414693336953,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_academicpaper_39_[0]": {
+        "TEDS": 0.9941406812357836,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_exampaper_24_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_exampaper_24_outdoor_light_left_crease_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_exampaper_24_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9583333333333334,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_exampaper_24_indoor_light_oblique_crease_hold_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_exampaper_25_indoor_light_top_[0]": {
+        "TEDS": 0.9642857142857143,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_exampaper_25_[0]": {
+        "TEDS": 0.9642857142857143,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_exampaper_25_outdoor_underexposure_flashlight-on_left_blur_[0]": {
+        "TEDS": 0.9642857142857143,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_12_[0]": {
+        "TEDS": 0.4347826086956522,
+        "TEDS_structure_only": 0.6956521739130435
+    },
+    "ko_financialreport_12_[1]": {
+        "TEDS": 0.9494631185807656,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_12_[2]": {
+        "TEDS": 0.952295918367347,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_12_[3]": {
+        "TEDS": 0.9397936507936508,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_12_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.5925925925925926,
+        "TEDS_structure_only": 0.7037037037037037
+    },
+    "ko_financialreport_12_indoor_light_top_wrinkle_[1]": {
+        "TEDS": 0.9494631185807656,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_12_indoor_light_top_wrinkle_[2]": {
+        "TEDS": 0.952295918367347,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_12_indoor_light_top_wrinkle_[3]": {
+        "TEDS": 0.9464603174603174,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_12_outdoor_light_top_hold_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ko_financialreport_12_outdoor_light_top_hold_[1]": {
+        "TEDS": 0.9494631185807656,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_12_outdoor_light_top_hold_[2]": {
+        "TEDS": 0.952295918367347,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_12_outdoor_light_top_hold_[3]": {
+        "TEDS": 0.9131269841269841,
+        "TEDS_structure_only": 0.96
+    },
+    "ko_financialreport_12_indoor_light_top_wrinkle_hold_[0]": {
+        "TEDS": 0.4347826086956522,
+        "TEDS_structure_only": 0.6956521739130435
+    },
+    "ko_financialreport_12_indoor_light_top_wrinkle_hold_[1]": {
+        "TEDS": 0.9494631185807656,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_12_indoor_light_top_wrinkle_hold_[2]": {
+        "TEDS": 0.952295918367347,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_12_indoor_light_top_wrinkle_hold_[3]": {
+        "TEDS": 0.9397936507936508,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_13_[0]": {
+        "TEDS": 0.8217736369910282,
+        "TEDS_structure_only": 0.8586956521739131
+    },
+    "ko_financialreport_13_[1]": {
+        "TEDS": 0.9018759018759019,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_13_[2]": {
+        "TEDS": 0.9285714285714286,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_13_indoor_light_top_crease_bend-in_[0]": {
+        "TEDS": 0.8461870255348516,
+        "TEDS_structure_only": 0.8913043478260869
+    },
+    "ko_financialreport_13_indoor_light_top_crease_bend-in_[1]": {
+        "TEDS": 0.29148629148629146,
+        "TEDS_structure_only": 0.36363636363636365
+    },
+    "ko_financialreport_13_indoor_light_top_crease_bend-in_[2]": {
+        "TEDS": 0.9285714285714286,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_13_outdoor_light_top_crease_[0]": {
+        "TEDS": 0.8421842650103519,
+        "TEDS_structure_only": 0.8804347826086957
+    },
+    "ko_financialreport_13_outdoor_light_top_crease_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ko_financialreport_13_outdoor_light_top_crease_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ko_financialreport_13_indoor_light_top_crease_[0]": {
+        "TEDS": 0.9442374051069703,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_13_indoor_light_top_crease_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ko_financialreport_13_indoor_light_top_crease_[2]": {
+        "TEDS": 0.9285714285714286,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_14_indoor_light_top_shadow_[0]": {
+        "TEDS": 0.9640589569160998,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_14_indoor_light_top_shadow_[1]": {
+        "TEDS": 0.832941798941799,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_14_outdoor_underexposure_flashlight-off_top_[0]": {
+        "TEDS": 0.9640589569160998,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_14_outdoor_underexposure_flashlight-off_top_[1]": {
+        "TEDS": 0.832941798941799,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_14_[0]": {
+        "TEDS": 0.826530612244898,
+        "TEDS_structure_only": 0.8452380952380952
+    },
+    "ko_financialreport_14_[1]": {
+        "TEDS": 0.832941798941799,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_14_indoor_light_shadow_top_[0]": {
+        "TEDS": 0.9640589569160998,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_14_indoor_light_shadow_top_[1]": {
+        "TEDS": 0.832941798941799,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_15_indoor_indoor_light_top_[0]": {
+        "TEDS": 0.9602882205513784,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_15_indoor_indoor_light_top_[1]": {
+        "TEDS": 0.9391548463356973,
+        "TEDS_structure_only": 0.9680851063829787
+    },
+    "ko_financialreport_15_outdoor_light_oblique_[0]": {
+        "TEDS": 0.9602882205513784,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_15_outdoor_light_oblique_[1]": {
+        "TEDS": 0.8393321513002364,
+        "TEDS_structure_only": 0.8776595744680851
+    },
+    "ko_financialreport_15_[0]": {
+        "TEDS": 0.9602882205513784,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_15_[1]": {
+        "TEDS": 0.7984042553191489,
+        "TEDS_structure_only": 0.824468085106383
+    },
+    "ko_financialreport_15_indoor_light_top_bend-in_hold_[0]": {
+        "TEDS": 0.9049734630694384,
+        "TEDS_structure_only": 1.0
+    },
+    "ko_financialreport_15_indoor_light_top_bend-in_hold_[1]": {
+        "TEDS": 0.9391548463356973,
+        "TEDS_structure_only": 0.9680851063829787
+    },
+    "nl_academicpaper_39_indoor_light_left_crease_shadow_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_left_crease_shadow_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_left_crease_shadow_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_left_crease_shadow_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_left_crease_shadow_[4]": {
+        "TEDS": 0.2348615916955017,
+        "TEDS_structure_only": 0.23529411764705888
+    },
+    "nl_academicpaper_39_indoor_light_left_crease_shadow_[5]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_left_crease_shadow_[6]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_left_crease_shadow_[7]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_outdoor_light_top_crease_bend-in_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_outdoor_light_top_crease_bend-in_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_outdoor_light_top_crease_bend-in_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_outdoor_light_top_crease_bend-in_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_outdoor_light_top_crease_bend-in_[4]": {
+        "TEDS": 0.2348615916955017,
+        "TEDS_structure_only": 0.23529411764705888
+    },
+    "nl_academicpaper_39_outdoor_light_top_crease_bend-in_[5]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_outdoor_light_top_crease_bend-in_[6]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_outdoor_light_top_crease_bend-in_[7]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_[4]": {
+        "TEDS": 0.2348615916955017,
+        "TEDS_structure_only": 0.23529411764705888
+    },
+    "nl_academicpaper_39_[5]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_[6]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_[7]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_top_crease_shadow_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_top_crease_shadow_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_top_crease_shadow_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_top_crease_shadow_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_top_crease_shadow_[4]": {
+        "TEDS": 0.18685612614029568,
+        "TEDS_structure_only": 0.23529411764705888
+    },
+    "nl_academicpaper_39_indoor_light_top_crease_shadow_[5]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_top_crease_shadow_[6]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_academicpaper_39_indoor_light_top_crease_shadow_[7]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_exampaper_29_indoor_light_left_wrinkle_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_exampaper_29_indoor_light_left_wrinkle_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_exampaper_29_outdoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.8,
+        "TEDS_structure_only": 0.8
+    },
+    "nl_exampaper_29_outdoor_light_top_wrinkle_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_exampaper_29_[0]": {
+        "TEDS": 0.75,
+        "TEDS_structure_only": 0.75
+    },
+    "nl_exampaper_29_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_exampaper_29_indoor_light_top_wrinkle_blur_[0]": {
+        "TEDS": 0.8,
+        "TEDS_structure_only": 0.8
+    },
+    "nl_exampaper_29_indoor_light_top_wrinkle_blur_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_financialreport_12_outdoor_light_top_shadow_bend-in_[0]": {
+        "TEDS": 0.6591836734693877,
+        "TEDS_structure_only": 0.7402597402597403
+    },
+    "nl_financialreport_12_outdoor_light_top_shadow_bend-in_[1]": {
+        "TEDS": 0.7896969696969697,
+        "TEDS_structure_only": 0.9272727272727272
+    },
+    "nl_financialreport_12_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.8562112442230897,
+        "TEDS_structure_only": 0.8588235294117648
+    },
+    "nl_financialreport_12_indoor_light_top_wrinkle_[1]": {
+        "TEDS": 0.9272727272727272,
+        "TEDS_structure_only": 0.9272727272727272
+    },
+    "nl_financialreport_12_[0]": {
+        "TEDS": 0.8584107327141383,
+        "TEDS_structure_only": 0.8588235294117648
+    },
+    "nl_financialreport_12_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_financialreport_12_indoor_light_down_wrinkle_hold_[0]": {
+        "TEDS": 0.5688487169363272,
+        "TEDS_structure_only": 0.7142857142857143
+    },
+    "nl_financialreport_12_indoor_light_down_wrinkle_hold_[1]": {
+        "TEDS": 0.9272727272727272,
+        "TEDS_structure_only": 0.9272727272727272
+    },
+    "nl_financialreport_13_indoor_light_oblique_crease_blur_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_financialreport_13_indoor_light_oblique_crease_blur_[1]": {
+        "TEDS": 0.45971744352392263,
+        "TEDS_structure_only": 0.5185185185185186
+    },
+    "nl_financialreport_13_outdoor_light_top_shadow_wrinkle_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_financialreport_13_outdoor_light_top_shadow_wrinkle_[1]": {
+        "TEDS": 0.5008178666372646,
+        "TEDS_structure_only": 0.5384615384615384
+    },
+    "nl_financialreport_13_indoor_light_top_bend-in_wrinkle_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_financialreport_13_indoor_light_top_bend-in_wrinkle_[1]": {
+        "TEDS": 0.5004407927307789,
+        "TEDS_structure_only": 0.5384615384615384
+    },
+    "nl_financialreport_13_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "nl_financialreport_13_[1]": {
+        "TEDS": 0.4917313176295949,
+        "TEDS_structure_only": 0.5283018867924528
+    },
+    "nl_financialreport_16_[0]": {
+        "TEDS": 0.8526270157142686,
+        "TEDS_structure_only": 0.8695652173913043
+    },
+    "nl_financialreport_16_indoor_light_top_crease_[0]": {
+        "TEDS": 0.8526270157142686,
+        "TEDS_structure_only": 0.8695652173913043
+    },
+    "nl_financialreport_16_indoor_light_right_crease_[0]": {
+        "TEDS": 0.4936019839442525,
+        "TEDS_structure_only": 0.8521739130434782
+    },
+    "nl_slide_10_indoor_light_right_oblique_[0]": {
+        "TEDS": 0.9702150656769661,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_slide_10_indoor_light_oblique_wrinkle_[0]": {
+        "TEDS": 0.9608014024171491,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_slide_10_outdoor_light_top_wrinkle_shadow_[0]": {
+        "TEDS": 0.966862008477755,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_slide_10_[0]": {
+        "TEDS": 0.9702150656769661,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_slide_8_[0]": {
+        "TEDS": 0.9901867580390096,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_slide_8_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.9901867580390096,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_slide_8_outdoor_light_right_[0]": {
+        "TEDS": 0.8592578490142032,
+        "TEDS_structure_only": 0.896551724137931
+    },
+    "nl_slide_8_indoor_light_right_wrinkle_[0]": {
+        "TEDS": 0.9892044328998759,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_textbook_19_indoor_light_right_screen_[0]": {
+        "TEDS": 0.9680843498345181,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_textbook_19_outdoor_light_top_shadow_bend-out_[0]": {
+        "TEDS": 0.9680843498345181,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_textbook_19_[0]": {
+        "TEDS": 0.9680843498345181,
+        "TEDS_structure_only": 1.0
+    },
+    "nl_textbook_19_indoor_light_wrinkle_top_[0]": {
+        "TEDS": 0.9744157794315286,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_academicpaper_34_outdoor_underexposure_flashlight-off_top_bend-out_[0]": {
+        "TEDS": 0.9727272727272728,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_academicpaper_34_outdoor_underexposure_flashlight-off_top_bend-out_[1]": {
+        "TEDS": 0.9495798319327731,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_academicpaper_34_[0]": {
+        "TEDS": 0.9727272727272728,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_academicpaper_34_[1]": {
+        "TEDS": 0.9495798319327731,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_academicpaper_34_indoor_top_[0]": {
+        "TEDS": 0.9727272727272728,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_academicpaper_34_indoor_top_[1]": {
+        "TEDS": 0.9495798319327731,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_academicpaper_34_indoor_underexposure_flashlight-on_oblique_[0]": {
+        "TEDS": 0.9727272727272728,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_academicpaper_34_indoor_underexposure_flashlight-on_oblique_[1]": {
+        "TEDS": 0.9495798319327731,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_report_40_indoor_top_blur_[0]": {
+        "TEDS": 0.8939502786485545,
+        "TEDS_structure_only": 0.9090909090909091
+    },
+    "pt_report_40_indoor_top_blur_[1]": {
+        "TEDS": 0.768074979644886,
+        "TEDS_structure_only": 0.88
+    },
+    "pt_report_40_[0]": {
+        "TEDS": 0.9038632146285637,
+        "TEDS_structure_only": 0.9090909090909091
+    },
+    "pt_report_40_[1]": {
+        "TEDS": 0.9212878085441202,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_report_40_indoor_top_wrinkle_[0]": {
+        "TEDS": 0.9166666666666666,
+        "TEDS_structure_only": 0.9166666666666666
+    },
+    "pt_report_40_indoor_top_wrinkle_[1]": {
+        "TEDS": 0.9773478373478374,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_report_40_outdoor_right_shadow_[0]": {
+        "TEDS": 0.6879276637341153,
+        "TEDS_structure_only": 0.7333333333333334
+    },
+    "pt_report_40_outdoor_right_shadow_[1]": {
+        "TEDS": 0.9739561558752325,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_report_41_[0]": {
+        "TEDS": 0.9122601483665037,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_report_41_indoor_underexposure_flashlight-off_down_[0]": {
+        "TEDS": 0.537283560240082,
+        "TEDS_structure_only": 0.7
+    },
+    "pt_report_41_indoor_top_wrinkle_bend-out_[0]": {
+        "TEDS": 0.3789954337899544,
+        "TEDS_structure_only": 0.4444444444444444
+    },
+    "pt_report_41_outdoor_top_blur_[0]": {
+        "TEDS": 0.9694991785813042,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_report_42_outdoor_top_[0]": {
+        "TEDS": 0.9824467725686766,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_report_42_indoor_top_hold_[0]": {
+        "TEDS": 0.9824467725686766,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_report_42_[0]": {
+        "TEDS": 0.9824467725686766,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_report_42_indoor_top_bend-out_[0]": {
+        "TEDS": 0.9824467725686766,
+        "TEDS_structure_only": 1.0
+    },
+    "pt_report_43_indoor_right_crease_[0]": {
+        "TEDS": 0.7682414746687924,
+        "TEDS_structure_only": 0.7727272727272727
+    },
+    "pt_report_43_indoor_underexposure_flashlight-on_top_bend-out_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_report_43_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_report_43_outdoor_oblique_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_slide_16_indoor_top_bend-out_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_slide_16_indoor_top_bend-out_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_slide_16_indoor_top_bend-out_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_slide_16_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_slide_16_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_slide_16_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_slide_16_outdoor_top_hold_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_slide_16_outdoor_top_hold_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_slide_16_outdoor_top_hold_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_slide_16_indoor_top_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_slide_16_indoor_top_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "pt_slide_16_indoor_top_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ru_academicpaper_35_outdoor_underexposure_flashlight-on_wrinkle_down_hold_[0]": {
+        "TEDS": 0.9973118279569892,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_academicpaper_35_indoor_light_bend-in_wrinkle_down_hold_[0]": {
+        "TEDS": 0.9973118279569892,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_academicpaper_35_[0]": {
+        "TEDS": 0.9973118279569892,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_academicpaper_35_indoor_light_wrinkle_oblique_[0]": {
+        "TEDS": 0.9973118279569892,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_39_outdoor_light_bend-in_crease_top_hold_[0]": {
+        "TEDS": 0.9090909090909091,
+        "TEDS_structure_only": 0.9090909090909091
+    },
+    "ru_exampaper_39_outdoor_light_bend-in_crease_top_hold_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ru_exampaper_39_outdoor_light_bend-in_crease_top_hold_[2]": {
+        "TEDS": 0.9976470588235294,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_39_[0]": {
+        "TEDS": 0.6,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_39_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ru_exampaper_39_[2]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_39_indoor_light_crease_oblique_shadow_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ru_exampaper_39_indoor_light_crease_oblique_shadow_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ru_exampaper_39_indoor_light_crease_oblique_shadow_[2]": {
+        "TEDS": 0.9976470588235294,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_39_indoor_light_bend-out_top_shadow_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ru_exampaper_39_indoor_light_bend-out_top_shadow_[1]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ru_exampaper_39_indoor_light_bend-out_top_shadow_[2]": {
+        "TEDS": 0.9976470588235294,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_[2]": {
+        "TEDS": 0.9500589941715533,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_[3]": {
+        "TEDS": 0.2856140350877193,
+        "TEDS_structure_only": 0.4
+    },
+    "ru_exampaper_40_[4]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ru_exampaper_40_outdoor_underexposure_flashlight-on_crease_top_hold_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_outdoor_underexposure_flashlight-on_crease_top_hold_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_outdoor_underexposure_flashlight-on_crease_top_hold_[2]": {
+        "TEDS": 0.9830844427692346,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_outdoor_underexposure_flashlight-on_crease_top_hold_[3]": {
+        "TEDS": 0.3014035087719298,
+        "TEDS_structure_only": 0.4
+    },
+    "ru_exampaper_40_outdoor_underexposure_flashlight-on_crease_top_hold_[4]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ru_exampaper_40_indoor_light_crease_left_hold_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_indoor_light_crease_left_hold_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_indoor_light_crease_left_hold_[2]": {
+        "TEDS": 0.9830844427692346,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_indoor_light_crease_left_hold_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ru_exampaper_40_indoor_light_crease_left_hold_[4]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_indoor_light_crease_top_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_indoor_light_crease_top_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_indoor_light_crease_top_[2]": {
+        "TEDS": 0.9885205326330917,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_exampaper_40_indoor_light_crease_top_[3]": {
+        "TEDS": 0.2856140350877193,
+        "TEDS_structure_only": 0.4
+    },
+    "ru_exampaper_40_indoor_light_crease_top_[4]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_financialreport_4_indoor_light_crease_oblique_[0]": {
+        "TEDS": 0.693860286977651,
+        "TEDS_structure_only": 0.8351648351648352
+    },
+    "ru_financialreport_4_[0]": {
+        "TEDS": 0.8096112027285668,
+        "TEDS_structure_only": 0.8351648351648352
+    },
+    "ru_financialreport_4_indoor_underexposure_flashlight-on_crease_right_[0]": {
+        "TEDS": 0.7057076886602175,
+        "TEDS_structure_only": 0.8021978021978022
+    },
+    "ru_magazine_10_outdoor_light_bend-in_top_hold_[0]": {
+        "TEDS": 0.9714167284854095,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_magazine_10_indoor_light_top_screen_blur_[0]": {
+        "TEDS": 0.9720191135217567,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_magazine_10_[0]": {
+        "TEDS": 0.9728767464548614,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_magazine_11_[0]": {
+        "TEDS": 0.9462272823392786,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_magazine_11_[1]": {
+        "TEDS": 0.9657039794020567,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_magazine_11_[2]": {
+        "TEDS": 0.9702977277482927,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_magazine_11_indoor_light_top_screen_blur_[0]": {
+        "TEDS": 0.8693783774389865,
+        "TEDS_structure_only": 0.9574468085106383
+    },
+    "ru_magazine_11_indoor_light_top_screen_blur_[1]": {
+        "TEDS": 0.9556789655803368,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_magazine_11_indoor_light_top_screen_blur_[2]": {
+        "TEDS": 0.9702977277482927,
+        "TEDS_structure_only": 1.0
+    },
+    "ru_magazine_31_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ru_magazine_31_indoor_light_top_screen_blur_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "ru_newspaper_7_[0]": {
+        "TEDS": 0.7683658045887148,
+        "TEDS_structure_only": 1.0
+    },
+    "th_academicpaper_37_indoor_light_oblique_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "th_academicpaper_37_indoor_light_top_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "th_academicpaper_37_outdoor_light_top_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "th_academicpaper_37_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "th_academicpaper_47_indoor_light_top_hold_[0]": {
+        "TEDS": 0.8953518233179251,
+        "TEDS_structure_only": 0.9661016949152542
+    },
+    "th_academicpaper_47_[0]": {
+        "TEDS": 0.8784026707755521,
+        "TEDS_structure_only": 0.9491525423728814
+    },
+    "th_academicpaper_47_indoor_light_oblique_bend-in_[0]": {
+        "TEDS": 0.8461992809450436,
+        "TEDS_structure_only": 0.9152542372881356
+    },
+    "th_academicpaper_47_outdoor_light_oblique_[0]": {
+        "TEDS": 0.8953518233179251,
+        "TEDS_structure_only": 0.9661016949152542
+    },
+    "th_academicpaper_48_indoor_light_oblique_[0]": {
+        "TEDS": 0.8809014869027706,
+        "TEDS_structure_only": 0.9634146341463414
+    },
+    "th_academicpaper_48_outdoor_light_down_bend-out_wrinkle_[0]": {
+        "TEDS": 0.8793770966588682,
+        "TEDS_structure_only": 0.9634146341463414
+    },
+    "th_academicpaper_48_indoor_light_top_[0]": {
+        "TEDS": 0.8915722186100876,
+        "TEDS_structure_only": 0.975609756097561
+    },
+    "th_academicpaper_48_[0]": {
+        "TEDS": 0.8930966088539901,
+        "TEDS_structure_only": 0.975609756097561
+    },
+    "th_exampaper_31_[0]": {
+        "TEDS": 0.875,
+        "TEDS_structure_only": 0.875
+    },
+    "th_exampaper_31_indoor_light_top_wrinkle_hold_[0]": {
+        "TEDS": 0.875,
+        "TEDS_structure_only": 0.875
+    },
+    "th_exampaper_31_outdoor_light_top_hold_[0]": {
+        "TEDS": 0.875,
+        "TEDS_structure_only": 0.875
+    },
+    "th_exampaper_31_indoor_light_top_shadow_hold_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_10_indoor_light_down_screen_[0]": {
+        "TEDS": 0.9629149797570851,
+        "TEDS_structure_only": 0.9692307692307692
+    },
+    "th_report_10_indoor_light_down_screen_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_10_indoor_light_right_wrinkle_hold_[0]": {
+        "TEDS": 0.9629149797570851,
+        "TEDS_structure_only": 0.9692307692307692
+    },
+    "th_report_10_indoor_light_right_wrinkle_hold_[1]": {
+        "TEDS": 0.7828923510970791,
+        "TEDS_structure_only": 0.8
+    },
+    "th_report_10_outdoor_underexposure_flashlight-on_top_[0]": {
+        "TEDS": 0.9629149797570851,
+        "TEDS_structure_only": 0.9692307692307692
+    },
+    "th_report_10_outdoor_underexposure_flashlight-on_top_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_10_[0]": {
+        "TEDS": 0.9967611336032388,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_10_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_11_outdoor_underexposure_left_flashlight-on_wrinkle_[0]": {
+        "TEDS": 0.8412698412698413,
+        "TEDS_structure_only": 0.8571428571428572
+    },
+    "th_report_11_indoor_light_shadow_right_wrinkle_[0]": {
+        "TEDS": 0.8117283950617284,
+        "TEDS_structure_only": 0.8333333333333334
+    },
+    "th_report_11_indoor_light_down_screen_[0]": {
+        "TEDS": 0.982078853046595,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_11_[0]": {
+        "TEDS": 0.992831541218638,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_8_[0]": {
+        "TEDS": 0.9791666666666666,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_8_[1]": {
+        "TEDS": 0.9652777777777778,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_8_[2]": {
+        "TEDS": 0.9806939173518869,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_8_indoor_light_right_blur_[0]": {
+        "TEDS": 0.9652777777777778,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_8_indoor_light_right_blur_[1]": {
+        "TEDS": 0.9652777777777778,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_8_indoor_light_right_blur_[2]": {
+        "TEDS": 0.9806939173518869,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_8_indoor_light_top_hold_[0]": {
+        "TEDS": 0.9791666666666666,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_8_indoor_light_top_hold_[1]": {
+        "TEDS": 0.9791666666666666,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_8_indoor_light_top_hold_[2]": {
+        "TEDS": 0.9806939173518869,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_8_outdoor_underexposure_flashlight-on_down_[0]": {
+        "TEDS": 0.9791666666666666,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_8_outdoor_underexposure_flashlight-on_down_[1]": {
+        "TEDS": 0.9791666666666666,
+        "TEDS_structure_only": 1.0
+    },
+    "th_report_8_outdoor_underexposure_flashlight-on_down_[2]": {
+        "TEDS": 0.9581244729074425,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_academicpaper_16_[0]": {
+        "TEDS": 0.9931972789115646,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_academicpaper_20_bend-out_indoor_shadow_wrinkle_top_[0]": {
+        "TEDS": 0.8347985347985348,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_academicpaper_20_bend-out_indoor_shadow_wrinkle_top_[1]": {
+        "TEDS": 0.986030701754386,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_academicpaper_20_[0]": {
+        "TEDS": 0.9939182768451061,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_academicpaper_20_[1]": {
+        "TEDS": 0.9838377192982456,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_academicpaper_20_blur_outdoor_shadow_wrinkle_top_[0]": {
+        "TEDS": 0.9939182768451061,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_academicpaper_20_blur_outdoor_shadow_wrinkle_top_[1]": {
+        "TEDS": 0.9838377192982456,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_academicpaper_22_[0]": {
+        "TEDS": 0.3822341057635176,
+        "TEDS_structure_only": 0.5294117647058824
+    },
+    "vi_book_49_[0]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_book_49_[1]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_book_49_[2]": {
+        "TEDS": 1.0,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_exampaper_1_[0]": {
+        "TEDS": 0.2626964639455297,
+        "TEDS_structure_only": 0.4
+    },
+    "vi_financialreport_46_blur_crease_indoor_top_[0]": {
+        "TEDS": 0.9670995714148067,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_financialreport_46_[0]": {
+        "TEDS": 0.9701525843820074,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_financialreport_46_crease_hold_outdoor_top_[0]": {
+        "TEDS": 0.9699714249617175,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_financialreport_47_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "vi_financialreport_47_[1]": {
+        "TEDS": 0.359633377160388,
+        "TEDS_structure_only": 0.36734693877551017
+    },
+    "vi_financialreport_47_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "vi_financialreport_47_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "vi_financialreport_47_blur_indoor_light_top_[0]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "vi_financialreport_47_blur_indoor_light_top_[1]": {
+        "TEDS": 0.33601213818860887,
+        "TEDS_structure_only": 0.36
+    },
+    "vi_financialreport_47_blur_indoor_light_top_[2]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "vi_financialreport_47_blur_indoor_light_top_[3]": {
+        "TEDS": 0.0,
+        "TEDS_structure_only": 0.0
+    },
+    "vi_magazine_34_bend-in_indoor_shadow_light_top_[0]": {
+        "TEDS": 0.5636827742591289,
+        "TEDS_structure_only": 0.6571428571428571
+    },
+    "vi_magazine_34_[0]": {
+        "TEDS": 0.7323057030544715,
+        "TEDS_structure_only": 0.8714285714285714
+    },
+    "vi_textbook_26_bend-in_indoor_wrinkle_top_[0]": {
+        "TEDS": 0.14603174603174607,
+        "TEDS_structure_only": 0.23809523809523814
+    },
+    "vi_textbook_26_bend-in_indoor_wrinkle_top_[1]": {
+        "TEDS": 0.9293353705118411,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_textbook_26_[0]": {
+        "TEDS": 0.12420634920634921,
+        "TEDS_structure_only": 0.23809523809523814
+    },
+    "vi_textbook_26_[1]": {
+        "TEDS": 0.9293353705118411,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_textbook_43_[0]": {
+        "TEDS": 0.7272727272727273,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_textbook_43_[1]": {
+        "TEDS": 0.8,
+        "TEDS_structure_only": 0.8
+    },
+    "vi_textbook_43_[2]": {
+        "TEDS": 0.2833333333333333,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_textbook_43_bend-in_outdoor_top_[0]": {
+        "TEDS": 0.7272727272727273,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_textbook_43_bend-in_outdoor_top_[1]": {
+        "TEDS": 0.7904761904761904,
+        "TEDS_structure_only": 0.8
+    },
+    "vi_textbook_43_bend-in_outdoor_top_[2]": {
+        "TEDS": 0.2694444444444444,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_textbook_43_bend-in_indoor_top_[0]": {
+        "TEDS": 0.6328671328671329,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_textbook_43_bend-in_indoor_top_[1]": {
+        "TEDS": 0.8,
+        "TEDS_structure_only": 0.8
+    },
+    "vi_textbook_43_bend-in_indoor_top_[2]": {
+        "TEDS": 0.25555555555555554,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_textbook_43_blur_hold_indoor_shadow_top_[0]": {
+        "TEDS": 0.7024127832951362,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_textbook_43_blur_hold_indoor_shadow_top_[1]": {
+        "TEDS": 0.7857142857142857,
+        "TEDS_structure_only": 0.8
+    },
+    "vi_textbook_43_blur_hold_indoor_shadow_top_[2]": {
+        "TEDS": 0.21759259259259267,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_textbook_45_[0]": {
+        "TEDS": 0.9640516428016428,
+        "TEDS_structure_only": 1.0
+    },
+    "vi_textbook_45_bend-out_blur_hold_indoor_top_[0]": {
+        "TEDS": 0.9957070707070708,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_academicpaper_7_indoor_light_top_crease_bend-in_[0]": {
+        "TEDS": 0.8116244735073517,
+        "TEDS_structure_only": 0.8214285714285714
+    },
+    "zh-CHT_academicpaper_7_outdoor_light_top_crease_[0]": {
+        "TEDS": 0.8116244735073517,
+        "TEDS_structure_only": 0.8214285714285714
+    },
+    "zh-CHT_academicpaper_7_indoor_light_shadow_top_crease_[0]": {
+        "TEDS": 0.8116244735073517,
+        "TEDS_structure_only": 0.8214285714285714
+    },
+    "zh-CHT_academicpaper_7_[0]": {
+        "TEDS": 0.8116244735073517,
+        "TEDS_structure_only": 0.8214285714285714
+    },
+    "zh-CHT_exampaper_0_indoor_light_shadow_top_crease_[0]": {
+        "TEDS": 0.9643074171817487,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_exampaper_0_outdoor_light_top_screen_reflection_[0]": {
+        "TEDS": 0.9643074171817487,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_exampaper_0_[0]": {
+        "TEDS": 0.9643074171817487,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_exampaper_0_indoor_light_down_crease_[0]": {
+        "TEDS": 0.9586255989999306,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_exampaper_1_indoor_light_oblique_wrinkle_[0]": {
+        "TEDS": 0.3476190476190476,
+        "TEDS_structure_only": 0.6666666666666667
+    },
+    "zh-CHT_exampaper_1_[0]": {
+        "TEDS": 0.3476190476190476,
+        "TEDS_structure_only": 0.8333333333333334
+    },
+    "zh-CHT_exampaper_1_indoor_light_top_screen_reflection_[0]": {
+        "TEDS": 0.4031746031746031,
+        "TEDS_structure_only": 0.8333333333333334
+    },
+    "zh-CHT_exampaper_1_outdoor_light_top_wrinkle_bend-in_[0]": {
+        "TEDS": 0.3476190476190476,
+        "TEDS_structure_only": 0.8333333333333334
+    },
+    "zh-CHT_exampaper_11_outdoor_light_top_screen_reflection_[0]": {
+        "TEDS": 0.90037284144427,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_exampaper_11_indoor_light_shadow_top_hold_[0]": {
+        "TEDS": 0.90037284144427,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_exampaper_11_indoor_light_shadow_top_bend-out_[0]": {
+        "TEDS": 0.90037284144427,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_exampaper_11_[0]": {
+        "TEDS": 0.90037284144427,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_financialreport_12_indoor_light_shadow_oblique_wrinkle_[0]": {
+        "TEDS": 0.6773461702942045,
+        "TEDS_structure_only": 0.8970588235294118
+    },
+    "zh-CHT_financialreport_12_indoor_light_left_wrinkle_bend-in_[0]": {
+        "TEDS": 0.5255136458110118,
+        "TEDS_structure_only": 0.7205882352941176
+    },
+    "zh-CHT_financialreport_12_[0]": {
+        "TEDS": 0.7955581220737887,
+        "TEDS_structure_only": 0.9411764705882353
+    },
+    "zh-CHT_financialreport_12_outdoor_light_left_wrinkle_blur_[0]": {
+        "TEDS": 0.7630862036425474,
+        "TEDS_structure_only": 0.9705882352941176
+    },
+    "zh-CHT_financialreport_4_outdoor_light_shadow_top_blur_[0]": {
+        "TEDS": 0.9879336349924586,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_financialreport_4_outdoor_light_shadow_top_blur_[1]": {
+        "TEDS": 0.5771531100478469,
+        "TEDS_structure_only": 0.631578947368421
+    },
+    "zh-CHT_financialreport_4_outdoor_light_shadow_top_blur_[2]": {
+        "TEDS": 0.6461538461538462,
+        "TEDS_structure_only": 0.8
+    },
+    "zh-CHT_financialreport_4_[0]": {
+        "TEDS": 0.9879336349924586,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_financialreport_4_[1]": {
+        "TEDS": 0.5837320574162679,
+        "TEDS_structure_only": 0.631578947368421
+    },
+    "zh-CHT_financialreport_4_[2]": {
+        "TEDS": 0.9838056680161943,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_financialreport_4_indoor_light_top_bend-in_crease_[0]": {
+        "TEDS": 0.9879336349924586,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_financialreport_4_indoor_light_top_bend-in_crease_[1]": {
+        "TEDS": 0.5837320574162679,
+        "TEDS_structure_only": 0.631578947368421
+    },
+    "zh-CHT_financialreport_4_indoor_light_top_bend-in_crease_[2]": {
+        "TEDS": 0.9838056680161943,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_financialreport_4_indoor_light_shadow_top_crease_[0]": {
+        "TEDS": 0.9879336349924586,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_financialreport_4_indoor_light_shadow_top_crease_[1]": {
+        "TEDS": 0.5837320574162679,
+        "TEDS_structure_only": 0.631578947368421
+    },
+    "zh-CHT_financialreport_4_indoor_light_shadow_top_crease_[2]": {
+        "TEDS": 0.9794197031039136,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_financialreport_5_[0]": {
+        "TEDS": 0.6737637362637363,
+        "TEDS_structure_only": 0.75
+    },
+    "zh-CHT_financialreport_5_[1]": {
+        "TEDS": 0.7344877344877345,
+        "TEDS_structure_only": 0.75
+    },
+    "zh-CHT_financialreport_5_[2]": {
+        "TEDS": 0.7367037724180581,
+        "TEDS_structure_only": 0.75
+    },
+    "zh-CHT_financialreport_5_indoor_light_shadow_top_crease_[0]": {
+        "TEDS": 0.5948717948717949,
+        "TEDS_structure_only": 0.6666666666666667
+    },
+    "zh-CHT_financialreport_5_indoor_light_shadow_top_crease_[1]": {
+        "TEDS": 0.7228535353535354,
+        "TEDS_structure_only": 0.75
+    },
+    "zh-CHT_financialreport_5_indoor_light_shadow_top_crease_[2]": {
+        "TEDS": 0.4858534322820037,
+        "TEDS_structure_only": 0.7857142857142857
+    },
+    "zh-CHT_financialreport_5_indoor_light_shadow_left__[0]": {
+        "TEDS": 0.4835164835164836,
+        "TEDS_structure_only": 0.6666666666666667
+    },
+    "zh-CHT_financialreport_5_indoor_light_shadow_left__[1]": {
+        "TEDS": 0.8594877344877345,
+        "TEDS_structure_only": 0.875
+    },
+    "zh-CHT_financialreport_5_indoor_light_shadow_left__[2]": {
+        "TEDS": 0.6195887445887446,
+        "TEDS_structure_only": 0.7142857142857143
+    },
+    "zh-CHT_financialreport_5_outdoor_light_down_bend-in_[0]": {
+        "TEDS": 0.7032967032967032,
+        "TEDS_structure_only": 0.7333333333333334
+    },
+    "zh-CHT_financialreport_5_outdoor_light_down_bend-in_[1]": {
+        "TEDS": 0.7344877344877345,
+        "TEDS_structure_only": 0.75
+    },
+    "zh-CHT_financialreport_5_outdoor_light_down_bend-in_[2]": {
+        "TEDS": 0.5929962894248608,
+        "TEDS_structure_only": 0.8571428571428572
+    },
+    "zh-CHT_magazine_40_outdoor_light_shadow_top_blur_[0]": {
+        "TEDS": 0.9148745519713262,
+        "TEDS_structure_only": 0.9247311827956989
+    },
+    "zh-CHT_magazine_40_indoor_light_top_bend-out_[0]": {
+        "TEDS": 0.9193548387096774,
+        "TEDS_structure_only": 0.9247311827956989
+    },
+    "zh-CHT_magazine_40_indoor_light_shadow_top_bend-in_[0]": {
+        "TEDS": 0.9202508960573477,
+        "TEDS_structure_only": 0.9247311827956989
+    },
+    "zh-CHT_magazine_40_[0]": {
+        "TEDS": 0.9229390681003584,
+        "TEDS_structure_only": 0.9247311827956989
+    },
+    "zh-CHT_magazine_41_[0]": {
+        "TEDS": 0.9881656804733728,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_magazine_41_indoor_shadow_light_top_bend-out_[0]": {
+        "TEDS": 0.9002535925612849,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_magazine_41_outdoor_underexposure_flashlight-on_down_blur_[0]": {
+        "TEDS": 0.9881656804733728,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_magazine_41_indoor_light_top_wrinkle_hold_[0]": {
+        "TEDS": 0.9002535925612849,
+        "TEDS_structure_only": 1.0
+    },
+    "zh-CHT_magazine_47_[0]": {
+        "TEDS": 0.658921036769138,
+        "TEDS_structure_only": 0.8354430379746836
+    },
+    "zh-CHT_magazine_47_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.2719923185113058,
+        "TEDS_structure_only": 0.35443037974683544
+    },
+    "zh-CHT_magazine_47_indoor_light_top_screen_reflection_[0]": {
+        "TEDS": 0.33684950773558375,
+        "TEDS_structure_only": 0.4810126582278481
+    },
+    "zh-CHT_magazine_47_outdoor_underexposure_flashlight-on_oblique_[0]": {
+        "TEDS": 0.05498214865303497,
+        "TEDS_structure_only": 0.10126582278481011
+    },
+    "es_exampaper_34_outdoor_underexposure_flashlight-on_top_crease_[0]": {
+        "TEDS": 0.9985994397759104,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_34_[0]": {
+        "TEDS": 0.927170868347339,
+        "TEDS_structure_only": 0.9285714285714286
+    },
+    "es_exampaper_34_indoor_light_top_bend-in_[0]": {
+        "TEDS": 0.9985994397759104,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_34_indoor_light_oblique_crease_bend-in_[0]": {
+        "TEDS": 0.9985994397759104,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_[0]": {
+        "TEDS": 0.9591489929305055,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_[1]": {
+        "TEDS": 0.9634484563055992,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_[2]": {
+        "TEDS": 0.9586935252569928,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_[3]": {
+        "TEDS": 0.9554729584141349,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_indoor_light_right_crease_[0]": {
+        "TEDS": 0.9591489929305055,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_indoor_light_right_crease_[1]": {
+        "TEDS": 0.9577821927331026,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_indoor_light_right_crease_[2]": {
+        "TEDS": 0.9633421789768539,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_indoor_light_right_crease_[3]": {
+        "TEDS": 0.9554729584141349,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_outdoor_underexposure_flashlight-on_right_crease_[0]": {
+        "TEDS": 0.9591489929305055,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_outdoor_underexposure_flashlight-on_right_crease_[1]": {
+        "TEDS": 0.9634484563055992,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_outdoor_underexposure_flashlight-on_right_crease_[2]": {
+        "TEDS": 0.9641161727849035,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_outdoor_underexposure_flashlight-on_right_crease_[3]": {
+        "TEDS": 0.9554729584141349,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_indoor_light_left_bend-in_[0]": {
+        "TEDS": 0.9591489929305055,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_indoor_light_left_bend-in_[1]": {
+        "TEDS": 0.9649667220889798,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_indoor_light_left_bend-in_[2]": {
+        "TEDS": 0.9633421789768539,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_35_indoor_light_left_bend-in_[3]": {
+        "TEDS": 0.9554729584141349,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_36_outdoor_underexposure_flashlight-on_top_crease_[0]": {
+        "TEDS": 0.8464469253942938,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_36_indoor_light_right_crease_[0]": {
+        "TEDS": 0.8228324159102192,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_36_[0]": {
+        "TEDS": 0.8544676084149768,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_36_indoor_light_top_crease_bend-out_[0]": {
+        "TEDS": 0.8503377035985732,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_42_indoor_light_top_wrinkle_[0]": {
+        "TEDS": 0.9997077732320281,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_42_indoor_light_top_crease_[0]": {
+        "TEDS": 0.9982109785443413,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_42_[0]": {
+        "TEDS": 0.9997102289191538,
+        "TEDS_structure_only": 1.0
+    },
+    "es_exampaper_42_outdoor_light_right_wrinkle_[0]": {
+        "TEDS": 0.45320197044334976,
+        "TEDS_structure_only": 0.5172413793103448
+    },
+    "es_paper_39_outdoor_underexposure_flashlight-off_top_shadow_crease_[0]": {
+        "TEDS": 0.8666666666666667,
+        "TEDS_structure_only": 0.8666666666666667
+    },
+    "es_paper_39_outdoor_underexposure_flashlight-off_top_shadow_crease_[1]": {
+        "TEDS": 0.9662878787878788,
+        "TEDS_structure_only": 1.0
+    },
+    "es_paper_39_[0]": {
+        "TEDS": 0.8666666666666667,
+        "TEDS_structure_only": 0.8666666666666667
+    },
+    "es_paper_39_[1]": {
+        "TEDS": 0.9670594837261504,
+        "TEDS_structure_only": 1.0
+    },
+    "es_paper_39_indoor_light_top_screen_blur_[0]": {
+        "TEDS": 0.8466666666666667,
+        "TEDS_structure_only": 0.8666666666666667
+    },
+    "es_paper_39_indoor_light_top_screen_blur_[1]": {
+        "TEDS": 0.929405162738496,
+        "TEDS_structure_only": 1.0
+    },
+    "es_paper_39_indoor_light_top_crease_[0]": {
+        "TEDS": 0.8666666666666667,
+        "TEDS_structure_only": 0.8666666666666667
+    },
+    "es_paper_39_indoor_light_top_crease_[1]": {
+        "TEDS": 0.9670594837261504,
+        "TEDS_structure_only": 1.0
+    }
+}

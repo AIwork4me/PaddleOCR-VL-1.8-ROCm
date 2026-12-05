@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T22:35:00+08:00",
+  "updated_at": "2026-12-05T17:52:00+08:00",
   "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
   "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
   "stages": {
@@ -242,17 +242,18 @@
       "next": "run 2,720-page inference after OmniDocBench full run, then run_eval.ps1 -Mode full"
     },
     "inference": {
-      "status": "RUNNING",
-      "pages_done": 1217,
+      "status": "STOPPED_AT_93_6_PERCENT",
+      "pages_done": 2546,
       "pages_total": 2720,
+      "coverage": 0.936029,
+      "wall_hours": 34,
       "languages_complete": [
         "en",
         "zh"
       ],
-      "rate_pages_per_min": 1.5,
-      "eta_hours": "15-17",
-      "scheduling": "single process; digital pages first, then photographed pages by image size ascending; 6-min stall watchdog; 17-page blocklist for pathological long-generation pages",
-      "record": "benchmarks/mdpbench/INFERENCE_RUN_2026-12-04.md"
+      "missing_pages": 174,
+      "missing_reason": "pathological photographed pages exceeding the 3-minute no-progress watchdog threshold (default max_new_tokens budget); recorded in tmp/mdpbench-skip.json and logs",
+      "scheduling": "single process; digital first then photographed by size; 3-min stall watchdog; blocklist"
     },
     "partial_evaluation": {
       "status": "PREPARED",
@@ -264,6 +265,39 @@
         "coverage": 0.2235,
         "languages": 17
       }
+    },
+    "evaluation": {
+      "status": "PASS_PARTIAL_COVERAGE",
+      "evaluator": "official MDPBench MultimodalOCR@5770b5c9 full mode",
+      "evaluated_pages": 2546,
+      "coverage": 0.936029,
+      "overall": {
+        "all": 91.3,
+        "digit": 93.5,
+        "photo": 90.6
+      },
+      "per_language_overall": {
+        "DE": 94.1,
+        "EN": 93.9,
+        "ES": 84.6,
+        "FR": 93.7,
+        "ID": 91,
+        "IT": 92.4,
+        "NL": 91.6,
+        "PT": 91.9,
+        "VI": 89.9,
+        "AR": 93.3,
+        "HI": 93.6,
+        "JP": 85,
+        "KO": 93.7,
+        "RU": 90.9,
+        "TH": 90.7,
+        "ZH": 94.5,
+        "ZH-T": 86.7
+      },
+      "report": "docs/VL09_MDPBENCH_BENCHMARK_2026-12-05.md",
+      "evidence": "evidence/mdpbench-partial-2546/",
+      "duration_seconds": 811.6
     }
   }
 }

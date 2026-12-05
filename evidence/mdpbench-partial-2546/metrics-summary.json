@@ -1,0 +1,68 @@
+{
+  "schema": "vl18-mdpbench-result/1",
+  "run_name": "vl18_mdpbench_partial_2026-12-05",
+  "mode": "full",
+  "evaluator": "official MDPBench (MultimodalOCR @ 5770b5c9) full mode",
+  "overall": {
+    "all": 91.3,
+    "digit": 93.5,
+    "photo": 90.6
+  },
+  "raw_metrics": {
+    "text_edit_dist": 0.06765070845095618,
+    "formula_edit_dist": 0.18117437547311255,
+    "formula_cdm": 0.9060256064690031,
+    "table_teds": 0.7276118625999587,
+    "table_teds_structure_only": 0.7689339619360969,
+    "reading_order_edit_dist": 0.10221704725224769
+  },
+  "reported_0_100": {
+    "text_accuracy": 93.23,
+    "formula_edit_accuracy": 81.88,
+    "formula_cdm": 90.6,
+    "table_teds": 72.76,
+    "table_teds_structure_only": 76.89,
+    "reading_order_accuracy": 89.78
+  },
+  "coverage": {
+    "gt_total_pages": 2720,
+    "evaluated_pages": 2546,
+    "coverage": 0.936029,
+    "languages": {
+      "Arabic": 159,
+      "Dutch": 149,
+      "French": 133,
+      "German": 157,
+      "Hindi": 158,
+      "Indonesian": 153,
+      "Italian": 160,
+      "Japanese": 150,
+      "Korean": 156,
+      "Portuguese": 158,
+      "Russian": 134,
+      "Spanish": 160,
+      "Thai": 145,
+      "Traditional-Chinese": 152,
+      "Vietnamese": 102,
+      "english": 160,
+      "simplified_chinese": 160
+    }
+  },
+  "duration_seconds": 811.6,
+  "cdm_env": {
+    "texlive_root": "C:\\Users\\AMD\\texlive\\2026",
+    "texlive_bin": "C:\\Users\\AMD\\texlive\\2026\\bin\\windows",
+    "magick_dir": "C:\\Users\\AMD\\Desktop\\paddleocr\\cdm-tools\\imagemagick",
+    "cjk_sty": "c:/Users/AMD/texlive/2026/texmf-dist/tex/latex/cjk/texinput/CJK.sty",
+    "cjk_font": "gkai",
+    "workers": 8
+  },
+  "subset_sha256": "4c143eca298968f23cf614f97c3c719ef8f40d636bac35c42035321fbc240132",
+  "evidence": {
+    "run_dir": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\outputs\\vl18\\MDPBench\\vl18_mdpbench_partial_2026-12-05",
+    "metric_result": "vl18_mdpbench_partial_2026-12-05/preds_result/preds_result_metric_result.json",
+    "calculate_scores_log": "vl18_mdpbench_partial_2026-12-05/calculate_scores.log",
+    "pdf_validation_log": "vl18_mdpbench_partial_2026-12-05/pdf_validation.log",
+    "run_summary": "vl18_mdpbench_partial_2026-12-05/run_summary.json"
+  }
+}
