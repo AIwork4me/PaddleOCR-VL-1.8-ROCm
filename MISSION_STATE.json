@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:20:00+08:00",
+  "updated_at": "2026-12-05T18:12:00+08:00",
   "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
   "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
   "stages": {
@@ -329,5 +329,13 @@
       "evidence": "evidence/verify-probe/"
     },
     "repo_private": true
-  }
+  },
+  "handoff": "docs/HANDOFF_2026-12-05.md",
+  "remaining_work": [
+    "MDPBench 174 pathological pages (93.6% -> 100%) via long-stall or documented token-cap pass, then re-run scripts/finalize-mdpbench.ps1 -Mode full",
+    "VL03 GPU layout (PP-DocLayoutV4 on CPU today; no paddlepaddle-rocm wheel)",
+    "VL10 official score alignment (no published VL-1.8 score)",
+    "VL11 long-run stability + warm/cold performance",
+    "VL12 release gate before any public publication"
+  ]
 }
