@@ -70,12 +70,36 @@ CDM > 0.85 (raw 0-1 scale). Reference PaddleOCR-VL-1.6 local results: text
   zh_cjk_same 1.000 / zh_near 0.947 (grouped All 0.9450). Caveat: formula
   scores use a Windows-native CDM backend and are not bit-comparable with the
   official leaderboard's xelatex stack; report with that qualifier.
-- Remaining: run the 2,720-page inference (queued after OmniDocBench full run),
-  then `benchmarks/mdpbench/run_eval.ps1 -Mode full`.
 - Metric aggregation differs from OmniDocBench (page-level mean of available
   text/formula/table task scores x100, with digital/photo/language breakdowns),
   so cross-benchmark numbers are not directly comparable.
 - See `benchmarks/mdpbench/README.md`.
+
+### Official result -- 2,546 / 2,720 pages (93.6% coverage), 2026-12-05
+
+| Metric | Raw | Reported (0-100) |
+|---|---:|---:|
+| Overall official MDPBench score | -- | **91.3** |
+| -- digital | -- | 93.5 |
+| -- photographed | -- | 90.6 |
+| Text Edit-distance | 0.067651 | 93.23 |
+| Formula Edit-distance | 0.181174 | 81.88 |
+| Formula CDM | 0.906026 | 90.60 |
+| Table TEDS | 0.727612 | 72.76 |
+| Reading-order Edit-distance | 0.102217 | 89.78 |
+
+Per-language overall: DE 94.1, EN 93.9, ES 84.6, FR 93.7, ID 91.0, IT 92.4,
+NL 91.6, PT 91.9, VI 89.9 (Latin avg 91.5); AR 93.3, HI 93.6, JP 85.0,
+KO 93.7, RU 90.9, TH 90.7, ZH 94.5, ZH-T 86.7 (Non-Latin avg 91.1).
+
+Inference: GPU_HYBRID, single process, digital-first/size-ordered scheduling,
+3-minute stall watchdog; 2,546 pages in ~34 h. **174 photographed pages were
+skipped** as pathological (newspaper/report photos with >3-20 min/page
+generation at the default `max_new_tokens=0` budget). This is therefore an
+**explicitly partial-coverage official evaluation**: the GT subset is the exact
+set of 2,546 predictions, and the numbers must not be quoted as the full
+2,720-page score. Full report: `docs/VL09_MDPBENCH_BENCHMARK_2026-12-05.md`;
+evidence: `evidence/mdpbench-partial-2546/`.
 
 ### Full 1,651-page inference (2026-12-04)
 
