@@ -1,0 +1,10 @@
+{
+  "init_s": 10.990251400042325,
+  "inputs": [
+    {
+      "input": "C:\\Users\\AMD\\Desktop\\paddleocr\\PaddleOCR-VL-1.8-ROCm\\tmp\\probe-input.png",
+      "pages": 1,
+      "seconds": 14.041476200101897
+    }
+  ]
+}

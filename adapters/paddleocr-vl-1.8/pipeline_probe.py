@@ -53,7 +53,9 @@ def main() -> int:
         stem = Path(inp).stem
         for i, res in enumerate(results):
             res.save_to_json(str(out / f"{stem}_p{i}.json"))
-            res.save_to_markdown(str(out / f"{stem}_p{i}"))
+            page_dir = out / f"{stem}_p{i}"
+            page_dir.mkdir(parents=True, exist_ok=True)
+            res.save_to_markdown(str(page_dir))
         timings["inputs"].append({"input": inp, "pages": len(results), "seconds": dt})
         print(f"{inp}: {len(results)} page(s) in {dt:.1f}s", flush=True)
     (out / "timings.json").write_text(json.dumps(timings, indent=2), encoding="utf-8")

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:52:00+08:00",
+  "updated_at": "2026-12-05T18:20:00+08:00",
   "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
   "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
   "stages": {
@@ -299,5 +299,35 @@
       "evidence": "evidence/mdpbench-partial-2546/",
       "duration_seconds": 811.6
     }
+  },
+  "final_delivery": {
+    "report": "docs/FINAL_DELIVERY_2026-12-05.md",
+    "omnidocbench_full": {
+      "status": "PASS",
+      "pages": 1651,
+      "metrics": {
+        "text": 0.029693,
+        "ro": 0.116099,
+        "teds": 95.949,
+        "cdm": 98.3123
+      }
+    },
+    "mdpbench_partial": {
+      "status": "PARTIAL_PASS",
+      "pages": 2546,
+      "of": 2720,
+      "coverage": 0.936029,
+      "overall": 91.3,
+      "text": 93.23,
+      "formula": 81.88,
+      "teds": 72.76,
+      "cdm": 90.6
+    },
+    "adapter_verify": {
+      "status": "VERIFY_OK",
+      "probe_seconds": 14,
+      "evidence": "evidence/verify-probe/"
+    },
+    "repo_private": true
   }
 }
