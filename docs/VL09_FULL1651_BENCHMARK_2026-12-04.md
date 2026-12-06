@@ -43,6 +43,24 @@ Note: the generic `validate_predictions.py` step exits 1 because it has no
 GT-empty allowance and counts the 1 genuine empty prediction as invalid; the
 GT-aware strict gate is authoritative and passes.
 
+## Official PaddleOCR-VL-1.8 reference (target)
+
+Official PaddleOCR-VL-1.8 scores (provided by the project side, used as the
+reproduction target): **total 97.44**; text Edit-distance 0.0258; formula CDM
+98.35; table TEDS 96.56; table structure TEDS-S 98.31; reading-order Edit-distance
+0.1131. The official total equals the mean of text accuracy `(1-edit)*100`,
+formula CDM and table TEDS.
+
+| Metric | Official | Local (this run) | Delta |
+|---|---:|---:|---:|
+| Total | 97.44 | **97.10** | -0.34 |
+| Text Edit-distance | 0.0258 | 0.029693 | +0.0039 |
+| Formula CDM | 98.35 | 98.3123 | -0.038 |
+| Table TEDS | 96.56 | 95.9490 | -0.61 |
+| Table structure TEDS-S | 98.31 | 97.8615 | -0.45 |
+| Reading-order Edit-distance | 0.1131 | 0.116099 | +0.0030 |
+
+Local reproduction level: **99.65% of the official total**.
 ## Comparison (same machine, same harness)
 
 | Metric | PaddleOCR-VL-1.6 (llama.cpp HIP, 2026-08-06) | PaddleOCR-VL-1.8 (this run) | Delta |

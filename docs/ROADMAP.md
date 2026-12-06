@@ -17,7 +17,7 @@ VL00-VL12 plan.
 | VL08 smoke & stratified qualification | **PASS (rep-10 four-metric)** | next: 130-page stratified sample + CPU-vs-GPU quality comparison |
 | VL09 full 1,651-page evaluation | **PASS (local baseline)** | text 0.0297 / RO 0.1161 / TEDS 95.95 / CDM 98.31; 1650/1651 valid (1 known failure); see docs/VL09_FULL1651_BENCHMARK_2026-12-04.md |
 | VL09 (MDPBench) | **PASS (100% coverage, documented mixed decoding)** | 2,720/2,720 pages evaluated with the official evaluator: overall **90.2** (text 92.36 / formula Edit 81.93 / TEDS 69.51 / CDM 90.60); 2,546 pages official-default + 174 pages fixed decoding variant (repetition penalty + token cap + KV cache) to fix sub-legible-page hallucination loops; docs/VL09_MDPBENCH_FULL2720_2026-12-06.md |
-| VL10 official score alignment / root cause | **PARTIAL (PENDING official)** | official VL-1.8 no published score; local baseline beats VL-1.6 on all four metrics (+delta table in report) |
+| VL10 official score alignment / root cause | **COMPARED against official target** | Official PaddleOCR-VL-1.8 scores (provided as target): OmniDocBench 97.44, MDPBench 91.02. Local: OmniDocBench **97.10** (99.65%), MDPBench **90.2** (99.10%, 100% coverage with documented decoding variant). Gaps analysed in docs/TEST_RESULTS_2026-12-06.md |
 | VL11 performance & stability | PARTIAL | baseline documented in docs/PERFORMANCE.md; batching is currently inert; long-run stability pending |
 | VL12 clean-room reproduction / audit / RC | NOT_RUN | docs, negative tests, evidence pack, release gate |
 

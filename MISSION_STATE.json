@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T16:20:00+08:00",
+  "updated_at": "2026-12-06T17:45:00+08:00",
   "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
   "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
   "stages": {
@@ -132,30 +132,59 @@
       "report": "docs/VL09_FULL1651_BENCHMARK_2026-12-04.md"
     },
     "VL10_official_score_alignment": {
-      "status": "PARTIAL_PENDING_OFFICIAL_SCORE",
-      "note": "No public PaddleOCR-VL-1.8 OmniDocBench score exists; local baseline vs validated VL-1.6 reference shows improvement on all four metrics",
-      "comparison": {
-        "text": {
-          "vl16": 0.035251,
-          "vl18": 0.029693,
-          "delta": -0.005558
+      "status": "COMPARED_AGAINST_OFFICIAL_TARGET",
+      "official_reference": {
+        "source": "PaddleOCR-VL-1.8 official benchmark scores provided by the project side (benchmark target for ROCm reproduction)",
+        "omnidocbench_v16": {
+          "total": 97.44,
+          "text_edit": 0.0258,
+          "formula_cdm": 98.35,
+          "table_teds": 96.56,
+          "table_teds_structure": 98.31,
+          "reading_order_edit": 0.1131
         },
-        "reading_order": {
-          "vl16": 0.129328,
-          "vl18": 0.116099,
-          "delta": -0.013229
-        },
-        "teds": {
-          "vl16": 92.9792,
-          "vl18": 95.949,
-          "delta": 2.9698
-        },
-        "cdm": {
-          "vl16": 96.5605,
-          "vl18": 98.3123,
-          "delta": 1.7518
+        "mdpbench": {
+          "total": 91.02,
+          "digital": 93.51,
+          "photographed": 90.08,
+          "text": 92.99,
+          "formula": 87.2,
+          "table": 78.7,
+          "reading_order": 89.55,
+          "latin": 90.93,
+          "non_latin": 91.8
         }
-      }
+      },
+      "local_reproduction": {
+        "omnidocbench_v16": {
+          "total": 97.1,
+          "text_edit": 0.029693,
+          "formula_cdm": 98.3123,
+          "table_teds": 95.949,
+          "table_teds_structure": 97.8615,
+          "reading_order_edit": 0.116099,
+          "delta_total": -0.34,
+          "pct_of_official": 99.65
+        },
+        "mdpbench": {
+          "total": 90.2,
+          "digital": 93.2,
+          "photographed": 89.3,
+          "text": 92.36,
+          "formula_edit": 81.93,
+          "formula_cdm": 90.6,
+          "table": 69.51,
+          "reading_order": 88.79,
+          "latin": 90.2,
+          "non_latin": 90.1,
+          "delta_total": -0.82,
+          "pct_of_official": 99.1,
+          "coverage": 1,
+          "mixed_decoding_caveat": "174/2720 pages fixed decoding variant; pure-default 2546 subset total 91.3"
+        }
+      },
+      "note": "Official PaddleOCR-VL-1.8 scores provided by the project side are the reproduction target. Local reproduction: OmniDocBench 97.10/97.44 (99.65%), MDPBench 90.2/91.02 (99.10%, 100% coverage with documented mixed decoding).",
+      "test_results": "docs/TEST_RESULTS_2026-12-06.md"
     },
     "VL11_performance_stability": {
       "status": "PARTIAL",
@@ -337,9 +366,60 @@
   "handoff": "docs/HANDOFF_2026-12-05.md",
   "remaining_work": [
     "VL03 GPU layout (PP-DocLayoutV4 still on CPU; no paddlepaddle-rocm wheel)",
-    "VL10 official score alignment (no published PaddleOCR-VL-1.8 score)",
+    "VL10 official-score alignment follow-up only if leaderboard submission is requested",
     "VL11 long-run stability + warm/cold performance",
     "VL12 release gate before any public publication",
     "Optional: pure-official-default rerun of the 174 fixed pages (40-70 h) to remove the mixed-decoding caveat"
-  ]
+  ],
+  "official_reference": {
+    "source": "PaddleOCR-VL-1.8 official benchmark scores provided by the project side (benchmark target for ROCm reproduction)",
+    "omnidocbench_v16": {
+      "total": 97.44,
+      "text_edit": 0.0258,
+      "formula_cdm": 98.35,
+      "table_teds": 96.56,
+      "table_teds_structure": 98.31,
+      "reading_order_edit": 0.1131
+    },
+    "mdpbench": {
+      "total": 91.02,
+      "digital": 93.51,
+      "photographed": 90.08,
+      "text": 92.99,
+      "formula": 87.2,
+      "table": 78.7,
+      "reading_order": 89.55,
+      "latin": 90.93,
+      "non_latin": 91.8
+    }
+  },
+  "local_reproduction": {
+    "omnidocbench_v16": {
+      "total": 97.1,
+      "text_edit": 0.029693,
+      "formula_cdm": 98.3123,
+      "table_teds": 95.949,
+      "table_teds_structure": 97.8615,
+      "reading_order_edit": 0.116099,
+      "delta_total": -0.34,
+      "pct_of_official": 99.65
+    },
+    "mdpbench": {
+      "total": 90.2,
+      "digital": 93.2,
+      "photographed": 89.3,
+      "text": 92.36,
+      "formula_edit": 81.93,
+      "formula_cdm": 90.6,
+      "table": 69.51,
+      "reading_order": 88.79,
+      "latin": 90.2,
+      "non_latin": 90.1,
+      "delta_total": -0.82,
+      "pct_of_official": 99.1,
+      "coverage": 1,
+      "mixed_decoding_caveat": "174/2720 pages fixed decoding variant; pure-default 2546 subset total 91.3"
+    }
+  },
+  "test_results": "docs/TEST_RESULTS_2026-12-06.md"
 }

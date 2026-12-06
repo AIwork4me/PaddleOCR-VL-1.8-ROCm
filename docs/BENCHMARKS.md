@@ -1,8 +1,42 @@
 # Benchmark status
 
-Updated 2026-12-03. No official PaddleOCR-VL-1.8 benchmark score has been
-published by the model owner; the numbers below are local engineering evidence,
-not leaderboard claims.
+## Official PaddleOCR-VL-1.8 reference vs local AMD ROCm reproduction (2026-12-06)
+
+Official scores (provided by the project side) are the baseline target for this
+ROCm reproduction; local numbers come from the same official evaluators.
+
+### OmniDocBench v1.6 (full 1,651 pages)
+
+| Metric | Official | Local | Delta |
+|---|---:|---:|---:|
+| **Total** | **97.44** | **97.10** | **-0.34** |
+| Text Edit-distance | 0.0258 | 0.029693 | +0.0039 |
+| Formula CDM | 98.35 | 98.3123 | -0.038 |
+| Table TEDS | 96.56 | 95.9490 | -0.61 |
+| Table structure TEDS-S | 98.31 | 97.8615 | -0.45 |
+| Reading-order Edit-distance | 0.1131 | 0.116099 | +0.0030 |
+
+### MDPBench (public set, 2,720 pages, 100% coverage)
+
+| Metric | Official | Local | Delta |
+|---|---:|---:|---:|
+| **Total** | **91.02** | **90.2** | **-0.82** |
+| Digital documents | 93.51 | 93.2 | -0.31 |
+| Photographed documents | 90.08 | 89.3 | -0.78 |
+| Text recognition | 92.99 | 92.36 | -0.63 |
+| Table recognition (TEDS) | 78.70 | 69.51 | -9.19 |
+| Reading order | 89.55 | 88.79 | -0.76 |
+| Latin languages | 90.93 | 90.2 | -0.73 |
+| Non-Latin languages | 91.80 | 90.1 | -1.70 |
+
+Formula recognition official 87.20; local components: formula Edit accuracy 81.93 and
+formula CDM 90.60 (different aggregation granularity). Local MDPBench total is the
+official evaluator Overall All; 174/2,720 pages use a documented fixed decoding
+variant (see docs/VL09_MDPBENCH_FULL2720_2026-12-06.md).
+
+All-test-results summary: docs/TEST_RESULTS_2026-12-06.md.
+
+## Earlier local records (before official comparison)
 
 ## OmniDocBench v1.6
 
