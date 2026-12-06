@@ -21,7 +21,7 @@ OmniDocBench v1.6 and MDPBench evaluation glue.
 | OmniDocBench v1.6 dataset + Windows native CDM | **READY - CDM gate PASS** | `evidence/cdm/verify-windows-2026-12-03.log` |
 | Representative 10-page four-metric smoke | **PASS** - text 0.0070 / RO 0.1497 / TEDS 96.98 / CDM 99.77 | `docs/vl08-representative-smoke-2026-12-03.md` |
 | Full 1,651-page OmniDocBench | **PASS** - text 0.0297 / RO 0.1161 / TEDS 95.95 / CDM 98.31 | `docs/VL09_FULL1651_BENCHMARK_2026-12-04.md` |
-| MDPBench | **partial official eval: overall 91.3 on 2,546/2,720 pages (93.6%)** | `docs/VL09_MDPBENCH_BENCHMARK_2026-12-05.md` |
+| MDPBench | **full-coverage official eval: overall 90.2 on 2,720/2,720 pages** (2,546 default + 174 documented fixed decoding; pure-default 2,546 subset: 91.3) | `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md` |
 
 Detailed stage-by-stage mission status: `docs/ROADMAP.md`. Latest progress review:
 `docs/PROGRESS_REVIEW_2026-12-03.md`.
@@ -86,8 +86,9 @@ docs/                        Environment, backend proof, performance, benchmarks
   timeouts are open performance/reliability items (docs/PERFORMANCE.md).
 - WSL is not installed on this machine; CDM runs natively on Windows.
 - OmniDocBench full-set evaluation is done (`docs/VL09_FULL1651_BENCHMARK_2026-12-04.md`);
-  MDPBench has a 93.6%-coverage official evaluation (`docs/VL09_MDPBENCH_BENCHMARK_2026-12-05.md`);
-  the remaining 174 MDPBench photographed pages are an explicitly documented gap; see docs/ROADMAP.md.
+  MDPBench full-coverage official evaluation is done
+  (`docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`, mixed decoding documented);
+  see docs/ROADMAP.md for remaining enablement items.
 
 ## License / third-party notices
 

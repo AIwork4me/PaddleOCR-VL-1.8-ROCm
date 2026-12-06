@@ -1,0 +1,30 @@
+# MDPBench official full end-to-end evaluation template (all four metrics).
+# Used by run_eval.ps1 -Mode full.  CDM needs the Windows-native bridge:
+#   python apply_cdm_patch.py
+end2end_eval:
+  metrics:
+    text_block:
+      metric:
+        - Edit_dist
+    display_formula:
+      metric:
+        - Edit_dist
+        - CDM
+    table:
+      metric:
+        - TEDS
+        - Edit_dist
+    reading_order:
+      metric:
+        - Edit_dist
+  dataset:
+    dataset_name: end2end_dataset
+    ground_truth:
+      data_path: 'C:/Users/AMD/Desktop/paddleocr/mdpbench/logs/eval_ready/partial/gt_subset.json'
+    prediction:
+      data_path: 'C:/Users/AMD/Desktop/paddleocr/mdpbench/logs/eval_ready/partial/preds'
+    match_method: quick_match
+    # Optional per-page filter (page_attribute match), e.g.:
+    # filter:
+    #   language: english
+

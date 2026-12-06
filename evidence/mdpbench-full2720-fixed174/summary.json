@@ -1,0 +1,52 @@
+{
+    "schema":  "vl18-mdpbench-partial-summary/1",
+    "finished_at":  "2026-12-06T16:05:22.2292871+08:00",
+    "mode":  "full",
+    "run_name":  "vl18_mdpbench_full2720_fixed174_2026-12-06",
+    "eval_exit_code":  0,
+    "prediction_dirs":  [
+                            "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_missing_fixed",
+                            "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720",
+                            "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partA",
+                            "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partB",
+                            "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partC",
+                            "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partD"
+                        ],
+    "subset_stats":  {
+                         "gt_total_pages":  2720,
+                         "prediction_files":  2720,
+                         "subset_pages":  2720,
+                         "coverage":  1.0,
+                         "subset_sha256":  "73886c8bc3f5faac6c72210b461045ac012590b77f17d5c762f3300b7a9bb6d4",
+                         "languages":  {
+                                           "Arabic":  160,
+                                           "Dutch":  160,
+                                           "French":  160,
+                                           "German":  160,
+                                           "Hindi":  160,
+                                           "Indonesian":  160,
+                                           "Italian":  160,
+                                           "Japanese":  160,
+                                           "Korean":  160,
+                                           "Portuguese":  160,
+                                           "Russian":  160,
+                                           "Spanish":  160,
+                                           "Thai":  160,
+                                           "Traditional-Chinese":  160,
+                                           "Vietnamese":  160,
+                                           "english":  160,
+                                           "simplified_chinese":  160
+                                       },
+                         "prediction_dirs":  [
+                                                 "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_missing_fixed",
+                                                 "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720",
+                                                 "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partA",
+                                                 "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partB",
+                                                 "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partC",
+                                                 "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\predictions\\vl18_rocm_mdpbench_2720_partD"
+                                             ],
+                         "merged_prediction_dir":  "C:\\Users\\AMD\\Desktop\\paddleocr\\mdpbench\\logs\\eval_ready\\partial\\preds",
+                         "gt_subset_path":  "C:\\Users\\AMD\\Desktop\\paddleocr\\mdpbench\\logs\\eval_ready\\partial\\gt_subset.json"
+                     },
+    "evidence_dir":  "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\outputs\\vl18\\MDPBench"
+}

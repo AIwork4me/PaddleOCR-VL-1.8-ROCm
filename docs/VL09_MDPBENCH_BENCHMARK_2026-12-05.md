@@ -1,5 +1,11 @@
 # VL09 -- PaddleOCR-VL-1.8 MDPBench official evaluation (partial coverage run)
 
+> **Follow-up (2026-12-06):** the missing 174 pages were rerun with a documented
+> fixed decoding configuration, and the full **2,720/2,720** official evaluation is
+> complete: overall **90.2** (digital 93.2 / photo 89.3). See
+> `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`. This file remains the pure-default
+> 2,546-page subset record (overall 91.3).
+
 - Date: 2026-12-04 07:25 -> 2026-12-05 17:15 (inference); evaluation 2026-12-05 17:34 -> 17:48
 - Machine: AMD Ryzen AI MAX+ PRO 395 / Radeon 8060S (gfx1151), Windows 11 26200.9974
 - Backend: **GPU_HYBRID** (PaddleOCR-VL-1.8-0.9B on ROCm gfx1151 bf16 + sdpa MATH;
@@ -58,42 +64,3 @@ text, formula (Edit + CDM) and table TEDS.)
 | **Latin Avg** | **91.5** | **Non-Latin Avg** | **91.1** |
 
 ## Inference methodology (reproducible)
-
-- Adapter: `adapters/paddleocr-vl-1.8/run_adapter.py`, page list
-  `mdpbench/manifests/mdpbench-pages.txt` (2,720 pages), four parallel
-  prediction directories merged by the finalize helper.
-- Watchdog: `scripts/run-adapter-with-watchdog.ps1` with resume-by-md,
-  per-page ledger, 3-minute no-progress stall kill (pathological pages are
-  skipped and recorded), no BOM in JSON.
-- Ordering: digital pages first, then photographed pages by file size,
-  blocklist excluded; single inference process (parallel GPU processes were
-  measured slower on this iGPU).
-- Total inference wall time: ~34 h for 2,546 pages (~48 s/page mean incl.
-  6-minute stalls and restarts).
-
-## Scoring
-
-```powershell
-scripts\finalize-mdpbench.ps1 -Mode full   # merge + GT subset + official eval + evidence
-```
-
-## Evidence
-
-- `evidence/mdpbench-partial-2546/` -- metrics summary, subset stats,
-  run summary, config, official per-page/per-table/per-sample results,
-  calculate_scores and pdf_validation logs.
-- Full local evidence: `omnidocbench-amd-windows/outputs/vl18/MDPBench/`.
-- Prediction dirs: `predictions/vl18_rocm_mdpbench_2720*` (merged into
-  `mdpbench/logs/eval_ready/partial/preds` during evaluation).
-
-## Limitations
-
-1. Coverage is 93.6 % of the public set; 174 photographed newspaper/report
-   pages were pathologically slow (>3-20 min/page) with the default
-   `max_new_tokens=0` (8192 per crop) configuration and were skipped by the
-   watchdog. A full-coverage run needs either more wall-clock time or a
-   documented token cap.
-2. Windows-native CDM bridge was validated earlier (4-sample F1 validation
-   plus OmniDocBench full-set CDM 98.31); this run reuses it.
-3. No official PaddleOCR-VL-1.8 MDPBench score has been published, so this
-   is a local engineering baseline, not a leaderboard comparison.

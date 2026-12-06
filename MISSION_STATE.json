@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:12:00+08:00",
+  "updated_at": "2026-12-06T16:20:00+08:00",
   "mission": "PaddleOCR-VL-1.8 Windows + Radeon 8060S (gfx1151) Day-0 enablement; OmniDocBench v1.6 and MDPBench evaluation",
   "evidence_policy": "PRE_RELEASE_LOCAL_ONLY; private repo; no official benchmark claim until full-set + evidence gates",
   "stages": {
@@ -242,18 +242,11 @@
       "next": "run 2,720-page inference after OmniDocBench full run, then run_eval.ps1 -Mode full"
     },
     "inference": {
-      "status": "STOPPED_AT_93_6_PERCENT",
-      "pages_done": 2546,
+      "status": "COMPLETE",
+      "pages_done": 2720,
       "pages_total": 2720,
-      "coverage": 0.936029,
-      "wall_hours": 34,
-      "languages_complete": [
-        "en",
-        "zh"
-      ],
-      "missing_pages": 174,
-      "missing_reason": "pathological photographed pages exceeding the 3-minute no-progress watchdog threshold (default max_new_tokens budget); recorded in tmp/mdpbench-skip.json and logs",
-      "scheduling": "single process; digital first then photographed by size; 3-min stall watchdog; blocklist"
+      "coverage": 1,
+      "note": "2,546 pages with official-default decoding; 174 previously missing photographed pages rerun with documented fixed decoding (max_new_tokens=512, repetition_penalty=1.2, use_cache=True), 174/174 PASS, 0 watchdog kills."
     },
     "partial_evaluation": {
       "status": "PREPARED",
@@ -267,37 +260,48 @@
       }
     },
     "evaluation": {
-      "status": "PASS_PARTIAL_COVERAGE",
-      "evaluator": "official MDPBench MultimodalOCR@5770b5c9 full mode",
-      "evaluated_pages": 2546,
-      "coverage": 0.936029,
+      "status": "PASS_FULL_COVERAGE_MIXED_DECODING",
+      "evaluator": "official MDPBench full mode + Windows-native CDM",
+      "evaluated_pages": 2720,
+      "coverage": 1,
       "overall": {
-        "all": 91.3,
-        "digit": 93.5,
-        "photo": 90.6
+        "all": 90.2,
+        "digit": 93.2,
+        "photo": 89.3
+      },
+      "raw_metrics": {
+        "text_edit": 0.076448,
+        "formula_edit": 0.180674,
+        "formula_cdm": 0.906,
+        "table_teds": 0.695099,
+        "reading_order_edit": 0.112137
       },
       "per_language_overall": {
-        "DE": 94.1,
+        "DE": 93.3,
         "EN": 93.9,
         "ES": 84.6,
-        "FR": 93.7,
-        "ID": 91,
+        "FR": 86.2,
+        "ID": 90.4,
         "IT": 92.4,
         "NL": 91.6,
-        "PT": 91.9,
-        "VI": 89.9,
-        "AR": 93.3,
-        "HI": 93.6,
-        "JP": 85,
-        "KO": 93.7,
-        "RU": 90.9,
-        "TH": 90.7,
+        "PT": 92,
+        "VI": 87.7,
+        "AR": 93.2,
+        "HI": 93.3,
+        "JP": 84.7,
+        "KO": 93.5,
+        "RU": 88.9,
+        "TH": 87.8,
         "ZH": 94.5,
-        "ZH-T": 86.7
+        "ZH-T": 85
       },
-      "report": "docs/VL09_MDPBENCH_BENCHMARK_2026-12-05.md",
-      "evidence": "evidence/mdpbench-partial-2546/",
-      "duration_seconds": 811.6
+      "pure_default_subset": {
+        "pages": 2546,
+        "overall": 91.3
+      },
+      "report": "docs/VL09_MDPBENCH_FULL2720_2026-12-06.md",
+      "root_cause": "docs/MDPBENCH_HALLUCINATION_ROOT_CAUSE_2026-12-06.md",
+      "evidence": "evidence/mdpbench-full2720-fixed174/"
     }
   },
   "final_delivery": {
@@ -332,10 +336,10 @@
   },
   "handoff": "docs/HANDOFF_2026-12-05.md",
   "remaining_work": [
-    "MDPBench 174 pathological pages (93.6% -> 100%) via long-stall or documented token-cap pass, then re-run scripts/finalize-mdpbench.ps1 -Mode full",
-    "VL03 GPU layout (PP-DocLayoutV4 on CPU today; no paddlepaddle-rocm wheel)",
-    "VL10 official score alignment (no published VL-1.8 score)",
+    "VL03 GPU layout (PP-DocLayoutV4 still on CPU; no paddlepaddle-rocm wheel)",
+    "VL10 official score alignment (no published PaddleOCR-VL-1.8 score)",
     "VL11 long-run stability + warm/cold performance",
-    "VL12 release gate before any public publication"
+    "VL12 release gate before any public publication",
+    "Optional: pure-official-default rerun of the 174 fixed pages (40-70 h) to remove the mixed-decoding caveat"
   ]
 }

@@ -33,6 +33,8 @@ $EvalRepo = [System.IO.Path]::GetFullPath($EvalRepo)
 if ($PredDirs.Count -eq 0) {
     $PredDirs = @(Get-ChildItem (Join-Path $EvalRepo "predictions") -Directory -Filter "vl18_rocm_mdpbench_*" | Where-Object { $_.Name -notlike "*__evidence" } | Sort-Object Name | ForEach-Object { $_.FullName })
 }
+# Accept a single comma-separated string (PowerShell -File binds arrays as one string).
+$PredDirs = @($PredDirs | ForEach-Object { $_ -split ',' } | ForEach-Object { $_.Trim() } | Where-Object { $_ })
 if (-not $EvidenceDir) { $EvidenceDir = Join-Path $EvalRepo "outputs\vl18\MDPBench" }
 New-Item -ItemType Directory -Force -Path $EvidenceDir | Out-Null
 $work = Join-Path $MdpbenchRoot "logs\eval_ready\partial"

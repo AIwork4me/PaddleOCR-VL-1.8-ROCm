@@ -65,3 +65,16 @@ After the rerun completes:
    decoding variant** (not a pure official-default full-set score). Also keep
    the previous 2,546-page pure-default subset numbers for comparison.
 3. Update `docs/VL09_MDPBENCH_BENCHMARK_2026-12-05.md`, README, BENCHMARKS.
+## Result (2026-12-06 15:38)
+
+- Fixed run completed: **174/174 pages PASS, 0 failed, 0 watchdog kills**;
+  wall time ~4.2 h; watchdog attempts: 1.
+- Output quality: 174/174 predictions; output/GT char ratio median 0.97
+  (min 0.20, max 2.84); 7 pages retain bounded residual repetition (no
+  runaway; the 512-token cap bounds them).
+- Full-set merge: 2,546 default + 174 fixed = **2,720/2,720 pages**.
+- Official MDPBench `full` evaluation over 2,720 pages (1,004.6 s).
+  Results: overall **90.2** (digital 93.2 / photo 89.3), text 92.36,
+  formula Edit 81.93, formula CDM 90.60, table TEDS 69.51, RO 88.79.
+- Report: `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`; evidence:
+  `evidence/mdpbench-full2720-fixed174/`.

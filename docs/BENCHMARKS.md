@@ -75,7 +75,29 @@ CDM > 0.85 (raw 0-1 scale). Reference PaddleOCR-VL-1.6 local results: text
   so cross-benchmark numbers are not directly comparable.
 - See `benchmarks/mdpbench/README.md`.
 
-### Official result -- 2,546 / 2,720 pages (93.6% coverage), 2026-12-05
+### Full-coverage official result -- 2,720 / 2,720 pages (2026-12-06)
+
+| Metric | Raw | Reported (0-100) |
+|---|---:|---:|
+| Overall official MDPBench score | -- | **90.2** |
+| -- digital | -- | 93.2 |
+| -- photographed | -- | 89.3 |
+| Text Edit-distance | 0.076448 | 92.36 |
+| Formula Edit-distance | 0.180674 | 81.93 |
+| Formula CDM | 0.906000 | 90.60 |
+| Table TEDS | 0.695099 | 69.51 |
+| Reading-order Edit-distance | 0.112137 | 88.79 |
+
+Coverage: all 2,720 public pages, all 17 languages (evaluator: official
+MDPBench full mode + Windows-native CDM, 1,004.6 s). **Mixed decoding
+caveat:** 2,546 pages use official defaults; the 174 previously missing
+sub-legible photographed pages use the documented fixed variant
+(`max_new_tokens=512, repetition_penalty=1.2, use_cache=True`) to suppress
+degenerate repetition. Full report:
+`docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`; evidence:
+`evidence/mdpbench-full2720-fixed174/`.
+
+### Previous pure-default subset -- 2,546 / 2,720 pages (93.6% coverage), 2026-12-05
 
 | Metric | Raw | Reported (0-100) |
 |---|---:|---:|

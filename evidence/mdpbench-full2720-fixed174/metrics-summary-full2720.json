@@ -1,0 +1,90 @@
+{
+  "schema": "vl18-mdpbench-full2720-result/1",
+  "run_name": "vl18_mdpbench_full2720_fixed174_2026-12-06",
+  "mode": "full",
+  "evaluator": "official MDPBench (MultimodalOCR @ 5770b5c9) full mode, Windows-native CDM",
+  "coverage": {
+    "evaluated_pages": 2720,
+    "gt_total_pages": 2720,
+    "coverage": 1.0,
+    "languages": {
+      "Arabic": 160,
+      "Dutch": 160,
+      "French": 160,
+      "German": 160,
+      "Hindi": 160,
+      "Indonesian": 160,
+      "Italian": 160,
+      "Japanese": 160,
+      "Korean": 160,
+      "Portuguese": 160,
+      "Russian": 160,
+      "Spanish": 160,
+      "Thai": 160,
+      "Traditional-Chinese": 160,
+      "Vietnamese": 160,
+      "english": 160,
+      "simplified_chinese": 160
+    }
+  },
+  "decoding_config": {
+    "pages_2546_official_default": {
+      "max_new_tokens": 0,
+      "repetition_penalty": null,
+      "use_cache": false,
+      "note": "official pipeline defaults"
+    },
+    "pages_174_fixed_variant": {
+      "max_new_tokens": 512,
+      "repetition_penalty": 1.2,
+      "use_cache": true,
+      "note": "documented variant to suppress degenerate repetition on sub-legible photographed pages"
+    }
+  },
+  "overall": {
+    "all": 90.2,
+    "digit": 93.2,
+    "photo": 89.3
+  },
+  "raw_metrics": {
+    "text_edit_dist": 0.07644789934130475,
+    "formula_edit_dist": 0.18067372609113128,
+    "formula_cdm": 0.9060000000000002,
+    "table_teds": 0.695098699422625,
+    "table_teds_structure_only": 0.7379224649875976,
+    "reading_order_edit_dist": 0.11213652867992535
+  },
+  "reported_0_100": {
+    "text_accuracy": 92.36,
+    "formula_edit_accuracy": 81.93,
+    "formula_cdm": 90.6,
+    "table_teds": 69.51,
+    "table_teds_structure_only": 73.79,
+    "reading_order_accuracy": 88.79
+  },
+  "per_language_overall": {
+    "DE": 93.3,
+    "EN": 93.9,
+    "ES": 84.6,
+    "FR": 86.2,
+    "ID": 90.4,
+    "IT": 92.4,
+    "NL": 91.6,
+    "PT": 92.0,
+    "VI": 87.7,
+    "AR": 93.2,
+    "HI": 93.3,
+    "JP": 84.7,
+    "KO": 93.5,
+    "RU": 88.9,
+    "TH": 87.8,
+    "ZH": 94.5,
+    "ZH-T": 85.0
+  },
+  "duration_seconds": 1004.6,
+  "subset_sha256": "73886c8bc3f5faac6c72210b461045ac012590b77f17d5c762f3300b7a9bb6d4",
+  "evidence": {
+    "run_dir": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\outputs\\vl18\\MDPBench\\vl18_mdpbench_full2720_fixed174_2026-12-06",
+    "metric_result": "preds_result/preds_result_metric_result.json"
+  }
+}
