@@ -217,8 +217,7 @@
   "next_actions": [
     "MDPBench 2,720-page inference is running in background (long); monitor and then evaluate with benchmarks/mdpbench/run_eval.ps1.",
     "Score the fixed 130-page stratified OmniDocBench sample (running) and compute CPU-vs-GPU parity on a small sample.",
-    "Publish the full 1,651-page evidence + report to the private repo (done for metrics; add remaining verification/provenance).",
-    "Keep the repo private until model-owner publication authorization."
+    "Publish the full 1,651-page evidence + report to the private repo (done for metrics; add remaining verification/provenance)."
   ],
   "mdpbench": {
     "status": "DATA_AND_CODE_READY_EVALUATION_NOT_RUN",
@@ -361,7 +360,7 @@
       "probe_seconds": 14,
       "evidence": "evidence/verify-probe/"
     },
-    "repo_private": true
+    "repo_private": false
   },
   "handoff": "docs/HANDOFF_2026-12-05.md",
   "remaining_work": [
@@ -421,5 +420,11 @@
       "mixed_decoding_caveat": "174/2720 pages fixed decoding variant; pure-default 2546 subset total 91.3"
     }
   },
-  "test_results": "docs/TEST_RESULTS_2026-12-06.md"
+  "test_results": "docs/TEST_RESULTS_2026-12-06.md",
+  "publication": {
+    "status": "PUBLIC",
+    "authorized_by": "model owner",
+    "date": "2026-12-06",
+    "weights_redistributed": false
+  }
 }

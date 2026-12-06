@@ -1,10 +1,10 @@
 PaddleOCR-VL-1.8-ROCm -- Windows/ROCm enablement and benchmark integration for PaddleOCR-VL-1.8
 
-PUBLICATION STATUS: PRE-RELEASE / PRIVATE.
-PaddleOCR-VL-1.8 source, weights and documentation are pre-release materials.
-This repository is kept PRIVATE until the model owner authorizes public release.
-Model weights are NOT redistributed here. No published benchmark claims are made
-from this repository without the evidence pack referenced in docs/.
+PUBLICATION STATUS: PUBLIC (authorized by the model owner, 2026-12-06).
+PaddleOCR-VL-1.8 model weights and source are NOT redistributed here; they remain
+available only from the model owner. Benchmark numbers in this repository are
+local reproduction results measured with the official evaluators, compared against
+the official PaddleOCR-VL-1.8 reference scores (see docs/TEST_RESULTS_2026-12-06.md).
 
 Third-party components referenced (not vendored, except small patch files):
 - PaddleX (Apache-2.0), branch develop_zjy, commit d45362897373712a0beb7e2b764ee73d9c3863cc

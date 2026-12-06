@@ -1,7 +1,7 @@
 # PaddleOCR-VL-1.8 Windows/gfx1151 delivery summary (2026-12-05)
 
-Repository: **https://github.com/AIwork4me/PaddleOCR-VL-1.8-ROCm** (private pre-release;
-publication requires model-owner authorization).
+Repository: **https://github.com/AIwork4me/PaddleOCR-VL-1.8-ROCm** (public since 2026-12-06,
+authorized by the model owner; weights are not redistributed).
 
 ## 1. Environment and backend proof
 
@@ -112,7 +112,7 @@ publication requires model-owner authorization).
    VL10 stays pending until one is published.
 3. GPU layout (VL03) and full GPU_FULL_CORE path not available with current
    PaddlePaddle ROCm build (paddlepaddle 3.3.1 CPU wheel).
-4. Repo remains private until model-owner publication authorization.
+4. Repo is public since 2026-12-06 (model-owner authorization); weights are not redistributed.
 
 ## 7. Reproduction
 

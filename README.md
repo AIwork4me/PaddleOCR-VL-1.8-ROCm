@@ -4,9 +4,11 @@ Windows + AMD Radeon 8060S (gfx1151) enablement and **official-benchmark reprodu
 for PaddleOCR-VL-1.8 (PP-DocLayoutV4 + PaddleOCR-VL-1.8-0.9B): OmniDocBench v1.6 and
 MDPBench evaluation with evidence.
 
-> **PRE-RELEASE / PRIVATE.** PaddleOCR-VL-1.8 weights and source are pre-release
-> materials. This repository is private until the model owner authorizes public
-> release. Model weights are not redistributed here.
+> **PUBLIC RELEASE (2026-12-06).** The model owner has authorized public release of
+> this repository. PaddleOCR-VL-1.8 model weights/source are **not** redistributed
+> here; they remain available only from the model owner. Benchmark numbers in this
+> repository are local reproduction results measured with the official evaluators
+> against the official reference scores documented in §2.
 
 ---
 
