@@ -1,5 +1,5 @@
 {
-  "schema": "vl18-mdpbench-full2720-result/1",
+  "schema": "vl18-mdpbench-full2720-result/2",
   "run_name": "vl18_mdpbench_full2720_fixed174_2026-12-06",
   "mode": "full",
   "evaluator": "official MDPBench (MultimodalOCR @ 5770b5c9) full mode, Windows-native CDM",
@@ -57,10 +57,18 @@
   "reported_0_100": {
     "text_accuracy": 92.36,
     "formula_edit_accuracy": 81.93,
-    "formula_cdm": 90.6,
-    "table_teds": 69.51,
-    "table_teds_structure_only": 73.79,
-    "reading_order_accuracy": 88.79
+    "formula_cdm": 89.97,
+    "table_teds": 75.968,
+    "table_teds_structure_only": 81.018,
+    "reading_order_accuracy": 88.79,
+    "table_teds_pooled": 69.51,
+    "table_teds_structure_only_pooled": 73.792,
+    "overall_page_level": 90.24,
+    "default2546_table_teds_page_level": 78.892,
+    "default2546_overall_page_level": 91.34,
+    "default2546_table_teds_pooled": 72.761,
+    "formula_cdm_page_level": 89.97,
+    "formula_cdm_pooled": 90.6
   },
   "per_language_overall": {
     "DE": 93.3,
@@ -86,5 +94,42 @@
   "evidence": {
     "run_dir": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\outputs\\vl18\\MDPBench\\vl18_mdpbench_full2720_fixed174_2026-12-06",
     "metric_result": "preds_result/preds_result_metric_result.json"
+  },
+  "metric_aggregation": {
+    "official_convention": "page-level mean of per-page task scores (tools/calculate_scores.py; leaderboard metadata)",
+    "legacy_mistake": "the previous headline used metric_result.table.all.TEDS.all, a pooled per-element mean, which is NOT the official MDPBench table task score",
+    "root_cause_report": "docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md",
+    "verification": "evidence/mdpbench-full2720-fixed174/metric_convention_verification.md"
+  },
+  "official_page_level": {
+    "full_2720_mixed_decoding": {
+      "overall": 0.9023610037535217,
+      "text": 0.9235451139466454,
+      "formula_cdm": 0.899707541997683,
+      "table_teds": 0.759681606823522,
+      "table_teds_structure_only": 0.8101790354797429,
+      "reading_order": 0.8879194433555188
+    },
+    "default_2546_pure_default": {
+      "overall": 0.9133938963218425,
+      "text": 0.9325975091592619,
+      "formula_cdm": 0.8993915935672516,
+      "table_teds": 0.7889151333977642,
+      "table_teds_structure_only": 0.8374850058109351,
+      "reading_order": 0.8978468735469805
+    }
+  },
+  "pooled_element_level_diagnostic": {
+    "full_2720": {
+      "table_teds": 0.695098699422625,
+      "table_teds_structure_only": 0.7379224649875976,
+      "formula_cdm": 0.9060000000000002
+    },
+    "default_2546": {
+      "table_teds": 0.7276118625999587,
+      "table_teds_structure_only": 0.7689339619360969,
+      "formula_cdm": 0.9060256064690031
+    },
+    "note": "kept for continuity with the previous report; do not use as the benchmark task score"
   }
 }

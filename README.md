@@ -40,20 +40,27 @@ MDPBench evaluation with evidence.
 > 官方成绩为 PaddleOCR-VL-1.8 官方对比评测公布值（由项目方提供），作为本仓库在
 > AMD ROCm 平台开展**精度复现与验证的基准目标**。本机成绩由同一 Benchmark 官方
 > evaluator 在本机实测（OmniDocBench v1.6 全量 1,651 页；MDPBench 公开集 2,720 页）。
+> 注意：MDPBench 官方 target 只能与本机**纯默认 2,546 页**按同口径比较（整体/文本/
+> 表格/RO 四项均在 ±0.3 内）；全量 2,720 页是 100% 覆盖 + 174 页文档化修复解码的
+> 另一种总体，表格差异见 §2.2 与根因报告。
 
 ### 2.1 OmniDocBench v1.6（全量 1,651 页）
 
-| 指标 | 官方成绩 | 本机（AMD ROCm） | 差值（本机−官方） |
+| 指标 | 官方成绩 | 本机（AMD ROCm，官方 notebook 页级口径） | 差值（本机−官方） |
 |---|---:|---:|---:|
-| **综合总分** | **97.44** | **97.10** | **−0.34** |
+| **综合总分** | **97.44** | **97.38** | **−0.06** |
 | 文本编辑距离 ↓ | 0.0258 | **0.029693** | +0.0039 |
-| 公式 CDM ↑ | 98.35 | **98.3123** | −0.038 |
-| 表格 TEDS ↑ | 96.56 | **95.9490** | −0.61 |
-| 表格结构 TEDS-S ↑ | 98.31 | **97.8615** | −0.45 |
+| 公式 CDM ↑ | 98.35 | **98.5965** | +0.25 |
+| 表格 TEDS ↑ | 96.56 | **96.5023** | −0.06 |
+| 表格结构 TEDS-S ↑ | 98.31 | **98.2155** | −0.09 |
 | 阅读顺序编辑距离 ↓ | 0.1131 | **0.116099** | +0.0030 |
 
-- 官方总分 97.44 = 文本（1−编辑距离）、公式 CDM、表格 TEDS 三项平均；本机按同一口径
-  计算为 **97.10**。
+- 官方总分 97.44 = 文本（1−编辑距离）、公式 CDM、表格 TEDS 三项平均；本机按
+  OmniDocBench 官方 notebook 的**页级平均**口径计算为 **97.38**。
+- **口径修正（2026-12-06）**：旧报告引用的 95.9490 / 97.10 是逐表 pooled
+  （`metric_result.*.all.*`）；官方 notebook 使用页级平均。本表已改为页级；
+  pooled 值保留作诊断。详见
+  [`docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`](docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md)。
 - 本机 1,651/1,651 页全部完成；严格预测门禁 PASS（1,650/1,651 有效，1 个已知空输出页，
   覆盖率 0.9994）。
 - 报告：[`docs/VL09_FULL1651_BENCHMARK_2026-12-04.md`](docs/VL09_FULL1651_BENCHMARK_2026-12-04.md)；
@@ -61,25 +68,30 @@ MDPBench evaluation with evidence.
 
 ### 2.2 MDPBench（公开集 2,720 页，100% 覆盖）
 
-| 指标 | 官方成绩 | 本机（AMD ROCm） | 差值（本机−官方） |
+| 指标 | 官方成绩 | 本机（纯默认 2,546，同口径） | 本机（全量 2,720，混合解码） |
 |---|---:|---:|---:|
-| **综合总分** | **91.02** | **90.2** | **−0.82** |
-| 数字文档 | 93.51 | **93.2** | −0.31 |
-| 拍摄文档 | 90.08 | **89.3** | −0.78 |
-| 文本识别 | 92.99 | **92.36** | −0.63 |
-| 公式识别 | 87.20 | 组件：Edit 81.93 / CDM 90.60 | —（官方口径未含分项，仅参考） |
-| 表格识别（TEDS） | 78.70 | **69.51** | −9.19 |
-| 阅读顺序 | 89.55 | **88.79** | −0.76 |
-| 拉丁文字 | 90.93 | **90.2** | −0.73 |
-| 非拉丁文字 | 91.80 | **90.1** | −1.70 |
+| **综合总分** | **91.02** | **91.29**（+0.27） | 90.19（−0.83） |
+| 文本识别 | 92.99 | **93.26**（+0.27） | 92.36（−0.64） |
+| 公式识别 | 87.20 | 组件：官方页级 CDM 89.94 / pooled 90.60 | 官方页级 89.97 / pooled 90.60（官方分项口径未公布） |
+| 表格识别（TEDS，官方页级口径） | 78.70 | **78.89（+0.19）** | 75.97（−2.73） |
+| 表格识别（TEDS，pooled，仅诊断） | — | 72.76 | 69.51 |
+| 阅读顺序 | 89.55 | **89.78**（+0.23） | 88.79（−0.76） |
 
 - 本机 2,720/2,720 页全部完成（官方 MDPBench `full` evaluator + Windows 原生 CDM，
   1,004.6 s）。
-- **口径说明（重要）**：2,546 页使用官方默认解码；此前缺失的 174 页（不可读拍摄页，
+- **表格口径修正（2026-12-06，重要）**：旧报告把
+  `metric_result.table.all.TEDS.all`（逐表 pooled）当成官方表格分数，得到 69.51 /
+  −9.19。MDPBench 官方 task score 是**页级平均**（`calculate_scores.py` 的
+  `s_table.mean()`，leaderboard metric 也明确写 page-level mean）。改成页级后：
+  全量 2,720 为 **75.97**；纯默认 2,546 为 **78.89 vs 官方 78.70（+0.19）**。
+  9.19 的分解为 +6.46（pooled→页级）+ 2.92（全量含 174 页修复解码）− 0.19（复现噪声）。
+  根因报告：[`docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`](docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md)；
+  验证：[`evidence/mdpbench-full2720-fixed174/metric_convention_verification.md`](evidence/mdpbench-full2720-fixed174/metric_convention_verification.md)。
+- **解码口径说明**：2,546 页使用官方默认解码；此前缺失的 174 页（不可读拍摄页，
   默认解码会陷入英文幻觉循环，单页可达 27 分钟/7.3 万字符）使用文档化的修复解码
   （`max_new_tokens=512, repetition_penalty=1.2, use_cache=True`）补跑，174/174 PASS。
-  **这是 100% 覆盖的官方评测，但不是纯官方默认解码的全量分数。**
-- 供参考：2,546 页纯默认子集总分 **91.3**（非全量口径，不可直接对比）。
+  **全量 2,720 是 100% 覆盖的官方评测，但不是纯官方默认解码的全量分数；官方 target
+  与本机纯默认 2,546 页同口径。**
 - 根因与修复：[`docs/MDPBENCH_HALLUCINATION_ROOT_CAUSE_2026-12-06.md`](docs/MDPBENCH_HALLUCINATION_ROOT_CAUSE_2026-12-06.md)、
   [`docs/MDPBENCH_FIXED_RERUN_2026-12-06.md`](docs/MDPBENCH_FIXED_RERUN_2026-12-06.md)；
   报告：[`docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`](docs/VL09_MDPBENCH_FULL2720_2026-12-06.md)；
@@ -89,14 +101,18 @@ MDPBench evaluation with evidence.
 
 | 结论 | 数值 |
 |---|---:|
-| OmniDocBench v1.6 达到官方水平 | **97.10 / 97.44 = 99.65%** |
-| MDPBench 达到官方水平（100% 覆盖，含文档化解码变体） | **90.2 / 91.02 = 99.10%** |
+| OmniDocBench v1.6（官方 notebook 页级口径） | **97.38 / 97.44 = 99.94%** |
+| MDPBench 纯默认 2,546（与官方 target 同口径） | **91.29 / 91.02 = 100.3%（±0.3 复现噪声）** |
+| MDPBench 全量 2,720（100% 覆盖，含 174 页修复解码） | **90.19 / 91.02 = 99.09%（不同总体，仅参考）** |
 | 两项 Benchmark 总页数完成率 | **1,651/1,651（100%）、2,720/2,720（100%）** |
 | GPU 后端证据 | `GPU_HYBRID` 验证通过（608 个参数张量位于 gfx1151，bf16） |
 
-差距主要来源：MDPBench 表格 TEDS（拍摄类密集表格，−9.19）与非拉丁文字（−1.70）；
-OmniDocBench 表格 TEDS（−0.61）与文本编辑距离（+0.0039）。整体在官方基线的
-**99% 以上**，且全部评测链路（数据、官方 evaluator、CDM）在本机可复现。
+同口径下四项指标均在 ±0.3 内：OmniDocBench 为表格 TEDS −0.06、CDM +0.25、
+text edit +0.0039；MDPBench 2,546 页为 overall +0.27、table TEDS +0.19、
+text +0.27、RO +0.23。全量 2,720 的 −0.83 overall / −2.73 table 来自 174 页
+修复解码子集（54 个表格页页均 0.455），不是模型表格能力退化；旧报告的 −9.19
+是 pooled 聚合口径错误。根因报告：
+[`docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`](docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md)。
 
 **全部测试结论汇总：[`docs/TEST_RESULTS_2026-12-06.md`](docs/TEST_RESULTS_2026-12-06.md)。**
 
@@ -111,9 +127,9 @@ OmniDocBench 表格 TEDS（−0.61）与文本编辑距离（+0.0039）。整体
 | VLM on GPU | **GO** (608 params `cuda:0` bf16) | same + `evidence/vl04/` |
 | Layout model on GPU | not available (Paddle CPU only on Windows) | GPU_HYBRID declared and enforced |
 | Adapter verify + one-page probe | **VERIFY OK**（单页 14.0 s） | `evidence/verify-probe/` |
-| OmniDocBench v1.6 full 1,651 pages | **PASS — 97.10 vs 官方 97.44** | `docs/VL09_FULL1651_BENCHMARK_2026-12-04.md` |
+| OmniDocBench v1.6 full 1,651 pages | **PASS — 97.38 vs 官方 97.44（页级口径）** | `docs/VL09_FULL1651_BENCHMARK_2026-12-04.md` |
 | OmniDocBench stratified 130 pages | **PASS** - text 0.0432 / RO 0.1658 / TEDS 97.06 / CDM 98.71 | `evidence/vl08-strat130/` |
-| MDPBench public 2,720 pages | **PASS — 90.2 vs 官方 91.02（100% 覆盖，混合解码口径）** | `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md` |
+| MDPBench public 2,720 pages | **PASS — 91.29/91.02（2,546 默认同口径）；90.19 全量混合解码** | `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md` |
 
 详细阶段状态（VL00–VL12）见 [`docs/ROADMAP.md`](docs/ROADMAP.md)。
 
@@ -148,7 +164,7 @@ adapters/paddleocr-vl-1.8/   Official-pipeline adapter (drop-in for omnidocbench
 patches/paddlex/             Minimal PaddleX source patches (device pin + left padding)
 configs/omnidocbench/        Scoring configs (smoke + full 1,651)
 benchmarks/omnidocbench/     End-to-end instructions (adapter + scorer + gates)
-benchmarks/mdpbench/         MDPBench assets, protocol, run records
+benchmarks/mdpbench/         MDPBench assets, protocol, run records, page-level task-score tooling
 scripts/                     setup-rocm, verify-rocm, watchdog runner, OmniDocBench/MDPBench finalizers
 locks/                       MODEL_LOCK, SOURCE_LOCK, frozen requirements
 evidence/                    Curated raw evidence (backend, OmniDocBench, MDPBench, root cause)

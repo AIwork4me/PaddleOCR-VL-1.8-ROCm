@@ -51,6 +51,11 @@
 .PARAMETER MagickDir
     ImageMagick 7 directory for CDM; default C:\Users\AMD\Desktop\paddleocr\cdm-tools\imagemagick.
 
+.PARAMETER ExcludePageList
+    Optional text file of page names/stems to exclude from the page-level task
+    score population (use the 174-page fixed-decoding list for a like-for-like
+    pure-default 2,546-page table score).
+
 .EXAMPLE
     powershell -ExecutionPolicy Bypass -File run_eval.ps1 -PredDir predictions\vl18 -Mode full
 
@@ -68,7 +73,8 @@ param(
     [switch]$RequireFullCoverage,
     [switch]$KeepResultInCodeTree,
     [string]$TexliveRoot = 'C:\Users\AMD\texlive\2026',
-    [string]$MagickDir = 'C:\Users\AMD\Desktop\paddleocr\cdm-tools\imagemagick'
+    [string]$MagickDir = 'C:\Users\AMD\Desktop\paddleocr\cdm-tools\imagemagick',
+    [string]$ExcludePageList = ''
 )
 
 $ErrorActionPreference = 'Continue'
@@ -286,6 +292,34 @@ if ($Mode -ne 'nocdm') {
     }
 }
 
+# --- official page-level task scores (table TEDS etc.) -----------------------
+# MDPBench's official task score is the page-level mean; metric_result.*.all.*
+# is a pooled per-element average and must not be reported as the benchmark
+# table score.  This step is non-fatal; the official evaluator remains primary.
+$taskTool = Join-Path $Root 'tools\task_scores.py'
+$taskOut = Join-Path $RunDir 'task_scores.json'
+$taskExit = $null
+$taskScores = $null
+if (Test-Path -LiteralPath $taskTool) {
+    $taskArgs = @($taskTool, '--result-dir', $resultDir, '--gt', $GtPath, '--out', $taskOut, '--label', ($RunName + '_tasks'))
+    if ($ExcludePageList) { $taskArgs += @('--exclude-page-list', $ExcludePageList) }
+    $taskExit = Invoke-PythonLogged -WorkingDirectory $Root -Arguments $taskArgs -LogPath (Join-Path $RunDir 'task_scores.log')
+    if ($taskExit -eq 0 -and (Test-Path -LiteralPath $taskOut)) {
+        $taskScores = Get-Content -Raw -Encoding UTF8 $taskOut | ConvertFrom-Json
+    } else {
+        Write-Step ('WARNING: task-score extraction failed (exit ' + $taskExit + '); see ' + (Join-Path $RunDir 'task_scores.log'))
+    }
+} else {
+    Write-Step ('WARNING: page-level task-score tool not found: ' + $taskTool)
+}
+
+$tableTedsPage = $null
+$tableTedsPooled = $null
+if ($taskScores) {
+    $tableTedsPage = $taskScores.official_page_level.table_teds
+    $tableTedsPooled = $taskScores.pooled_element_level.table_teds
+}
+
 $summary = [ordered]@{
     run_name = $RunName
     timestamp = (Get-Date).ToString('o')
@@ -312,9 +346,14 @@ $summary = [ordered]@{
     overall_photo = $overallPhoto
     cdm_all = $cdmAll
     cdm_env = $cdmEnv
+    task_scores_path = $taskOut
+    task_scores_exit = $taskExit
+    table_teds_page_level = $tableTedsPage
+    table_teds_pooled = $tableTedsPooled
+    task_scores = $taskScores
 }
 $summaryPath = Join-Path $RunDir 'run_summary.json'
-Write-Utf8NoBom $summaryPath (($summary | ConvertTo-Json -Depth 6) + $Nl)
+Write-Utf8NoBom $summaryPath (($summary | ConvertTo-Json -Depth 30) + $Nl)
 
 Write-Host ''
 Write-Host '========== MDPBench evaluation summary =========='
@@ -324,6 +363,10 @@ Write-Host ('Overall All    : ' + [string]$overallAll)
 Write-Host ('Overall Digit. : ' + [string]$overallDigit)
 Write-Host ('Overall Photo. : ' + [string]$overallPhoto)
 if ($Mode -ne 'nocdm') { Write-Host ('Formula CDM    : ' + [string]$cdmAll) }
+if ($taskScores) {
+    Write-Host ('Table TEDS official page-level : ' + [string]$taskScores.official_page_level.table_teds)
+    Write-Host ('Table TEDS pooled (diagnostic) : ' + [string]$taskScores.pooled_element_level.table_teds)
+}
 Write-Host ('duration       : ' + [math]::Round($stopwatch.Elapsed.TotalSeconds, 1) + ' s')
 Write-Host ('run folder     : ' + $RunDir)
 Write-Host '================================================='

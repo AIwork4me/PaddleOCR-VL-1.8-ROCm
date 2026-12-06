@@ -60,7 +60,8 @@ TOTAL 1217 / 2720
 Final: 2,546/2,720 pages (93.6%) evaluated; 174 photographed pages were skipped
 as pathological (3-minute no-progress stall, default token budget). Official
 result: overall 91.3 (digit 93.5 / photo 90.6), text 93.23, formula 81.88,
-TEDS 72.76, CDM 90.60. en and zh complete; all 17 languages represented.
+table TEDS 78.89 page-level (pooled 72.76), CDM 89.94 page-level (pooled 90.60);
+en and zh complete, all 17 languages represented.
 
 ## Scoring plan
 

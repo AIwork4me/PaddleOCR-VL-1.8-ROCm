@@ -1,0 +1,142 @@
+{
+  "label": "default_2546",
+  "population": {
+    "gt_pages": 2720,
+    "allowed_pages": 2546,
+    "excluded_pages": 174,
+    "pages_used_in_overall": 2532,
+    "text_pages": 2481,
+    "formula_pages": 196,
+    "table_pages": 562,
+    "table_samples": 1000,
+    "formula_samples": 735,
+    "reading_order_pages": 2445,
+    "missing_text_pages": 65,
+    "missing_task_pages": 14
+  },
+  "official_page_level": {
+    "overall": 0.9133938963218443,
+    "text": 0.9325975091592619,
+    "formula_cdm": 0.9056136565371758,
+    "table_teds": 0.7889151333977642,
+    "table_teds_structure_only": 0.8374850058109351,
+    "reading_order": 0.8978468735469805
+  },
+  "pooled_element_level": {
+    "table_teds": 0.7276118625999587,
+    "table_teds_structure_only": 0.7689339619360969,
+    "formula_cdm": 0.9060256064690031
+  },
+  "by_split": {
+    "digit": {
+      "table_pages": 151,
+      "table_teds": 0.8240728882116274,
+      "table_teds_pooled": 0.7547291319074911
+    },
+    "photo": {
+      "table_pages": 411,
+      "table_teds": 0.7759982940379275,
+      "table_teds_pooled": 0.7177342215288652
+    }
+  },
+  "by_language": {
+    "AR": {
+      "table_teds": 0.5771428838378633,
+      "overall": 0.9325026053792846,
+      "table_pages": 8
+    },
+    "DE": {
+      "table_teds": 0.7704990424465026,
+      "overall": 0.941488853293791,
+      "table_pages": 33
+    },
+    "EN": {
+      "table_teds": 0.8638354372404435,
+      "overall": 0.9389255116892057,
+      "table_pages": 60
+    },
+    "ES": {
+      "table_teds": 0.6329480982231945,
+      "overall": 0.8458268110951064,
+      "table_pages": 36
+    },
+    "FR": {
+      "table_teds": 0.5163722258833742,
+      "overall": 0.9365414774373031,
+      "table_pages": 15
+    },
+    "HI": {
+      "table_teds": 0.8616645010146212,
+      "overall": 0.9357663910667025,
+      "table_pages": 28
+    },
+    "ID": {
+      "table_teds": 0.733143490193576,
+      "overall": 0.9123789362151223,
+      "table_pages": 49
+    },
+    "IT": {
+      "table_teds": 0.9292951833678963,
+      "overall": 0.9241860850324413,
+      "table_pages": 24
+    },
+    "JP": {
+      "table_teds": 0.7447154460109157,
+      "overall": 0.8498832863785143,
+      "table_pages": 34
+    },
+    "KO": {
+      "table_teds": 0.8621269942612642,
+      "overall": 0.9371078316938927,
+      "table_pages": 31
+    },
+    "NL": {
+      "table_teds": 0.6719576259114717,
+      "overall": 0.9159003194076155,
+      "table_pages": 31
+    },
+    "PT": {
+      "table_teds": 0.6192590999077676,
+      "overall": 0.9187935408714397,
+      "table_pages": 24
+    },
+    "RU": {
+      "table_teds": 0.7540458238457396,
+      "overall": 0.9087076103246879,
+      "table_pages": 27
+    },
+    "TH": {
+      "table_teds": 0.9375240753873852,
+      "overall": 0.906749121508947,
+      "table_pages": 32
+    },
+    "VI": {
+      "table_teds": 0.6935582858726114,
+      "overall": 0.9043246635854071,
+      "table_pages": 22
+    },
+    "ZH": {
+      "table_teds": 0.9651647957735534,
+      "overall": 0.9453682366459285,
+      "table_pages": 68
+    },
+    "ZH-T": {
+      "table_teds": 0.7405617011281824,
+      "overall": 0.8666750902879943,
+      "table_pages": 40
+    }
+  },
+  "aggregation_delta": {
+    "table_teds_page_minus_pooled": 0.06130327079780551,
+    "table_teds_structure_page_minus_pooled": 0.06855104387483824
+  },
+  "schema": "mdpbench-task-scores/1",
+  "generated_at": "2026-12-06T18:08:14+08:00",
+  "result_dir": "C:\\Users\\AMD\\Desktop\\paddleocr\\omnidocbench-amd-windows\\outputs\\vl18\\MDPBench\\vl18_mdpbench_full2720_fixed174_2026-12-06\\preds_result",
+  "gt": "C:\\Users\\AMD\\Desktop\\paddleocr\\mdpbench\\data\\MDPBench_public.json",
+  "convention": {
+    "official": "page-level mean of per-page task scores (matches tools/calculate_scores.py and leaderboard metadata)",
+    "pooled": "element-level mean (metric_result.*.all.*); diagnostic only, NOT the official MDPBench task score",
+    "formula_caveat": "formula page-level here merges multi-index keys such as _[14, 15, 17] into their page; official calculate_scores.py treats them as separate pages, so its formula page mean is about 89.97 instead of 90.57. Table/TEDS is unaffected."
+  }
+}

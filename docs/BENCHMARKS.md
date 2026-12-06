@@ -5,34 +5,49 @@
 Official scores (provided by the project side) are the baseline target for this
 ROCm reproduction; local numbers come from the same official evaluators.
 
-### OmniDocBench v1.6 (full 1,651 pages)
+### OmniDocBench v1.6 (full 1,651 pages; official notebook page-level convention)
 
-| Metric | Official | Local | Delta |
+| Metric | Official | Local (page-level) | Delta |
 |---|---:|---:|---:|
-| **Total** | **97.44** | **97.10** | **-0.34** |
+| **Total** | **97.44** | **97.38** | **-0.06** |
 | Text Edit-distance | 0.0258 | 0.029693 | +0.0039 |
-| Formula CDM | 98.35 | 98.3123 | -0.038 |
-| Table TEDS | 96.56 | 95.9490 | -0.61 |
-| Table structure TEDS-S | 98.31 | 97.8615 | -0.45 |
+| Formula CDM | 98.35 | 98.5965 | +0.25 |
+| Table TEDS | 96.56 | 96.5023 | -0.06 |
+| Table structure TEDS-S | 98.31 | 98.2155 | -0.09 |
 | Reading-order Edit-distance | 0.1131 | 0.116099 | +0.0030 |
 
-### MDPBench (public set, 2,720 pages, 100% coverage)
+The previous 95.9490 / 97.10 values were pooled element-level averages
+(`metric_result.*.all.*`); the official OmniDocBench notebook
+(`tools/generate_result_tables.ipynb` cell 2) uses page-level means. Pooled values
+are retained as diagnostics in `evidence/vl09-full1651/metrics-summary.json`.
 
-| Metric | Official | Local | Delta |
+### MDPBench (public set; page-level task score is the official convention)
+
+| Metric | Official | Local pure-default 2,546 (like-for-like) | Local full 2,720 (mixed decoding) |
 |---|---:|---:|---:|
-| **Total** | **91.02** | **90.2** | **-0.82** |
-| Digital documents | 93.51 | 93.2 | -0.31 |
-| Photographed documents | 90.08 | 89.3 | -0.78 |
-| Text recognition | 92.99 | 92.36 | -0.63 |
-| Table recognition (TEDS) | 78.70 | 69.51 | -9.19 |
-| Reading order | 89.55 | 88.79 | -0.76 |
-| Latin languages | 90.93 | 90.2 | -0.73 |
-| Non-Latin languages | 91.80 | 90.1 | -1.70 |
+| **Total** | **91.02** | **91.29** (+0.27) | 90.19 (-0.83) |
+| Text recognition | 92.99 | **93.26** (+0.27) | 92.36 (-0.64) |
+| Table recognition (TEDS) | 78.70 | **78.89 (+0.19)** | 75.97 (-2.73) |
+| Table TEDS, pooled (diagnostic) | - | 72.76 | 69.51 |
+| Reading order | 89.55 | **89.78** (+0.23) | 88.79 (-0.76) |
 
-Formula recognition official 87.20; local components: formula Edit accuracy 81.93 and
-formula CDM 90.60 (different aggregation granularity). Local MDPBench total is the
-official evaluator Overall All; 174/2,720 pages use a documented fixed decoding
-variant (see docs/VL09_MDPBENCH_FULL2720_2026-12-06.md).
+**2026-12-06 aggregation correction.** MDPBench's official task score is the
+page-level mean (`tools/calculate_scores.py` `s_table.mean()`; leaderboard
+metadata says "page-level mean of available text, formula, and table task
+scores"). The old 69.51 / -9.19 was `metric_result.table.all.TEDS.all`, a pooled
+per-table mean. The -9.19 decomposes as +6.46 (pooled -> page level) + 2.92
+(full 2,720 includes the 174-page fixed-decoding subset) - 0.19 (reproduction
+noise). On the like-for-like pure-default 2,546-page population the table score
+is **78.89 vs 78.70 (+0.19)**. See
+`docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md` and
+`evidence/mdpbench-full2720-fixed174/metric_convention_verification.md`.
+
+Formula recognition official 87.20; local components: formula Edit accuracy 81.93
+and formula CDM 89.97 official page-level (90.60 pooled; the official formula
+sub-metric aggregation is unpublished).
+The full 2,720-page run uses the documented fixed decoding variant on 174 pages
+(see `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`); it is a different population
+from the official target and is not directly comparable.
 
 All-test-results summary: docs/TEST_RESULTS_2026-12-06.md.
 
@@ -60,7 +75,7 @@ All-test-results summary: docs/TEST_RESULTS_2026-12-06.md.
 |---|---|---|---|---|---|
 | smoke-10 (PPT-only, existing) | 10 | **0.000554** | **0.0** | n/a (0 samples) | n/a (0 samples) |
 | **representative-10 (four metrics, PASS)** | 10 | **0.007012** | **0.149708** | **96.98** (0.9698 raw) | **99.77** (0.9977 raw) |
-| **full 1,651 (PASS)** | 1,651 | **0.029693** | **0.116099** | **95.9490** | **98.3123** |
+| **full 1,651 (PASS)** | 1,651 | **0.029693** | **0.116099** | **96.5023** | **98.5965** |
 
 Representative-10 details: official default config (`max_new_tokens=0`), GPU_HYBRID
 strictly proven, 10/10 PASS with zero timeouts/errors, wall clock 895 s
@@ -104,22 +119,27 @@ CDM > 0.85 (raw 0-1 scale). Reference PaddleOCR-VL-1.6 local results: text
   zh_cjk_same 1.000 / zh_near 0.947 (grouped All 0.9450). Caveat: formula
   scores use a Windows-native CDM backend and are not bit-comparable with the
   official leaderboard's xelatex stack; report with that qualifier.
-- Metric aggregation differs from OmniDocBench (page-level mean of available
-  text/formula/table task scores x100, with digital/photo/language breakdowns),
-  so cross-benchmark numbers are not directly comparable.
+- Metric aggregation: the official task score is the page-level mean of the
+  available per-page task scores for **both** MDPBench and OmniDocBench. Pooled
+  element-level values are diagnostics only. The two benchmarks still use
+  different page sets/annotations, so cross-benchmark numbers are not directly
+  comparable.
 - See `benchmarks/mdpbench/README.md`.
 
 ### Full-coverage official result -- 2,720 / 2,720 pages (2026-12-06)
 
-| Metric | Raw | Reported (0-100) |
+| Metric | Raw (official page-level) | Reported (0-100) |
 |---|---:|---:|
 | Overall official MDPBench score | -- | **90.2** |
 | -- digital | -- | 93.2 |
 | -- photographed | -- | 89.3 |
 | Text Edit-distance | 0.076448 | 92.36 |
 | Formula Edit-distance | 0.180674 | 81.93 |
-| Formula CDM | 0.906000 | 90.60 |
-| Table TEDS | 0.695099 | 69.51 |
+| Formula CDM (official page-level; pooled 90.60) | 0.899708 | 89.97 |
+| Table TEDS | 0.759682 | **75.97** |
+| Table TEDS, pooled (diagnostic) | 0.695099 | 69.51 |
+| Table TEDS-S | 0.810179 | **81.02** |
+| Table TEDS-S, pooled (diagnostic) | 0.737922 | 73.79 |
 | Reading-order Edit-distance | 0.112137 | 88.79 |
 
 Coverage: all 2,720 public pages, all 17 languages (evaluator: official
@@ -133,15 +153,18 @@ degenerate repetition. Full report:
 
 ### Previous pure-default subset -- 2,546 / 2,720 pages (93.6% coverage), 2026-12-05
 
-| Metric | Raw | Reported (0-100) |
+| Metric | Raw (official page-level) | Reported (0-100) |
 |---|---:|---:|
 | Overall official MDPBench score | -- | **91.3** |
 | -- digital | -- | 93.5 |
 | -- photographed | -- | 90.6 |
 | Text Edit-distance | 0.067651 | 93.23 |
 | Formula Edit-distance | 0.181174 | 81.88 |
-| Formula CDM | 0.906026 | 90.60 |
-| Table TEDS | 0.727612 | 72.76 |
+| Formula CDM (official page-level; pooled 90.60) | 0.899391 | 89.94 |
+| Table TEDS | 0.788915 | **78.89** |
+| Table TEDS, pooled (diagnostic) | 0.727612 | 72.76 |
+| Table TEDS-S | 0.837485 | **83.75** |
+| Table TEDS-S, pooled (diagnostic) | 0.768934 | 76.89 |
 | Reading-order Edit-distance | 0.102217 | 89.78 |
 
 Per-language overall: DE 94.1, EN 93.9, ES 84.6, FR 93.7, ID 91.0, IT 92.4,
@@ -179,8 +202,8 @@ evidence: `evidence/mdpbench-partial-2546/`.
 |---|---:|---:|---|---|---:|
 | Text Edit-distance | 0.029693 | 2.9693 | < 0.10 | PASS | 1557 |
 | Reading-order Edit-distance | 0.116099 | 11.6099 | < 0.20 | PASS | 1638 |
-| Table TEDS | 0.959490 | 95.9490 | > 85 | PASS | 458 |
-| Formula CDM | 0.983123 | 98.3123 | > 85 | PASS | 313 pages / 2352 samples |
+| Table TEDS (page-level; pooled 95.9490) | 0.965023 | 96.5023 | > 85 | PASS | 458 |
+| Formula CDM (page-level; pooled 98.3123) | 0.985965 | 98.5965 | > 85 | PASS | 313 pages / 2352 samples |
 
 Strict prediction gate: valid 1650/1651, failed 1 (known allowed:
 `notes_f7f010b78016aeebd76e56d9283eb67f_5`, model returned empty for non-empty

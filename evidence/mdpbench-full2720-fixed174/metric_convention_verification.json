@@ -1,0 +1,131 @@
+{
+  "schema": "mdpbench-metric-convention-verification/1",
+  "generated_at": "2026-12-06T18:09:50+08:00",
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "full pooled table TEDS == old reported 69.51",
+      "actual": 0.695098699422625,
+      "expected": 0.6950987,
+      "tolerance": 0.0001,
+      "pass": true
+    },
+    {
+      "name": "full page-level table TEDS == 75.968",
+      "actual": 0.759681606823522,
+      "expected": 0.7596816,
+      "tolerance": 0.0001,
+      "pass": true
+    },
+    {
+      "name": "full page-level structure TEDS == 81.018",
+      "actual": 0.8101790354797429,
+      "expected": 0.810179,
+      "tolerance": 0.0001,
+      "pass": true
+    },
+    {
+      "name": "default page-level table TEDS == 78.892",
+      "actual": 0.7889151333977642,
+      "expected": 0.7889151,
+      "tolerance": 0.0001,
+      "pass": true
+    },
+    {
+      "name": "default page-level structure TEDS == 83.749",
+      "actual": 0.8374850058109351,
+      "expected": 0.837485,
+      "tolerance": 0.0001,
+      "pass": true
+    },
+    {
+      "name": "default pooled table TEDS == old 72.76",
+      "actual": 0.7276118625999587,
+      "expected": 0.7276119,
+      "tolerance": 0.0001,
+      "pass": true
+    },
+    {
+      "name": "default page-level vs official 78.70 (like-for-like)",
+      "actual": 0.7889151333977642,
+      "expected": 0.787,
+      "tolerance": 0.005,
+      "pass": true
+    },
+    {
+      "name": "full page-level vs pooled delta == 6.458 pp",
+      "actual": 0.064582907400897,
+      "expected": 0.0645829,
+      "tolerance": 0.0001,
+      "pass": true
+    },
+    {
+      "name": "full vs default page-level delta == 2.923 pp",
+      "actual": 0.029233526574242163,
+      "expected": 0.0292333,
+      "tolerance": 0.0001,
+      "pass": true
+    },
+    {
+      "name": "OmniDocBench page-level table TEDS == 96.502",
+      "actual": 0.9650233655253142,
+      "expected": 0.9650234,
+      "tolerance": 0.0001,
+      "pass": true
+    },
+    {
+      "name": "OmniDocBench pooled table TEDS == old 95.949",
+      "actual": 0.9594898237694219,
+      "expected": 0.9594898,
+      "tolerance": 0.0001,
+      "pass": true
+    },
+    {
+      "name": "OmniDocBench page-level vs official 96.56",
+      "actual": 0.9650233655253142,
+      "expected": 0.9656,
+      "tolerance": 0.002,
+      "pass": true
+    }
+  ],
+  "mdpbench": {
+    "full_2720_mixed_decoding": {
+      "table_pages": 616,
+      "table_samples": 1104,
+      "page_level_table_teds": 75.968,
+      "pooled_table_teds": 69.51,
+      "page_level_structure_teds": 81.018,
+      "page_level_overall": 90.236,
+      "pooled_overall_note": "official overall is page-level; see calculate_scores.py"
+    },
+    "default_2546": {
+      "table_pages": 562,
+      "table_samples": 1000,
+      "page_level_table_teds": 78.892,
+      "pooled_table_teds": 72.761,
+      "page_level_structure_teds": 83.749,
+      "page_level_overall": 91.339
+    },
+    "official_target_table_teds": 78.7,
+    "decomposition_pp": {
+      "old_reported_pooled_full": 69.51,
+      "aggregation_correction_pooled_to_page_full": 6.458,
+      "population_correction_full_to_default": 2.923,
+      "corrected_default_vs_official": 0.192,
+      "derived_from_old_to_official": 0.192
+    }
+  },
+  "omnidocbench": {
+    "page_level_table_teds": 96.502,
+    "pooled_table_teds": 95.949,
+    "official_target_table_teds": 96.56,
+    "page_level_delta_vs_official": -0.058,
+    "pooled_delta_vs_official": -0.611,
+    "page_level_overall": 97.37650383965763
+  },
+  "inputs": {
+    "full": "C:\\Users\\AMD\\Desktop\\paddleocr\\PaddleOCR-VL-1.8-ROCm\\evidence\\mdpbench-full2720-fixed174\\task_scores-full2720.json",
+    "default": "C:\\Users\\AMD\\Desktop\\paddleocr\\PaddleOCR-VL-1.8-ROCm\\evidence\\mdpbench-full2720-fixed174\\task_scores-default2546.json",
+    "omni": "C:\\Users\\AMD\\Desktop\\paddleocr\\PaddleOCR-VL-1.8-ROCm\\evidence\\vl09-full1651\\metrics-summary.json"
+  }
+}

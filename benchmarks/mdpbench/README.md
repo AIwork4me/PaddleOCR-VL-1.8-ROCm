@@ -40,6 +40,27 @@ provisioning script and evaluation glue for it.
    78.9, 1.5 78.3, base 69.6; **no PaddleOCR-VL-1.8 entry exists yet**, so this
    work produces a new baseline, not an official-score reproduction.
 
+### Metric aggregation (fixed 2026-12-06)
+
+The official MDPBench task score is the **page-level mean** of per-page task
+scores (`tools/calculate_scores.py` `s_table.mean()`; leaderboard metadata:
+"Page-level mean of available text, formula, and table task scores"). The pooled
+`metric_result.table.all.TEDS.all` is a diagnostic, not the task score.
+
+For PaddleOCR-VL-1.8 (2,720 pages, 174 fixed-decoding pages):
+
+| Population | Table TEDS page-level | Table TEDS pooled | Overall |
+|---|---:|---:|---:|
+| Full 2,720 (mixed decoding) | **75.97** | 69.51 | 90.19 |
+| Pure-default 2,546 (like-for-like) | **78.89** | 72.76 | 91.29 |
+| Official target | 78.70 | - | 91.02 |
+
+Tools: `tools/task_scores.py` (recompute), `tools/verify_metric_convention.py`
+(12 assertions). Evidence:
+`evidence/mdpbench-full2720-fixed174/metric_convention_verification.md`.
+Root cause:
+`docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`.
+
 ## Status (2026-12-03): data + code PROVISIONED and VERIFIED
 
 | Item | Result |

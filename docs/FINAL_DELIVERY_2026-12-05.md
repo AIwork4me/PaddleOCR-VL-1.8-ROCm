@@ -3,6 +3,16 @@
 Repository: **https://github.com/AIwork4me/PaddleOCR-VL-1.8-ROCm** (public since 2026-12-06,
 authorized by the model owner; weights are not redistributed).
 
+> **2026-12-06 update.** The full MDPBench 2,720-page run is complete (overall
+> 90.2, mixed documented decoding). The metric convention was corrected: official
+> task scores are page-level means, not pooled per-element means. Current
+> page-level numbers: OmniDocBench table TEDS **96.5023**, overall **97.38**;
+> MDPBench table TEDS **75.97** full / **78.89** pure-default 2,546 (vs official
+> 78.70). See `docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`
+> and `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`. The numbers below are the
+> 2026-12-05 partial-run snapshot; the table rows are annotated with the
+> corrected page-level values.
+
 ## 1. Environment and backend proof
 
 - Hardware: AMD Ryzen AI MAX+ PRO 395 / Radeon 8060S (gfx1151, 20 CU), 128 GiB UMA,
@@ -24,15 +34,15 @@ authorized by the model owner; weights are not redistributed).
 |---|---:|---|---|---:|
 | Text Edit-distance | **0.029693** | < 0.10 | PASS | 1557 |
 | Reading-order Edit-distance | **0.116099** | < 0.20 | PASS | 1638 |
-| Table TEDS | **95.9490** | > 85 | PASS | 458 |
-| Formula CDM | **98.3123** | > 85 | PASS | 313 pages / 2352 samples |
+| Table TEDS (page-level; pooled 95.9490) | **96.5023** | > 85 | PASS | 458 |
+| Formula CDM (page-level; pooled 98.3123) | **98.5965** | > 85 | PASS | 313 pages / 2352 samples |
 
 - Inference: 1,651/1,651 pages, 19.7 h, mean 42.7 s/page, fingerprint 5f466fc15c8f.
 - Strict prediction gate: valid 1650/1651, 1 known failed page
   (`notes_..._5`, model returned empty for non-empty GT), unknown 0,
   coverage 0.9994 >= 0.998 -> PASS.
 - Better than the repo's validated VL-1.6 full-set baseline on all four metrics
-  (text -0.0056, RO -0.0132, TEDS +2.97, CDM +1.75).
+  (text -0.0056, RO -0.0132, TEDS +2.97 pooled / +3.52 page-level, CDM +1.75).
 - Report: `docs/VL09_FULL1651_BENCHMARK_2026-12-04.md`; evidence:
   `evidence/vl09-full1651/`.
 - Stratified 130-page sample (hard-subset enriched): text 0.043241 / RO 0.165834
@@ -46,8 +56,9 @@ authorized by the model owner; weights are not redistributed).
 | Overall official MDPBench score | -- | **91.3** (digit 93.5 / photo 90.6) |
 | Text Edit-distance | 0.067651 | 93.23 |
 | Formula Edit-distance | 0.181174 | 81.88 |
-| Formula CDM | 0.906026 | 90.60 |
-| Table TEDS | 0.727612 | 72.76 |
+| Formula CDM (official page-level; pooled 90.60) | 0.899391 | 89.94 |
+| Table TEDS (page-level; pooled 72.76) | 0.788915 | **78.89** |
+| Table TEDS-S (page-level; pooled 76.89) | 0.837485 | 83.75 |
 | Reading-order Edit-distance | 0.102217 | 89.78 |
 
 - Evaluator: official MDPBench (`MultimodalOCR @ 5770b5c9`) full mode;

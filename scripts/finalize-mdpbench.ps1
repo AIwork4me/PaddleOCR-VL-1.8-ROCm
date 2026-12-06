@@ -7,12 +7,22 @@
   MDPBench end-to-end evaluator (full = text/formula/table incl. CDM, or
   nocdm), and archives the results. Coverage is reported explicitly: a partial
   run is scored on the completed pages only and must be labelled as such.
+  After evaluation it also computes the official page-level task scores
+  (backend: benchmarks/mdpbench/tools/task_scores.py): the full population and,
+  when the 174-page fixed-decoding list is available, the like-for-like
+  pure-default 2,546-page population. The pooled metric_result values are
+  recorded only as diagnostics.
 .PARAMETER MdpbenchRoot
   Provisioned MDPBench root (default: sibling ../mdpbench).
 .PARAMETER PredDirs
   One or more prediction directories with <image-stem>.md files.
 .PARAMETER Mode
   full (default) or nocdm.
+
+.PARAMETER FixedPageList
+  Text file with the 174 fixed-decoding page names (one per line). When present,
+  an additional pure-default 2,546-page task-score population is computed.
+  Default: benchmarks/mdpbench/manifests/fixed-decoding-pages-174.txt.
 #>
 [CmdletBinding()]
 param(
@@ -21,9 +31,17 @@ param(
     [string] $EvalRepo = "",
     [ValidateSet("full", "nocdm")] [string] $Mode = "full",
     [string] $RunName = "vl18_mdpbench_partial",
-    [string] $EvidenceDir = ""
+    [string] $EvidenceDir = "",
+    [string] $FixedPageList = ""
 )
 $ErrorActionPreference = "Stop"
+
+function Invoke-SimplePython {
+    param([string] $Python, [string] $Script, [string[]] $Arguments)
+    & $Python $Script @Arguments
+    return $LASTEXITCODE
+}
+
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $parent = Split-Path -Parent $repoRoot
 if (-not $MdpbenchRoot) { $MdpbenchRoot = Join-Path $parent "mdpbench" }
@@ -64,6 +82,31 @@ $evalExit = $LASTEXITCODE
 
 $runDir = Join-Path $MdpbenchRoot ("logs\eval_ready\runs\" + $RunName)
 if (Test-Path $runDir) { Copy-Item -Recurse -Force $runDir (Join-Path $EvidenceDir $RunName) }
+# --- page-level task scores (official MDPBench convention) -------------------
+# metric_result.*.all.* is a pooled per-element average; the benchmark task
+# score is the page-level mean.  Compute both the full mixed-decoding
+# population and, when the 174-page fixed-decoding list is available, the
+# like-for-like pure-default 2,546-page population.
+$taskTool = Join-Path $repoRoot "benchmarks\mdpbench\tools\task_scores.py"
+$taskFull = Join-Path $EvidenceDir "task_scores-full.json"
+$taskDefault = Join-Path $EvidenceDir "task_scores-default2546.json"
+$taskScores = [ordered]@{ full = $null; default2546 = $null; exit_full = $null; exit_default2546 = $null }
+$resultInEvidence = Join-Path (Join-Path $EvidenceDir $RunName) "preds_result"
+if ((Test-Path -LiteralPath $taskTool) -and (Test-Path -LiteralPath $resultInEvidence)) {
+    $taskScores.exit_full = (Invoke-SimplePython $pyEval $taskTool @("--result-dir", $resultInEvidence, "--gt", (Join-Path $work "gt_subset.json"), "--out", $taskFull, "--label", "full"))
+    if (Test-Path -LiteralPath $taskFull) { $taskScores.full = (Get-Content -Raw -Encoding UTF8 $taskFull | ConvertFrom-Json) }
+    if (-not $FixedPageList) {
+        $candidate = Join-Path $repoRoot "benchmarks\mdpbench\manifests\fixed-decoding-pages-174.txt"
+        if (Test-Path -LiteralPath $candidate) { $FixedPageList = $candidate }
+    }
+    if ($FixedPageList -and (Test-Path -LiteralPath $FixedPageList)) {
+        $taskScores.exit_default2546 = (Invoke-SimplePython $pyEval $taskTool @("--result-dir", $resultInEvidence, "--gt", (Join-Path $work "gt_subset.json"), "--exclude-page-list", $FixedPageList, "--out", $taskDefault, "--label", "default2546"))
+        if (Test-Path -LiteralPath $taskDefault) { $taskScores.default2546 = (Get-Content -Raw -Encoding UTF8 $taskDefault | ConvertFrom-Json) }
+    }
+} else {
+    Write-Host "WARNING: task-score tool or result dir missing; page-level table score not computed" -ForegroundColor Yellow
+}
+
 $summary = [ordered]@{
     schema = "vl18-mdpbench-partial-summary/1";
     finished_at = (Get-Date).ToString("o");
@@ -72,9 +115,10 @@ $summary = [ordered]@{
     eval_exit_code = $evalExit;
     prediction_dirs = $PredDirs;
     subset_stats = (Get-Content -Raw -Encoding UTF8 (Join-Path $work "subset.json") | ConvertFrom-Json);
-    evidence_dir = $EvidenceDir
+    evidence_dir = $EvidenceDir;
+    task_scores = $taskScores
 }
-[System.IO.File]::WriteAllText((Join-Path $EvidenceDir "summary.json"), ($summary | ConvertTo-Json -Depth 8), (New-Object System.Text.UTF8Encoding($false)))
+[System.IO.File]::WriteAllText((Join-Path $EvidenceDir "summary.json"), ($summary | ConvertTo-Json -Depth 30), (New-Object System.Text.UTF8Encoding($false)))
 Write-Host ""
 if ($evalExit -eq 0) { Write-Host "MDPBENCH EVALUATION DONE (partial coverage)" -ForegroundColor Green } else { Write-Host "MDPBENCH EVALUATION FAILED see $log" -ForegroundColor Red }
 exit $evalExit

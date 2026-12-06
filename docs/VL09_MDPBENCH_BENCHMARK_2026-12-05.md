@@ -5,6 +5,12 @@
 > complete: overall **90.2** (digital 93.2 / photo 89.3). See
 > `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`. This file remains the pure-default
 > 2,546-page subset record (overall 91.3).
+>
+> **2026-12-06 aggregation correction:** the table rows below now use the
+> official page-level mean; the old 72.76 / 76.89 were pooled per-table values.
+> Page-level table TEDS is **78.89 vs official 78.70 (+0.19)**; pooled 72.76 is
+> retained as a diagnostic. See
+> `docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`.
 
 - Date: 2026-12-04 07:25 -> 2026-12-05 17:15 (inference); evaluation 2026-12-05 17:34 -> 17:48
 - Machine: AMD Ryzen AI MAX+ PRO 395 / Radeon 8060S (gfx1151), Windows 11 26200.9974
@@ -39,9 +45,9 @@ only over those pages and must not be presented as the full 2,720-page score.
 | -- photographed | -- | 90.6 | |
 | Text Edit-distance | 0.067651 | **93.23** (1 - edit) | higher is better |
 | Formula Edit-distance | 0.181174 | **81.88** (1 - edit) | higher is better |
-| Formula CDM | 0.906026 | **90.60** | higher is better |
-| Table TEDS | 0.727612 | **72.76** | higher is better |
-| Table TEDS structure-only | 0.768934 | 76.89 | higher is better |
+| Formula CDM (official page-level; pooled 90.60) | 0.899391 | **89.94** | higher is better |
+| Table TEDS (page-level; pooled 72.76) | 0.788915 | **78.89** | higher is better |
+| Table TEDS structure-only (page-level; pooled 76.89) | 0.837485 | **83.75** | higher is better |
 | Reading-order Edit-distance | 0.102217 | **89.78** (1 - edit) | higher is better |
 
 (Reading-order Edit-distance raw value is stored in `metrics-summary.json`;

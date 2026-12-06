@@ -15,8 +15,10 @@
     "display_formula_edit_dist": 0.08098763978941145
   },
   "reported_0_100": {
-    "table_teds": 95.949,
-    "display_formula_cdm": 98.3123
+    "table_teds": 96.50233655253142,
+    "table_teds_structure_only": 98.21548044841938,
+    "display_formula_cdm": 98.59647200477568,
+    "overall": 97.37650383965763
   },
   "thresholds": {
     "text_edit_dist_max": 0.1,
@@ -210,5 +212,25 @@
   "evidence": {
     "metric_result": "vl18_rocm_full_1651_quick_match_metric_result.json",
     "run_summary": "vl18_rocm_full_1651_quick_match_run_summary.json"
+  },
+  "headline_convention": {
+    "official": "OmniDocBench tools/generate_result_tables.ipynb cell 2 uses result[category][page][metric][ALL] (page-level mean)",
+    "legacy_pooled": "the previous report used the element-level mean (table.all.TEDS.all / display_formula.all.CDM.all)",
+    "note": "the page-level table TEDS is 96.502 vs official 96.56 (-0.06); the pooled value 95.949 is retained as a diagnostic"
+  },
+  "raw_metrics_page_level": {
+    "table_teds": 0.9650233655253142,
+    "table_teds_structure_only": 0.9821548044841939,
+    "display_formula_cdm": 0.9859647200477567
+  },
+  "reported_0_100_page_level": {
+    "table_teds": 96.50233655253142,
+    "table_teds_structure_only": 98.21548044841938,
+    "display_formula_cdm": 98.59647200477568,
+    "overall": 97.37650383965763
+  },
+  "reported_0_100_legacy_pooled": {
+    "table_teds": 95.949,
+    "display_formula_cdm": 98.3123
   }
 }

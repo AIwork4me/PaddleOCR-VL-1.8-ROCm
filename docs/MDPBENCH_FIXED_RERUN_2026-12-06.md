@@ -75,6 +75,9 @@ After the rerun completes:
 - Full-set merge: 2,546 default + 174 fixed = **2,720/2,720 pages**.
 - Official MDPBench `full` evaluation over 2,720 pages (1,004.6 s).
   Results: overall **90.2** (digital 93.2 / photo 89.3), text 92.36,
-  formula Edit 81.93, formula CDM 90.60, table TEDS 69.51, RO 88.79.
+  formula Edit 81.93, formula CDM 89.97 official page-level (pooled 90.60),
+  table TEDS **75.97 page-level** (pooled 69.51), RO 88.79.
+  The pooled table value is not the official MDPBench task score; see
+  `docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`.
 - Report: `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`; evidence:
   `evidence/mdpbench-full2720-fixed174/`.

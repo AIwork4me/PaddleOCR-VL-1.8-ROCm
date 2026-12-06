@@ -1,5 +1,5 @@
 {
-  "schema": "vl18-mdpbench-result/1",
+  "schema": "vl18-mdpbench-result/2",
   "run_name": "vl18_mdpbench_partial_2026-12-05",
   "mode": "full",
   "evaluator": "official MDPBench (MultimodalOCR @ 5770b5c9) full mode",
@@ -14,15 +14,24 @@
     "formula_cdm": 0.9060256064690031,
     "table_teds": 0.7276118625999587,
     "table_teds_structure_only": 0.7689339619360969,
-    "reading_order_edit_dist": 0.10221704725224769
+    "reading_order_edit_dist": 0.10221704725224769,
+    "table_teds_pooled": 0.7276118625999587,
+    "table_teds_page_level": 0.7889151333977642,
+    "table_teds_structure_only_pooled": 0.7689339619360969,
+    "table_teds_structure_only_page_level": 0.8374850058109351,
+    "formula_cdm_pooled": 0.9060256064690031,
+    "formula_cdm_page_level": 0.8993915935672516
   },
   "reported_0_100": {
     "text_accuracy": 93.23,
     "formula_edit_accuracy": 81.88,
-    "formula_cdm": 90.6,
-    "table_teds": 72.76,
-    "table_teds_structure_only": 76.89,
-    "reading_order_accuracy": 89.78
+    "formula_cdm": 89.94,
+    "table_teds": 78.89,
+    "table_teds_structure_only": 83.75,
+    "reading_order_accuracy": 89.78,
+    "table_teds_pooled": 72.76,
+    "table_teds_structure_only_pooled": 76.89,
+    "formula_cdm_pooled": 90.6
   },
   "coverage": {
     "gt_total_pages": 2720,
@@ -64,5 +73,18 @@
     "calculate_scores_log": "vl18_mdpbench_partial_2026-12-05/calculate_scores.log",
     "pdf_validation_log": "vl18_mdpbench_partial_2026-12-05/pdf_validation.log",
     "run_summary": "vl18_mdpbench_partial_2026-12-05/run_summary.json"
+  },
+  "official_page_level": {
+    "overall": 91.29,
+    "text": 93.26,
+    "formula_cdm": 0.8993915935672516,
+    "table_teds": 0.7889151333977642,
+    "table_teds_structure_only": 0.8374850058109351,
+    "reading_order": 89.7847
+  },
+  "metric_aggregation": {
+    "official": "page-level mean (tools/calculate_scores.py s_table.mean())",
+    "pooled": "element-level mean; diagnostic only",
+    "root_cause_report": "docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md"
   }
 }
