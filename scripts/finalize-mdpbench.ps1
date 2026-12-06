@@ -31,7 +31,7 @@ if (-not $EvalRepo) { $EvalRepo = Join-Path $parent "omnidocbench-amd-windows" }
 $MdpbenchRoot = [System.IO.Path]::GetFullPath($MdpbenchRoot)
 $EvalRepo = [System.IO.Path]::GetFullPath($EvalRepo)
 if ($PredDirs.Count -eq 0) {
-    $PredDirs = @(Get-ChildItem (Join-Path $EvalRepo "predictions") -Directory -Filter "vl18_rocm_mdpbench_2720*" | ForEach-Object { $_.FullName })
+    $PredDirs = @(Get-ChildItem (Join-Path $EvalRepo "predictions") -Directory -Filter "vl18_rocm_mdpbench_*" | Where-Object { $_.Name -notlike "*__evidence" } | Sort-Object Name | ForEach-Object { $_.FullName })
 }
 if (-not $EvidenceDir) { $EvidenceDir = Join-Path $EvalRepo "outputs\vl18\MDPBench" }
 New-Item -ItemType Directory -Force -Path $EvidenceDir | Out-Null
