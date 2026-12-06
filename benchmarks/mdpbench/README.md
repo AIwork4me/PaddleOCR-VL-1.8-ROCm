@@ -49,11 +49,11 @@ scores (`tools/calculate_scores.py` `s_table.mean()`; leaderboard metadata:
 
 For PaddleOCR-VL-1.8 (2,720 pages, 174 fixed-decoding pages):
 
-| Population | Table TEDS page-level | Table TEDS pooled | Overall |
-|---|---:|---:|---:|
-| Full 2,720 (mixed decoding) | **75.97** | 69.51 | 90.19 |
-| Pure-default 2,546 (like-for-like) | **78.89** | 72.76 | 91.29 |
-| Official target | 78.70 | - | 91.02 |
+| Population | Table TEDS page-level | Table TEDS pooled | Overall | Delta vs official |
+|---|---:|---:|---:|---:|
+| Official target (full 2,720) | 78.70 | - | 91.02 | - |
+| Local full 2,720 (mixed decoding) | **75.97** | 69.51 | 90.19 | -2.73 / -0.83 |
+| Diagnostic: pure-default 2,546 | 78.89 | 72.76 | 91.29 | diagnostic only, not the official population |
 
 Tools: `tools/task_scores.py` (recompute), `tools/verify_metric_convention.py`
 (12 assertions). Evidence:

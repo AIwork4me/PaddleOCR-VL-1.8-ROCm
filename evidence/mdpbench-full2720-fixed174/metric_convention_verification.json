@@ -1,6 +1,6 @@
 {
   "schema": "mdpbench-metric-convention-verification/1",
-  "generated_at": "2026-12-06T18:09:50+08:00",
+  "generated_at": "2026-12-06T19:40:15+08:00",
   "all_pass": true,
   "checks": [
     {
@@ -46,10 +46,17 @@
       "pass": true
     },
     {
-      "name": "default page-level vs official 78.70 (like-for-like)",
-      "actual": 0.7889151333977642,
-      "expected": 0.787,
-      "tolerance": 0.005,
+      "name": "full page-level vs official 78.70 (official population)",
+      "actual": -0.027318393176477995,
+      "expected": -0.0273184,
+      "tolerance": 0.0001,
+      "pass": true
+    },
+    {
+      "name": "diagnostic default vs official 78.70 (not official population)",
+      "actual": 0.0019151333977641682,
+      "expected": 0.0019151,
+      "tolerance": 0.0001,
       "pass": true
     },
     {
@@ -89,6 +96,7 @@
     }
   ],
   "mdpbench": {
+    "official_target_population": "full_2720",
     "full_2720_mixed_decoding": {
       "table_pages": 616,
       "table_samples": 1104,
@@ -96,23 +104,29 @@
       "pooled_table_teds": 69.51,
       "page_level_structure_teds": 81.018,
       "page_level_overall": 90.236,
+      "delta_vs_official_table_teds": -2.732,
+      "delta_vs_official_overall": -0.784,
       "pooled_overall_note": "official overall is page-level; see calculate_scores.py"
     },
-    "default_2546": {
+    "diagnostic_default_2546": {
       "table_pages": 562,
       "table_samples": 1000,
       "page_level_table_teds": 78.892,
       "pooled_table_teds": 72.761,
       "page_level_structure_teds": 83.749,
-      "page_level_overall": 91.339
+      "page_level_overall": 91.339,
+      "note": "excludes the 174 hardest pages; diagnostic only, not the official population"
     },
     "official_target_table_teds": 78.7,
     "decomposition_pp": {
+      "official_target_population": "full_2720",
       "old_reported_pooled_full": 69.51,
       "aggregation_correction_pooled_to_page_full": 6.458,
-      "population_correction_full_to_default": 2.923,
-      "corrected_default_vs_official": 0.192,
-      "derived_from_old_to_official": 0.192
+      "full_page_level_vs_official": -2.732,
+      "remaining_full_gap_vs_official": -2.732,
+      "diagnostic_default2546_page_level": 78.892,
+      "diagnostic_default2546_vs_official": 0.192,
+      "diagnostic_population_correction_full_to_default": 2.923
     }
   },
   "omnidocbench": {

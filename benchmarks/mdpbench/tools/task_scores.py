@@ -24,7 +24,7 @@ Usage
     python task_scores.py --result-dir <run>/preds_result \
         --gt <MDPBench_public.json> --out task_scores.json --label full_2720
 
-    # like-for-like pure-default 2,546-page population
+    # diagnostic pure-default 2,546-page subset (not the official population)
     python task_scores.py --result-dir <run>/preds_result \
         --gt <MDPBench_public.json> \
         --exclude-page-list manifests/fixed-decoding-pages-174.txt \

@@ -63,12 +63,19 @@
     "reading_order_accuracy": 88.79,
     "table_teds_pooled": 69.51,
     "table_teds_structure_only_pooled": 73.792,
-    "overall_page_level": 90.24,
-    "default2546_table_teds_page_level": 78.892,
-    "default2546_overall_page_level": 91.34,
-    "default2546_table_teds_pooled": 72.761,
+    "overall_page_level": 90.19,
     "formula_cdm_page_level": 89.97,
-    "formula_cdm_pooled": 90.6
+    "formula_cdm_pooled": 90.6,
+    "overall_page_level_tool": 90.24,
+    "table_teds_delta_vs_official": -2.732,
+    "overall_delta_vs_official": -0.83,
+    "official_target_population": "full_2720",
+    "diagnostic_default2546": {
+      "table_teds_page_level": 78.892,
+      "table_teds_pooled": 72.761,
+      "overall_page_level": 91.34,
+      "note": "diagnostic only; excludes the 174 hardest pages and is not the official MDPBench population"
+    }
   },
   "per_language_overall": {
     "DE": 93.3,
@@ -99,7 +106,9 @@
     "official_convention": "page-level mean of per-page task scores (tools/calculate_scores.py; leaderboard metadata)",
     "legacy_mistake": "the previous headline used metric_result.table.all.TEDS.all, a pooled per-element mean, which is NOT the official MDPBench table task score",
     "root_cause_report": "docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md",
-    "verification": "evidence/mdpbench-full2720-fixed174/metric_convention_verification.md"
+    "verification": "evidence/mdpbench-full2720-fixed174/metric_convention_verification.md",
+    "official_target_population": "full_2720",
+    "diagnostic_default2546": "pure-default 2,546 subset; excludes the 174 hardest pages; not the official population"
   },
   "official_page_level": {
     "full_2720_mixed_decoding": {
@@ -110,7 +119,7 @@
       "table_teds_structure_only": 0.8101790354797429,
       "reading_order": 0.8879194433555188
     },
-    "default_2546_pure_default": {
+    "diagnostic_default_2546": {
       "overall": 0.9133938963218425,
       "text": 0.9325975091592619,
       "formula_cdm": 0.8993915935672516,

@@ -46,40 +46,34 @@ Official PaddleOCR-VL-1.8 benchmark scores (provided by the project side) are th
 
 ### MDPBench (public set, 2,720 pages, 100 % coverage)
 
-| Metric | Official | Local pure-default 2,546 (like-for-like) | Local full 2,720 (mixed decoding) |
+| Metric | Official | Local full 2,720 (page-level) | Delta |
 |---|---:|---:|---:|
-| **Total** | **91.02** | **91.29** (+0.27) | 90.19 (−0.83) |
-| Text recognition | 92.99 | **93.26** (+0.27) | 92.36 (−0.64) |
-| Formula recognition | 87.20 | official page-level CDM 89.94 / pooled 90.60 | official page-level 89.97 / pooled 90.60 |
-| Table recognition (TEDS, page-level) | 78.70 | **78.89 (+0.19)** | 75.97 (−2.73) |
-| Table recognition (TEDS, pooled, diagnostic) | — | 72.76 | 69.51 |
-| Reading order | 89.55 | **89.78** (+0.23) | 88.79 (−0.76) |
+| **Total** | **91.02** | **90.19** | **−0.83** |
+| Digital | 93.51 | 93.2 | −0.31 |
+| Photographed | 90.08 | 89.3 | −0.78 |
+| Text recognition | 92.99 | **92.36** | −0.64 |
+| Formula recognition | 87.20 | components: Edit 81.93 / CDM 89.97 | — (different granularity) |
+| Table recognition (TEDS, page-level) | 78.70 | **75.97** | **−2.73** |
+| Table recognition (TEDS, pooled, diagnostic) | — | 69.51 | — |
+| Reading order | 89.55 | **88.79** | −0.76 |
+| Latin | 90.93 | 90.2 | −0.73 |
+| Non-Latin | 91.80 | 90.1 | −1.70 |
 
-- Local reproduction: **91.29 vs 91.02 (+0.27, within ±0.3 reproduction
-  noise)** on the pure-default 2,546-page like-for-like population; the full
-  2,720-page mixed-decoding run is **90.19** but is a different population, not a
-  direct official-target comparison.
-- **Why slightly above official:** the +0.27 is not a "better than official" claim.
-  The official target is rounded to 2 decimals, the local Windows-native CDM/ROCm
-  stack differs from the official stack, and the 2,546-page population excludes the
-  174 hardest pages. Substituting the official text/formula/table components onto
-  the same page mix gives overall ≈91.08; the local +0.2 is about +0.14 from
-  text/table and +0.12 from formula aggregation (official formula 87.20 vs local
-  CDM 89.94 are not the same granularity).
+- Local reproduction on the official full-set population: **90.19 / 91.02 =
+ 99.09%**, table TEDS **75.97 vs 78.70 (−2.73)**.
 - **2026-12-06 aggregation correction:** the old MDPBench table 69.51 / −9.19 was
   `metric_result.table.all.TEDS.all` (pooled). The official task score is the
-  page-level mean (`calculate_scores.py` `s_table.mean()`). Corrected:
-  full **75.97**, pure-default 2,546 **78.89 vs 78.70 (+0.19)**. The old −9.19
-  decomposes as +6.46 (aggregation) + 2.92 (174-page fixed-decoding subset)
-  − 0.19 (reproduction noise). See
-  `docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`.
+  page-level mean (`calculate_scores.py` `s_table.mean()`). Corrected to the
+  official full 2,720-page value: **75.97**; the +6.46 from 69.51 to 75.97 is the
+  aggregation correction, and the remaining −2.73 is the 174-page fixed-decoding
+  subset. See `docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`.
 - **Coverage/decoding caveat:** 2,546/2,720 pages use official-default decoding;
   the 174 previously missing sub-legible photographed pages use a documented fixed
   decoding variant (`max_new_tokens=512, repetition_penalty=1.2, use_cache=True`,
   174/174 PASS) because official defaults enter degenerate hallucination/repetition
-  loops (up to 1,630 s and 73,558 chars on a single page).
-- Pure-default 2,546-page subset: overall **91.3**; table TEDS page-level **78.89**
-  (pooled 72.76); table TEDS-S page-level **83.75**; text 93.23; RO 89.78.
+  loops (up to 1,630 s and 73,558 chars on a single page). The 174 pages contain
+  54 table pages with page-mean TEDS 0.455, which is the source of the remaining
+  table/overall gap.
 
 ## 3. Backend / adaptation validation
 
@@ -143,7 +137,7 @@ Official MDPBench `full` evaluator (includes Windows-native CDM), 1,004.6 s:
 
 | Metric | Raw (official page-level) | Reported |
 |---|---:|---:|
-| Overall | — | **90.2** |
+| Overall | — | **90.19** |
 | Digital / Photographed | — | 93.2 / 89.3 |
 | Text Edit-distance | 0.076448 | 92.36 |
 | Formula Edit-distance | 0.180674 | 81.93 |
@@ -158,11 +152,10 @@ Per-language overall: DE 93.3, EN 93.9, ES 84.6, FR 86.2, ID 90.4, IT 92.4,
 NL 91.6, PT 92.0, VI 87.7 (Latin avg 90.2); AR 93.2, HI 93.3, JP 84.7, KO 93.5,
 RU 88.9, TH 87.8, ZH 94.5, ZH-T 85.0 (non-Latin avg 90.1).
 
-**Pure-default 2,546-page like-for-like population** (same as the official target
-population): overall **91.29**; table TEDS page-level **78.89** (pooled 72.76);
-table TEDS-S page-level **83.75**; text 93.26; RO 89.78. The full 2,720-page
-mixed-decoding run is a different population (174 pages fixed decoding) and is not
-directly comparable.
+The official target population is the full 2,720 pages; the score above is that
+full-set score. The pure-default 2,546-page subset (91.29 overall / 78.89 table)
+is an internal diagnostic only: it excludes the 174 hardest pages and must not
+replace the 2,720 headline.
 
 Evidence: `evidence/mdpbench-full2720-fixed174/`; report:
 `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`; aggregation root cause:
@@ -215,8 +208,8 @@ powershell -ExecutionPolicy Bypass -File scripts\finalize-mdpbench.ps1 -Mode ful
 | `docs/MDPBENCH_HALLUCINATION_ROOT_CAUSE_2026-12-06.md` | MDPBench root cause |
 | `docs/MDPBENCH_FIXED_RERUN_2026-12-06.md` | fixed-decoding rerun record |
 | `docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md` | table-TEDS aggregation root cause |
-| `evidence/mdpbench-full2720-fixed174/task_scores.json` | page-level task scores (full + 2,546) |
-| `evidence/mdpbench-full2720-fixed174/metric_convention_verification.md` | 12/12 aggregation checks |
+| `evidence/mdpbench-full2720-fixed174/task_scores.json` | page-level task scores (official full 2,720; 2,546 kept as internal diagnostic) |
+| `evidence/mdpbench-full2720-fixed174/metric_convention_verification.md` | 13/13 aggregation checks |
 
 ## 8. Conclusion and gaps
 
@@ -224,14 +217,12 @@ powershell -ExecutionPolicy Bypass -File scripts\finalize-mdpbench.ps1 -Mode ful
   official evaluators and local evidence:
   - OmniDocBench v1.6 (official notebook page-level): **97.38 / 97.44 (99.94 %)**,
     1,651/1,651 pages.
-  - MDPBench pure-default 2,546 (like-for-like): **91.29 / 91.02 (100.3 %, within
-    ±0.3 reproduction noise)**; full 2,720 mixed decoding: **90.19 / 91.02
-    (99.09 %, different population)**.
-- Main gaps on the like-for-like populations are ≤0.3 points (OmniDocBench table
-  TEDS −0.06, text edit +0.0039; MDPBench table TEDS +0.19, overall +0.27).
-  The full 2,720-page table gap is −2.73 page-level, driven by the 174-page
-  fixed-decoding subset (54 table pages, page mean 0.455), not by an aggregation
-  artifact. The previous −9.19 was pooled reporting; see
+  - MDPBench full 2,720 (official target population): **90.19 / 91.02 (99.09 %)**;
+    table TEDS **75.97 / 78.70 (−2.73)**. The 174-page fixed-decoding subset
+    (54 table pages, page mean 0.455) accounts for the remaining table/overall gap.
+- Main gaps on the official full-set populations: MDPBench table TEDS −2.73,
+  overall −0.83, non-Latin −1.70, text −0.64; OmniDocBench table TEDS −0.06,
+  text edit +0.0039. The previous MDPBench −9.19 was pooled reporting; see
   `docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`.
 - Remaining enablement items: GPU layout (VL03), official-score alignment (VL10,
   no published score), long-run stability (VL11), release gate (VL12).

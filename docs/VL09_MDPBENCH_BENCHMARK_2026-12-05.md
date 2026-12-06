@@ -2,14 +2,16 @@
 
 > **Follow-up (2026-12-06):** the missing 174 pages were rerun with a documented
 > fixed decoding configuration, and the full **2,720/2,720** official evaluation is
-> complete: overall **90.2** (digital 93.2 / photo 89.3). See
+> complete: overall **90.19** (digital 93.2 / photo 89.3), table TEDS
+> **75.97 vs official 78.70 (-2.73)**. See
 > `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`. This file remains the pure-default
-> 2,546-page subset record (overall 91.3).
+> 2,546-page subset record (overall 91.29); it is a diagnostic only, not the
+> official full 2,720 score.
 >
 > **2026-12-06 aggregation correction:** the table rows below now use the
 > official page-level mean; the old 72.76 / 76.89 were pooled per-table values.
-> Page-level table TEDS is **78.89 vs official 78.70 (+0.19)**; pooled 72.76 is
-> retained as a diagnostic. See
+> The 2,546-subset page-level table TEDS is 78.89; the official full 2,720 is
+> **75.97 vs 78.70 (-2.73)**. Pooled 72.76 is retained as a diagnostic. See
 > `docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`.
 
 - Date: 2026-12-04 07:25 -> 2026-12-05 17:15 (inference); evaluation 2026-12-05 17:34 -> 17:48

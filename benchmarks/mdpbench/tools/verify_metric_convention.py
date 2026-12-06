@@ -6,9 +6,9 @@ OmniDocBench metrics summary, then asserts the numbers that establish the root
 cause:
 
   * the old MDPBench 69.51 is the pooled per-table mean;
-  * the official MDPBench table task score is the page-level mean (75.97 full,
-    78.89 pure-default 2,546), matching the 78.70 official target on the
-    like-for-like pure-default population;
+  * the official MDPBench table task score is the page-level mean on the full
+    2,720 population: 75.97 vs official 78.70 (-2.73). The 2,546 subset (78.89)
+    is diagnostic only and is not the official population;
   * the same reporting mistake changes OmniDocBench table TEDS by only ~0.55
     points (95.95 pooled vs 96.50 page-level), which is why the bug was
     invisible there.
@@ -76,7 +76,8 @@ def main(argv=None) -> int:
         _check("default page-level table TEDS == 78.892", dp["table_teds"], 0.7889151, 1e-4),
         _check("default page-level structure TEDS == 83.749", dp["table_teds_structure_only"], 0.8374850, 1e-4),
         _check("default pooled table TEDS == old 72.76", dpool["table_teds"], 0.7276119, 1e-4),
-        _check("default page-level vs official 78.70 (like-for-like)", dp["table_teds"], OFFICIAL_MDPBENCH_TABLE, 5e-3),
+        _check("full page-level vs official 78.70 (official population)", fp["table_teds"] - OFFICIAL_MDPBENCH_TABLE, -0.0273184, 1e-4),
+        _check("diagnostic default vs official 78.70 (not official population)", dp["table_teds"] - OFFICIAL_MDPBENCH_TABLE, 0.0019151, 1e-4),
         _check("full page-level vs pooled delta == 6.458 pp", fp["table_teds"] - fpool["table_teds"], 0.0645829, 1e-4),
         _check("full vs default page-level delta == 2.923 pp", dp["table_teds"] - fp["table_teds"], 0.0292333, 1e-4),
         _check("OmniDocBench page-level table TEDS == 96.502", omni_page, 0.9650234, 1e-4),
@@ -86,16 +87,14 @@ def main(argv=None) -> int:
     all_pass = all(c["pass"] for c in checks)
 
     decomposition = {
+        "official_target_population": "full_2720",
         "old_reported_pooled_full": _pct(fpool["table_teds"]),
         "aggregation_correction_pooled_to_page_full": _pct(fp["table_teds"] - fpool["table_teds"]),
-        "population_correction_full_to_default": _pct(dp["table_teds"] - fp["table_teds"]),
-        "corrected_default_vs_official": _pct(dp["table_teds"] - OFFICIAL_MDPBENCH_TABLE),
-        "derived_from_old_to_official": _pct(
-            fpool["table_teds"]
-            + (fp["table_teds"] - fpool["table_teds"])
-            + (dp["table_teds"] - fp["table_teds"])
-            - OFFICIAL_MDPBENCH_TABLE
-        ),
+        "full_page_level_vs_official": _pct(fp["table_teds"] - OFFICIAL_MDPBENCH_TABLE),
+        "remaining_full_gap_vs_official": _pct(fp["table_teds"] - OFFICIAL_MDPBENCH_TABLE),
+        "diagnostic_default2546_page_level": _pct(dp["table_teds"]),
+        "diagnostic_default2546_vs_official": _pct(dp["table_teds"] - OFFICIAL_MDPBENCH_TABLE),
+        "diagnostic_population_correction_full_to_default": _pct(dp["table_teds"] - fp["table_teds"]),
     }
 
     report = {
@@ -104,6 +103,7 @@ def main(argv=None) -> int:
         "all_pass": all_pass,
         "checks": checks,
         "mdpbench": {
+            "official_target_population": "full_2720",
             "full_2720_mixed_decoding": {
                 "table_pages": full["population"]["table_pages"],
                 "table_samples": full["population"]["table_samples"],
@@ -111,15 +111,18 @@ def main(argv=None) -> int:
                 "pooled_table_teds": _pct(fpool["table_teds"]),
                 "page_level_structure_teds": _pct(fp["table_teds_structure_only"]),
                 "page_level_overall": _pct(fp["overall"]),
+                "delta_vs_official_table_teds": _pct(fp["table_teds"] - OFFICIAL_MDPBENCH_TABLE),
+                "delta_vs_official_overall": _pct(fp["overall"] - 0.9102),
                 "pooled_overall_note": "official overall is page-level; see calculate_scores.py",
             },
-            "default_2546": {
+            "diagnostic_default_2546": {
                 "table_pages": default["population"]["table_pages"],
                 "table_samples": default["population"]["table_samples"],
                 "page_level_table_teds": _pct(dp["table_teds"]),
                 "pooled_table_teds": _pct(dpool["table_teds"]),
                 "page_level_structure_teds": _pct(dp["table_teds_structure_only"]),
                 "page_level_overall": _pct(dp["overall"]),
+                "note": "excludes the 174 hardest pages; diagnostic only, not the official population",
             },
             "official_target_table_teds": OFFICIAL_MDPBENCH_TABLE * 100,
             "decomposition_pp": decomposition,
@@ -145,21 +148,26 @@ def main(argv=None) -> int:
     md.append("## Result\n")
     md.append(f"**{'PASS' if all_pass else 'FAIL'}** - {sum(1 for c in checks if c['pass'])}/{len(checks)} checks\n")
     md.append("## MDPBench\n")
-    md.append("| Population | Table pages | Tables | Page-level TEDS | Pooled TEDS | Page - pooled |")
+    md.append("| Population | Table pages | Tables | Page-level TEDS | Pooled TEDS | Page-level vs official |")
     md.append("|---|---:|---:|---:|---:|---:|")
+    md.append(f"| Official target (full 2,720) | - | - | {OFFICIAL_MDPBENCH_TABLE * 100:.3f} | - | 0.000 |")
     md.append(
-        "| Full 2,720 (mixed decoding) | {tp} | {ts} | {pg:.3f} | {po:.3f} | {d:+.3f} |".format(
+        "| Local full 2,720 (official population) | {tp} | {ts} | {pg:.3f} | {po:.3f} | {d:+.3f} |".format(
             tp=full["population"]["table_pages"], ts=full["population"]["table_samples"],
-            pg=fp["table_teds"] * 100, po=fpool["table_teds"] * 100, d=(fp["table_teds"] - fpool["table_teds"]) * 100,
+            pg=fp["table_teds"] * 100, po=fpool["table_teds"] * 100,
+            d=(fp["table_teds"] - OFFICIAL_MDPBENCH_TABLE) * 100,
         )
     )
     md.append(
-        "| Pure-default 2,546 | {tp} | {ts} | {pg:.3f} | {po:.3f} | {d:+.3f} |".format(
+        "| Diagnostic: pure-default 2,546 (not official) | {tp} | {ts} | {pg:.3f} | {po:.3f} | {d:+.3f} |".format(
             tp=default["population"]["table_pages"], ts=default["population"]["table_samples"],
-            pg=dp["table_teds"] * 100, po=dpool["table_teds"] * 100, d=(dp["table_teds"] - dpool["table_teds"]) * 100,
+            pg=dp["table_teds"] * 100, po=dpool["table_teds"] * 100,
+            d=(dp["table_teds"] - OFFICIAL_MDPBENCH_TABLE) * 100,
         )
     )
-    md.append(f"| Official target | - | - | {OFFICIAL_MDPBENCH_TABLE * 100:.2f} | - | - |")
+    md.append("")
+    md.append("The official MDPBench population is the full 2,720 pages. The 2,546 subset is a")
+    md.append("diagnostic only: it excludes the 174 hardest pages and must not replace the full-set score.")
     md.append("")
     md.append("Decomposition (pp): " + json.dumps(decomposition, ensure_ascii=False))
     md.append("")

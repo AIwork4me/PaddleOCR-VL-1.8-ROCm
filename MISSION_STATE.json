@@ -194,21 +194,25 @@
           "delta_total": -0.83,
           "pct_of_official": 99.09,
           "coverage": 1,
-          "mixed_decoding_caveat": "174/2720 pages fixed decoding variant; pure-default 2546 subset total 91.29, table TEDS 78.89",
-          "total_default2546": 91.29,
-          "table_default2546": 78.89,
+          "mixed_decoding_caveat": "174/2720 pages fixed decoding variant; pure-default 2546 subset (diagnostic only) total 91.29, table TEDS 78.89",
           "table_pooled": 69.51,
-          "table_pooled_default2546": 72.76,
           "table_teds_structure": 81.02,
           "table_teds_structure_default2546": 83.75,
-          "delta_total_default2546": 0.27,
-          "pct_of_official_default2546": 100.3,
           "aggregation": "page-level mean (official MDPBench convention); pooled values are diagnostics",
           "formula_cdm_default2546": 89.94,
-          "formula_cdm_pooled": 90.6
+          "formula_cdm_pooled": 90.6,
+          "official_target_population": "full_2720",
+          "table_delta_vs_official": -2.73,
+          "overall_delta_vs_official": -0.83,
+          "diagnostic_default2546": {
+            "total": 91.29,
+            "table": 78.89,
+            "table_pooled": 72.76,
+            "note": "excludes the 174 hardest pages; diagnostic only, not the official MDPBench population"
+          }
         }
       },
-      "note": "Official PaddleOCR-VL-1.8 scores provided by the project side are the reproduction target. Page-level local reproduction: OmniDocBench 97.38/97.44 (99.94%), MDPBench 91.29/91.02 on the pure-default 2,546 like-for-like population (100.3%, within +/-0.3 noise), and 90.19 on the full 2,720 mixed-decoding population. The previous MDPBench table -9.19 was a pooled-vs-page-level aggregation error; see docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md.",
+      "note": "Official PaddleOCR-VL-1.8 scores provided by the project side are the reproduction target. Page-level local reproduction on the official full populations: OmniDocBench 97.38/97.44 (99.94%); MDPBench 90.19/91.02 (99.09%), table TEDS 75.97/78.70 (-2.73). The remaining MDPBench gap is the 174-page documented fixed-decoding subset (54 table pages, page mean 0.455). The pure-default 2,546 subset (91.29/78.89) is a diagnostic only. The previous MDPBench table -9.19 was a pooled-vs-page-level aggregation error; see docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md.",
       "test_results": "docs/TEST_RESULTS_2026-12-06.md"
     },
     "VL11_performance_stability": {
@@ -359,7 +363,9 @@
         "table_teds": 0.7889151333977642,
         "table_teds_pooled": 0.7276118625999587,
         "table_teds_structure_only": 0.8374850058109351,
-        "table_teds_structure_only_pooled": 0.7689339619360969
+        "table_teds_structure_only_pooled": 0.7689339619360969,
+        "note": "diagnostic only; excludes the 174 hardest pages, not the official population",
+        "population": "diagnostic_default2546"
       },
       "report": "docs/VL09_MDPBENCH_FULL2720_2026-12-06.md",
       "root_cause": "docs/MDPBENCH_HALLUCINATION_ROOT_CAUSE_2026-12-06.md",
@@ -371,7 +377,12 @@
         "verification": "evidence/mdpbench-full2720-fixed174/metric_convention_verification.md"
       },
       "metric_convention_root_cause": "docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md",
-      "verification": "evidence/mdpbench-full2720-fixed174/metric_convention_verification.md"
+      "verification": "evidence/mdpbench-full2720-fixed174/metric_convention_verification.md",
+      "official_target_population": "full_2720",
+      "table_teds": 0.759681606823522,
+      "table_teds_pooled": 0.695098699422625,
+      "table_delta_vs_official": -2.73,
+      "overall_delta_vs_official": -0.83
     }
   },
   "final_delivery": {
@@ -398,7 +409,9 @@
       "teds": 78.89,
       "cdm": 90.6,
       "teds_pooled": 72.76,
-      "teds_structure": 83.75
+      "teds_structure": 83.75,
+      "population": "diagnostic_default2546",
+      "note": "historical partial run; not the official full-set population"
     },
     "adapter_verify": {
       "status": "VERIFY_OK",
@@ -412,7 +425,8 @@
       "overall": 90.19,
       "teds": 75.97,
       "teds_pooled": 69.51,
-      "teds_structure": 81.02
+      "teds_structure": 81.02,
+      "population": "official_full_2720"
     }
   },
   "handoff": "docs/HANDOFF_2026-12-05.md",
@@ -421,7 +435,7 @@
     "VL10 official-score alignment follow-up only if leaderboard submission is requested",
     "VL11 long-run stability + warm/cold performance",
     "VL12 release gate before any public publication",
-    "Optional: pure-official-default rerun of the 174 fixed pages to obtain a 2,720-page all-default table score; the current like-for-like 2,546 comparison is 91.29/91.02 overall and 78.89/78.70 table TEDS."
+    "Optional: pure-official-default rerun of the 174 fixed pages to obtain a 2,720-page all-default score; the official full-set baseline is 90.19/91.02 overall and 75.97/78.70 table TEDS, and the 2,546 subset is diagnostic only."
   ],
   "official_reference": {
     "source": "PaddleOCR-VL-1.8 official benchmark scores provided by the project side (benchmark target for ROCm reproduction)",
@@ -476,18 +490,22 @@
       "delta_total": -0.83,
       "pct_of_official": 99.09,
       "coverage": 1,
-      "mixed_decoding_caveat": "174/2720 pages fixed decoding variant; pure-default 2546 subset total 91.29, table TEDS 78.89",
-      "total_default2546": 91.29,
-      "table_default2546": 78.89,
+      "mixed_decoding_caveat": "174/2720 pages fixed decoding variant; pure-default 2546 subset (diagnostic only) total 91.29, table TEDS 78.89",
       "table_pooled": 69.51,
-      "table_pooled_default2546": 72.76,
       "table_teds_structure": 81.02,
       "table_teds_structure_default2546": 83.75,
-      "delta_total_default2546": 0.27,
-      "pct_of_official_default2546": 100.3,
       "aggregation": "page-level mean (official MDPBench convention); pooled values are diagnostics",
       "formula_cdm_default2546": 89.94,
-      "formula_cdm_pooled": 90.6
+      "formula_cdm_pooled": 90.6,
+      "official_target_population": "full_2720",
+      "table_delta_vs_official": -2.73,
+      "overall_delta_vs_official": -0.83,
+      "diagnostic_default2546": {
+        "total": 91.29,
+        "table": 78.89,
+        "table_pooled": 72.76,
+        "note": "excludes the 174 hardest pages; diagnostic only, not the official MDPBench population"
+      }
     }
   },
   "test_results": "docs/TEST_RESULTS_2026-12-06.md",
@@ -499,13 +517,12 @@
   },
   "metric_convention_correction": {
     "date": "2026-12-06",
-    "issue": "MDPBench table TEDS was reported as a pooled per-table mean (69.51) instead of the official page-level task score (75.97 full; 78.89 pure-default 2,546).",
+    "issue": "MDPBench table TEDS was reported as a pooled per-table mean (69.51) instead of the official page-level task score (75.97 full 2,720 vs 78.70; the 2,546 subset 78.89 is diagnostic only).",
     "official_convention": "page-level mean of per-page task scores (tools/calculate_scores.py; leaderboard metadata)",
     "old_pooled_full": 69.51,
     "new_page_level_full": 75.97,
     "new_page_level_default2546": 78.89,
     "official_target": 78.7,
-    "delta_like_for_like": 0.19,
     "decomposition_pp": {
       "aggregation_pooled_to_page_full": 6.458,
       "population_full_to_default2546": 2.923,
@@ -518,6 +535,10 @@
       "delta_page_level": -0.058
     },
     "report": "docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md",
-    "verification": "evidence/mdpbench-full2720-fixed174/metric_convention_verification.md"
+    "verification": "evidence/mdpbench-full2720-fixed174/metric_convention_verification.md",
+    "full_vs_official_table_delta": -2.73,
+    "full_vs_official_overall_delta": -0.83,
+    "default2546_note": "diagnostic only; excludes the 174 hardest pages, not the official population",
+    "delta_diagnostic_default2546_vs_official": 0.19
   }
 }

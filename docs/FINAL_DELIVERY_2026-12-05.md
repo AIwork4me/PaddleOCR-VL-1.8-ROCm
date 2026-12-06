@@ -7,8 +7,9 @@ authorized by the model owner; weights are not redistributed).
 > 90.2, mixed documented decoding). The metric convention was corrected: official
 > task scores are page-level means, not pooled per-element means. Current
 > page-level numbers: OmniDocBench table TEDS **96.5023**, overall **97.38**;
-> MDPBench table TEDS **75.97** full / **78.89** pure-default 2,546 (vs official
-> 78.70). See `docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`
+> MDPBench full 2,720 table TEDS **75.97 vs official 78.70 (-2.73)**, overall
+> **90.19 vs 91.02**. The pure-default 2,546 subset (78.89/91.29) is a diagnostic
+> only. See `docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`
 > and `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`. The numbers below are the
 > 2026-12-05 partial-run snapshot; the table rows are annotated with the
 > corrected page-level values.
@@ -57,7 +58,7 @@ authorized by the model owner; weights are not redistributed).
 | Text Edit-distance | 0.067651 | 93.23 |
 | Formula Edit-distance | 0.181174 | 81.88 |
 | Formula CDM (official page-level; pooled 90.60) | 0.899391 | 89.94 |
-| Table TEDS (page-level; pooled 72.76) | 0.788915 | **78.89** |
+| Table TEDS (2,546 diagnostic; pooled 72.76) | 0.788915 | **78.89** |
 | Table TEDS-S (page-level; pooled 76.89) | 0.837485 | 83.75 |
 | Reading-order Edit-distance | 0.102217 | 89.78 |
 

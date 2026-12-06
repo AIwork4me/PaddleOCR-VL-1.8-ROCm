@@ -9,9 +9,9 @@
   run is scored on the completed pages only and must be labelled as such.
   After evaluation it also computes the official page-level task scores
   (backend: benchmarks/mdpbench/tools/task_scores.py): the full population and,
-  when the 174-page fixed-decoding list is available, the like-for-like
-  pure-default 2,546-page population. The pooled metric_result values are
-  recorded only as diagnostics.
+  when the 174-page fixed-decoding list is available, the diagnostic
+  pure-default 2,546-page subset (not the official population). The pooled
+  metric_result values are recorded only as diagnostics.
 .PARAMETER MdpbenchRoot
   Provisioned MDPBench root (default: sibling ../mdpbench).
 .PARAMETER PredDirs
@@ -86,7 +86,7 @@ if (Test-Path $runDir) { Copy-Item -Recurse -Force $runDir (Join-Path $EvidenceD
 # metric_result.*.all.* is a pooled per-element average; the benchmark task
 # score is the page-level mean.  Compute both the full mixed-decoding
 # population and, when the 174-page fixed-decoding list is available, the
-# like-for-like pure-default 2,546-page population.
+# diagnostic pure-default 2,546-page subset (not the official population).
 $taskTool = Join-Path $repoRoot "benchmarks\mdpbench\tools\task_scores.py"
 $taskFull = Join-Path $EvidenceDir "task_scores-full.json"
 $taskDefault = Join-Path $EvidenceDir "task_scores-default2546.json"

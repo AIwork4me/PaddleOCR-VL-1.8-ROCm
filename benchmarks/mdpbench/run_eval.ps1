@@ -53,8 +53,8 @@
 
 .PARAMETER ExcludePageList
     Optional text file of page names/stems to exclude from the page-level task
-    score population (use the 174-page fixed-decoding list for a like-for-like
-    pure-default 2,546-page table score).
+    score population (use the 174-page fixed-decoding list for a diagnostic
+    pure-default 2,546-page table score; this is not the official population).
 
 .EXAMPLE
     powershell -ExecutionPolicy Bypass -File run_eval.ps1 -PredDir predictions\vl18 -Mode full

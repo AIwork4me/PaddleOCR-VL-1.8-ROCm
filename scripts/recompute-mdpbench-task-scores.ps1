@@ -10,8 +10,8 @@
 
     * full 2,720-page mixed-decoding population;
     * pure-default 2,546-page population (exclude the documented 174-page
-      fixed-decoding subset) for a like-for-like comparison with the official
-      target.
+      fixed-decoding subset) as a diagnostic; this is not the official full-set
+      comparison.
 
   It then runs verify_metric_convention.py and writes the evidence bundle.
 

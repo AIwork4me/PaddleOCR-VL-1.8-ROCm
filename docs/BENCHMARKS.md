@@ -23,22 +23,28 @@ are retained as diagnostics in `evidence/vl09-full1651/metrics-summary.json`.
 
 ### MDPBench (public set; page-level task score is the official convention)
 
-| Metric | Official | Local pure-default 2,546 (like-for-like) | Local full 2,720 (mixed decoding) |
+| Metric | Official | Local full 2,720 (page-level) | Delta |
 |---|---:|---:|---:|
-| **Total** | **91.02** | **91.29** (+0.27) | 90.19 (-0.83) |
-| Text recognition | 92.99 | **93.26** (+0.27) | 92.36 (-0.64) |
-| Table recognition (TEDS) | 78.70 | **78.89 (+0.19)** | 75.97 (-2.73) |
-| Table TEDS, pooled (diagnostic) | - | 72.76 | 69.51 |
-| Reading order | 89.55 | **89.78** (+0.23) | 88.79 (-0.76) |
+| **Total** | **91.02** | **90.19** | **-0.83** |
+| Digital | 93.51 | 93.2 | -0.31 |
+| Photographed | 90.08 | 89.3 | -0.78 |
+| Text recognition | 92.99 | **92.36** | -0.64 |
+| Table recognition (TEDS) | 78.70 | **75.97** | **-2.73** |
+| Table TEDS, pooled (diagnostic) | - | 69.51 | - |
+| Reading order | 89.55 | **88.79** | -0.76 |
+| Latin | 90.93 | 90.2 | -0.73 |
+| Non-Latin | 91.80 | 90.1 | -1.70 |
 
 **2026-12-06 aggregation correction.** MDPBench's official task score is the
 page-level mean (`tools/calculate_scores.py` `s_table.mean()`; leaderboard
 metadata says "page-level mean of available text, formula, and table task
 scores"). The old 69.51 / -9.19 was `metric_result.table.all.TEDS.all`, a pooled
-per-table mean. The -9.19 decomposes as +6.46 (pooled -> page level) + 2.92
-(full 2,720 includes the 174-page fixed-decoding subset) - 0.19 (reproduction
-noise). On the like-for-like pure-default 2,546-page population the table score
-is **78.89 vs 78.70 (+0.19)**. See
+per-table mean. Corrected to the official full 2,720-page page-level value:
+**75.97 vs 78.70 (-2.73)**. The +6.46 from 69.51 to 75.97 is the aggregation
+correction; the remaining -2.73 is the documented 174-page fixed-decoding subset
+(54 table pages, page mean 0.455). The pure-default 2,546-page subset is 78.89,
+but it is a diagnostic only: it excludes the 174 hardest pages and is **not** the
+official full-set population. See
 `docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md` and
 `evidence/mdpbench-full2720-fixed174/metric_convention_verification.md`.
 
@@ -46,8 +52,9 @@ Formula recognition official 87.20; local components: formula Edit accuracy 81.9
 and formula CDM 89.97 official page-level (90.60 pooled; the official formula
 sub-metric aggregation is unpublished).
 The full 2,720-page run uses the documented fixed decoding variant on 174 pages
-(see `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`); it is a different population
-from the official target and is not directly comparable.
+(see `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`); it is a 100%-coverage
+full-set score but not a pure-official-default full-set score, so the caveat
+must be quoted with it.
 
 All-test-results summary: docs/TEST_RESULTS_2026-12-06.md.
 
@@ -130,7 +137,7 @@ CDM > 0.85 (raw 0-1 scale). Reference PaddleOCR-VL-1.6 local results: text
 
 | Metric | Raw (official page-level) | Reported (0-100) |
 |---|---:|---:|
-| Overall official MDPBench score | -- | **90.2** |
+| Overall official MDPBench score | -- | **90.19** |
 | -- digital | -- | 93.2 |
 | -- photographed | -- | 89.3 |
 | Text Edit-distance | 0.076448 | 92.36 |
@@ -151,7 +158,7 @@ degenerate repetition. Full report:
 `docs/VL09_MDPBENCH_FULL2720_2026-12-06.md`; evidence:
 `evidence/mdpbench-full2720-fixed174/`.
 
-### Previous pure-default subset -- 2,546 / 2,720 pages (93.6% coverage), 2026-12-05
+### Diagnostic: previous pure-default subset -- 2,546 / 2,720 pages (93.6% coverage), 2026-12-05
 
 | Metric | Raw (official page-level) | Reported (0-100) |
 |---|---:|---:|
@@ -166,6 +173,9 @@ degenerate repetition. Full report:
 | Table TEDS-S | 0.837485 | **83.75** |
 | Table TEDS-S, pooled (diagnostic) | 0.768934 | 76.89 |
 | Reading-order Edit-distance | 0.102217 | 89.78 |
+
+> This is the historical 2,546-page diagnostic, **not** the official 2,720-page
+> score. The official full-set result is 90.19 overall / 75.97 table TEDS.
 
 Per-language overall: DE 94.1, EN 93.9, ES 84.6, FR 93.7, ID 91.0, IT 92.4,
 NL 91.6, PT 91.9, VI 89.9 (Latin avg 91.5); AR 93.3, HI 93.6, JP 85.0,

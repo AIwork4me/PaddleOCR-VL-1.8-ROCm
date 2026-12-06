@@ -6,8 +6,8 @@
 - 结论：**两次报告都把"逐表 pooled 平均"误当成了 benchmark 的官方 task score。**
   MDPBench 官方 task score 是**页级平均**（page-level mean），我们引用的 69.51
   是 metric_result.table.all.TEDS.all（逐表 pooled）。改成官方口径后：
-  - 全量 2,720 页（混合解码）：**75.968**；
-  - 纯官方默认 2,546 页（与官方 target 同口径）：**78.892 vs 78.70（+0.192）**。
+  - 官方全量 2,720 页（混合解码）：**75.968 vs 78.70（−2.732）**；
+  - 纯默认 2,546 页（诊断，非官方总体）：78.892（仅用于隔离 174 页影响）。
   OmniDocBench 的官方 notebook 同样使用页级平均，但它 458 个表格页里 341 个
   只有 1 张表，pooled 与 page-level 只差 0.553，所以同一个 bug 在 OmniDocBench
   上几乎看不出来，在 MDPBench 上被放大成 9.19。**这不是模型问题，是报告口径问题。**
@@ -20,16 +20,18 @@
 |---|---:|---:|---|
 | 旧报告：逐表 pooled，全量 2,720（混合解码） | **69.510** | **−9.190** | metric_result.table.all.TEDS.all，不是官方 task score |
 | 官方口径：页级平均，全量 2,720（混合解码） | **75.968** | −2.732 | calculate_scores.py 的 s_table.mean() |
-| 官方口径：页级平均，纯默认 2,546（同口径） | **78.892** | **+0.192** | 与官方 target 可比 |
+| 诊断：页级平均，纯默认 2,546（非官方总体） | **78.892** | +0.192 | 仅用于隔离 174 页影响，不能替代全量 |
 
 差值的完整分解（单位：百分点）：
 
 ```
 旧报告 69.510
-  + 6.458  ← 聚合口径：逐表 pooled → 页级平均（全量）
-  + 2.923  ← 总体口径：全量 2,720（含 174 页修复解码）→ 纯默认 2,546
-  - 0.192  ← 复现噪声（本机 78.892 vs 官方 78.70）
+  + 6.458  ← 聚合口径：逐表 pooled → 页级平均（同一个全量 2,720）
+  - 2.732  ← 剩余真实差距：全量页级 75.968 vs 官方 78.70（174 页修复解码）
   = 78.700  官方 target
+
+（如果只看纯默认 2,546 子集：75.968 + 2.923 = 78.891，差 -0.191；该子集排除了
+174 页，不是官方 2,720 总体，不能作为对外分数。）
 ```
 
 也就是说：**9.19 的"差距"里，6.46 是统计口径错误，2.92 是 174 页修复解码子集，
@@ -116,11 +118,11 @@ evaluator 打印的 90.2 不再自洽。反过来，用页级 75.968 才得到 9
 
 ### 3.4 为什么不能把官方 78.70 解释成 pooled
 
-如果官方 78.70 也是 pooled，那么同口径比较应是 72.76 vs 78.70（−5.94）。但这会
-与官方 overall 91.02 的内部算法矛盾（overall 用页级 s_table），也无法解释
-text 92.99、RO 89.55、overall 91.02 三个指标为何同时落在本机 2,546 页级值的
-±0.3 内。页级解释是唯一同时满足四个官方数字的口径，因此 78.70 应读作页级
-table task score。
+如果官方 78.70 也是 pooled，它会与官方 overall 91.02 的内部算法矛盾：
+calculate_scores.py 的 overall 用的是页级 s_table，官方 text/formula/table
+三个分项只有在页级口径下才能自洽。且本机全量页级 75.97 vs 78.70 的 −2.73
+可以由 174 页修复解码子集直接解释；若按 pooled，则要解释 −9.19，无法与同一份
+官方 overall 自洽。因此 78.70 应读作页级 table task score。
 
 ---
 
@@ -142,17 +144,18 @@ pooled 与 page-level 差 6.46，才把同一个 bug 放大成 9.19。
 ## 5. 验证
 
 benchmarks/mdpbench/tools/verify_metric_convention.py 从真实结果文件复算并断言，
-**12/12 通过**：
+**13/13 通过**：
 
 ```
-PASS - 12/12 checks
+PASS - 13/13 checks
 full pooled table TEDS == old reported 69.51          0.695099
 full page-level table TEDS == 75.968                  0.759682
 full page-level structure TEDS == 81.018              0.810179
-default page-level table TEDS == 78.892               0.788915
-default page-level structure TEDS == 83.749           0.837485
-default pooled table TEDS == old 72.76                0.727612
-default page-level vs official 78.70 (like-for-like)  0.788915 vs 0.787000  PASS
+default page-level table TEDS == 78.892               0.788915   (diagnostic)
+default page-level structure TEDS == 83.749           0.837485   (diagnostic)
+default pooled table TEDS == old 72.76                0.727612   (diagnostic)
+full page-level vs official 78.70 (official pop.)     -0.027318  PASS
+diagnostic default vs official 78.70 (not official)   +0.001915  PASS
 full page-level vs pooled delta == 6.458 pp           0.064583
 full vs default page-level delta == 2.923 pp          0.029234
 OmniDocBench page-level table TEDS == 96.502          0.965023
@@ -176,7 +179,7 @@ OmniDocBench page-level vs official 96.56             0.965023 vs 0.965600  PASS
 benchmarks/mdpbench/tools/task_scores.py：
 - 从既有 result 目录复算官方 **page-level** task scores；
 - 同时保留 pooled 作为诊断字段；
-- 支持 --exclude-page-list，一条命令得到纯默认 2,546 页口径；
+- 支持 --exclude-page-list，一条命令得到纯默认 2,546 页诊断口径；
 - 输出 JSON 含 official_page_level / pooled_element_level /
   aggregation_delta / by_language / by_split。
 
@@ -194,8 +197,8 @@ benchmarks/mdpbench/tools/task_scores.py：
 
 - README.md、docs/BENCHMARKS.md、docs/TEST_RESULTS_2026-12-06.md、
   docs/VL09_MDPBENCH_FULL2720_2026-12-06.md：
-  MDPBench 表格行改为 **75.968（全量页级）/ 78.892（纯默认 2,546）**，
-  pooled 69.51 保留为 diagnostic；
+  MDPBench 表格行改为 **75.968（全量页级，官方总体）**；纯默认 2,546 的
+  78.892 仅作 diagnostic，不作为对外分数；pooled 69.51 也保留为 diagnostic；
 - docs/VL09_FULL1651_BENCHMARK_2026-12-04.md、README.md：
   OmniDocBench 表格改为 **96.502（页级）**，overall 改为 **97.377**，
   pooled 95.949 / 97.097 保留为 diagnostic；
@@ -214,18 +217,18 @@ benchmarks/mdpbench/tools/task_scores.py：
 
 ### MDPBench
 
-| 指标 | 官方 | 本机（纯默认 2,546，同口径） | 本机（全量 2,720，混合解码） |
-|---|---:|---:|---:|
-| Overall | 91.02 | **91.29**（+0.27） | 90.19（−0.83） |
-| Text | 92.99 | **93.26**（+0.27） | 92.36（−0.64） |
-| Table TEDS（页级） | 78.70 | **78.89（+0.19）** | 75.97（−2.73） |
-| Table TEDS（pooled，仅诊断） | — | 72.76 | 69.51 |
-| Table TEDS-S（页级） | — | 83.75 | 81.02 |
-| Reading order | 89.55 | **89.78**（+0.23） | 88.79（−0.76） |
+| 指标 | 官方（全量 2,720） | 本机（全量 2,720，page-level） | 差值 | 诊断（2,546） |
+|---|---:|---:|---:|---:|
+| Overall | 91.02 | **90.19** | **−0.83** | 91.29 |
+| Text | 92.99 | **92.36** | −0.64 | 93.26 |
+| Table TEDS（页级） | 78.70 | **75.97** | **−2.73** | 78.89 |
+| Table TEDS（pooled，仅诊断） | — | 69.51 | — | 72.76 |
+| Table TEDS-S（页级） | — | 81.02 | — | 83.75 |
+| Reading order | 89.55 | **88.79** | −0.76 | 89.78 |
 
-> 官方 target 与本机纯默认 2,546 页在 overall/text/table/RO 四项上都在 ±0.3 内，
-> 这是同口径复现。全量 2,720 是"100% 覆盖 + 174 页文档化修复解码"的另一种总体，
-> 不能直接与官方 target 相减；它的表格 −2.73 主要来自那 54 个修复解码表格页
+> 官方 target 是 **2,720 全量**；本机全量 90.19 / 75.97，与 target 的差是
+> −0.83 / −2.73。纯默认 2,546 子集 91.29 / 78.89 只是诊断：它排除了 174 页最难
+> 子集，不能替代官方 2,720 口径。全量表格 −2.73 主要来自那 54 个修复解码表格页
 > （页均 0.455）。
 
 ### OmniDocBench v1.6
@@ -273,6 +276,8 @@ page_id，不要再次按后缀剥离。本报告不把该 bug 混入表格口�
 
 > 不是 PaddleOCR-VL-1.8 在 MDPBench 上"不会识别表格"，而是我们把
 > "逐表 pooled 平均"当成了 MDPBench 的官方 task score。官方口径是页级平均；
-> 改回页级后，纯默认 2,546 页表格 TEDS 为 **78.89 vs 官方 78.70（+0.19）**，
-> 全量 2,720 页为 **75.97**。OmniDocBench 因为单表页占绝对多数，同一个口径错误
-> 只造成 0.55 的偏差，所以没有暴露。
+> 改回页级后，官方全量 2,720 页表格 TEDS 为 **75.97 vs 官方 78.70（−2.73）**。
+> 旧 69.51 的 −9.19 中，**6.46 是聚合口径错误**，剩余 **−2.73 是 174 页修复
+> 解码子集的真实差距**；纯默认 2,546 的 78.89 只是诊断，不是官方 2,720 总体。
+> OmniDocBench 因为单表页占绝对多数，同一个口径错误只造成 0.55 的偏差，所以
+> 没有暴露。
