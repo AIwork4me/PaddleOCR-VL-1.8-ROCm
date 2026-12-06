@@ -102,7 +102,7 @@ MDPBench evaluation with evidence.
 | 结论 | 数值 |
 |---|---:|
 | OmniDocBench v1.6（官方 notebook 页级口径） | **97.38 / 97.44 = 99.94%** |
-| MDPBench 纯默认 2,546（与官方 target 同口径） | **91.29 / 91.02 = 100.3%（±0.3 复现噪声）** |
+| MDPBench 纯默认 2,546（与官方 target 同口径） | **91.29（+0.27，±0.3 复现噪声）** |
 | MDPBench 全量 2,720（100% 覆盖，含 174 页修复解码） | **90.19 / 91.02 = 99.09%（不同总体，仅参考）** |
 | 两项 Benchmark 总页数完成率 | **1,651/1,651（100%）、2,720/2,720（100%）** |
 | GPU 后端证据 | `GPU_HYBRID` 验证通过（608 个参数张量位于 gfx1151，bf16） |
@@ -113,6 +113,13 @@ text +0.27、RO +0.23。全量 2,720 的 −0.83 overall / −2.73 table 来自 
 修复解码子集（54 个表格页页均 0.455），不是模型表格能力退化；旧报告的 −9.19
 是 pooled 聚合口径错误。根因报告：
 [`docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md`](docs/MDPBENCH_TABLE_TEDS_AGGREGATION_ROOT_CAUSE_2026-12-06.md)。
+
+**为什么 MDPBench Overall 会略高于官方？** +0.27 不是"超过官方"的结论：
+官方 target 仅保留两位小数，本机 Windows-native CDM / ROCm 栈与官方栈不完全相同，
+2,546 页又是排除 174 页最难子集的纯默认口径。把官方 text/formula/table 三个分项
+代回同一 2,546 页集，overall ≈ 91.08；本机 91.29 的 +0.2 约为 text/table 小幅
+差异 +0.14 与 formula 聚合口径差异 +0.12（官方公式分项 87.20 与本地 CDM 89.94
+不是同一口径）。因此按"在 ±0.3 内复现平价"读，不按"超越官方"读。
 
 **全部测试结论汇总：[`docs/TEST_RESULTS_2026-12-06.md`](docs/TEST_RESULTS_2026-12-06.md)。**
 

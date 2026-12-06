@@ -55,10 +55,17 @@ Official PaddleOCR-VL-1.8 benchmark scores (provided by the project side) are th
 | Table recognition (TEDS, pooled, diagnostic) | — | 72.76 | 69.51 |
 | Reading order | 89.55 | **89.78** (+0.23) | 88.79 (−0.76) |
 
-- Local reproduction level: **100.3 % of official on the pure-default 2,546-page
-  like-for-like population** (within ±0.3 reproduction noise); the full 2,720-page
-  mixed-decoding run is **99.09 %** but is a different population, not a direct
-  official-target comparison.
+- Local reproduction: **91.29 vs 91.02 (+0.27, within ±0.3 reproduction
+  noise)** on the pure-default 2,546-page like-for-like population; the full
+  2,720-page mixed-decoding run is **90.19** but is a different population, not a
+  direct official-target comparison.
+- **Why slightly above official:** the +0.27 is not a "better than official" claim.
+  The official target is rounded to 2 decimals, the local Windows-native CDM/ROCm
+  stack differs from the official stack, and the 2,546-page population excludes the
+  174 hardest pages. Substituting the official text/formula/table components onto
+  the same page mix gives overall ≈91.08; the local +0.2 is about +0.14 from
+  text/table and +0.12 from formula aggregation (official formula 87.20 vs local
+  CDM 89.94 are not the same granularity).
 - **2026-12-06 aggregation correction:** the old MDPBench table 69.51 / −9.19 was
   `metric_result.table.all.TEDS.all` (pooled). The official task score is the
   page-level mean (`calculate_scores.py` `s_table.mean()`). Corrected:
