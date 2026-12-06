@@ -27,6 +27,8 @@ param(
     [string] $Mode = "GPU_HYBRID",
     [int] $VlmBatch = -1,
     [int] $MaxNewTokens = 0,
+    [double] $RepetitionPenalty = 0,
+    [switch] $UseCache,
     [double] $StallMinutes = 10,
 [int] $PollSeconds = 15,
     [int] $MaxStallEvents = 20,
@@ -95,6 +97,8 @@ if (-not $MergeOnly) {
             '--img-dir', $ImgDir, '--page-list', $listFile, '--out-dir', $attemptDir,
             '--models-root', $ModelsRoot, '--mode', $Mode, '--vlm-batch', "$VlmBatch")
         if ($MaxNewTokens -gt 0) { $adapterArgs += @('--max-new-tokens', "$MaxNewTokens") }
+        if ($RepetitionPenalty -gt 0) { $adapterArgs += @('--repetition-penalty', "$RepetitionPenalty") }
+        if ($UseCache) { $adapterArgs += @('--use-cache') }
         $stdout = Join-Path $attemptDir "stdout.log"
         $stderr = Join-Path $attemptDir "stderr.log"
         $proc = Start-Process -FilePath $VenvPython -ArgumentList $adapterArgs -PassThru -NoNewWindow -RedirectStandardOutput $stdout -RedirectStandardError $stderr
@@ -175,7 +179,7 @@ $stats = [ordered]@{
     pages = $pagesOut
     failed_pages = $failedOut
     invocations = @($attempts)
-    watchdog = [ordered]@{ stall_minutes = $StallMinutes; max_new_tokens = $MaxNewTokens; attempts = $attempts.Count; failed_pages = $failedOut }
+    watchdog = [ordered]@{ stall_minutes = $StallMinutes; max_new_tokens = $MaxNewTokens; repetition_penalty = $RepetitionPenalty; use_cache = [bool]$UseCache; attempts = $attempts.Count; failed_pages = $failedOut }
 }
 $statsPath = Join-Path $OutDir '_run_stats.json'
 $utf8NoBom2 = New-Object System.Text.UTF8Encoding($false)
@@ -183,7 +187,7 @@ $utf8NoBom2 = New-Object System.Text.UTF8Encoding($false)
 $evDir = ($OutDir.TrimEnd('\') + '__evidence')
 New-Item -ItemType Directory -Force -Path $evDir | Out-Null
 $summaryPath = Join-Path $evDir 'watchdog-summary.json'
-[System.IO.File]::WriteAllText($summaryPath, ([ordered]@{ attempts = $attempts; failed_pages = $failedOut; stall_minutes = $StallMinutes; max_new_tokens = $MaxNewTokens } | ConvertTo-Json -Depth 8), $utf8NoBom2)
+[System.IO.File]::WriteAllText($summaryPath, ([ordered]@{ attempts = $attempts; failed_pages = $failedOut; stall_minutes = $StallMinutes; max_new_tokens = $MaxNewTokens; repetition_penalty = $RepetitionPenalty; use_cache = [bool]$UseCache } | ConvertTo-Json -Depth 8), $utf8NoBom2)
 Write-Host ""
 Write-Host ("Merged {0}/{1} pages into {2}; failed={3}" -f ($allPages.Count - $failedOut.Count), $allPages.Count, $OutDir, $failedOut.Count) -ForegroundColor Green
 if ($failedOut.Count -gt 0) { Write-Host ("Failed pages: " + ($failedOut -join ', ')) -ForegroundColor Yellow; exit 2 }

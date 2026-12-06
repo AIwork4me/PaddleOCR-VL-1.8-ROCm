@@ -161,6 +161,8 @@ def run_fingerprint(args, cfg: dict, img_manifest: dict) -> dict:
         "attn": args.attn,
         "vlm_batch": args.vlm_batch,
         "max_new_tokens": args.max_new_tokens,
+        "repetition_penalty": args.repetition_penalty,
+        "use_cache": args.use_cache,
         "model_lock_sha256": _sha256_file(lock) if lock.is_file() else None,
         "model_weight_sha256": _sha256_file(Path(args.models_root) / "PaddleOCR-VL-1.8_infer" / "model.safetensors") if args.hash_weights else "skipped",
         "image_tree_sha256": img_manifest["tree_sha256"],
@@ -215,11 +217,17 @@ def run(args) -> dict:
     proof["observed_mode"] = backend_proof.classify(proof)
     _write_json_atomic(ev_dir / "backend_proof.json", proof)
     backend_proof.assert_mode(proof, args.mode)
-    inv = {"started_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "init_s": init_s, "observed_mode": proof["observed_mode"], "newly_processed": 0, "skipped_existing": 0, "failed": 0}
+    inv = {"started_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "init_s": init_s, "observed_mode": proof["observed_mode"], "newly_processed": 0, "skipped_existing": 0, "failed": 0, "generation": {"max_new_tokens": args.max_new_tokens, "repetition_penalty": args.repetition_penalty, "use_cache": args.use_cache}}
     ledger["invocations"].append(inv)
     print(f"[vl18] mode={proof['observed_mode']} pages={len(images)} init={init_s:.1f}s fingerprint={fp['fingerprint'][:12]}", flush=True)
 
-    predict_kw = {"max_new_tokens": args.max_new_tokens} if args.max_new_tokens else {}
+    predict_kw = {}
+    if args.max_new_tokens:
+        predict_kw["max_new_tokens"] = args.max_new_tokens
+    if args.repetition_penalty is not None:
+        predict_kw["repetition_penalty"] = args.repetition_penalty
+    if args.use_cache:
+        predict_kw["vlm_extra_args"] = {"use_cache": True}
     for idx, img in enumerate(images):
         md_path = out_dir / f"{img.stem}.md"
         prev = ledger["pages"].get(img.name)
@@ -319,6 +327,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--attn", default="sdpa")
     p.add_argument("--vlm-batch", type=int, default=-1)
     p.add_argument("--max-new-tokens", type=int, default=0, help="0 = official pipeline default")
+    p.add_argument("--repetition-penalty", type=float, default=None, help="HF generate repetition_penalty (None = pipeline default)")
+    p.add_argument("--use-cache", action="store_true", help="force HF generate use_cache=True (default follows model generation_config)")
     p.add_argument("--max-pages", type=int, default=None)
     p.add_argument("--page-list", default=None, help="file with one image name per line (fixed subsets)")
     p.add_argument("--retries", type=int, default=1)
